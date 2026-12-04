@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-04T13:07:13.432892+09:00",
-  "last_run_new_count": 45,
+  "last_updated": "2026-12-04T14:06:31.622046+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "1804161752b24f311783ac251ddcfaf8",
+      "title": "🌾日本酒 新着❄ 福島県二本松市 大七酒造様より 「大七 純米生酛 寒おろし」 が入荷しました あと数本で冷やおろしが終わる 冷やおろしが終わるとどうなる？ 知らんのか 寒おろしが始まる ということで…",
+      "url": "https://x.com/sakenomarumi/status/2128715924559589561?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-04T14:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-04T14:06:17.371546+09:00",
+      "lang": "ja"
+    },
     {
       "id": "906b3312f43b4ad144638613addeab06",
       "title": "サイバーマンデー後のMacBook Proセールで価格が1,699ドルまで値下げ",
@@ -10818,19 +10831,6 @@
       "first_seen": "2026-11-28T07:55:29.824545+09:00",
       "lang": "en",
       "title_en": "Apple TV unveils major new sci-fi series that’s coming soon"
-    },
-    {
-      "id": "693991a16acefbc23b8ff068f820a4a4",
-      "title": "福島駅東口再開発の計画イラスト、市が公表 共用スペース注力",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xRWEyVTdsODViMHZaR3FLdGthdkJTZTFuaXdPNklEWHdySWNUOFpRRWQ4YlVPVmlzS3djUkNISXhnN3ZmT1h4RXdfX20xU2xZU0RpT0c1eGE2WGw3SlVTYjZqOWVDQVNLV1pQXw?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-27T15:15:00+09:00",
-      "summary": "福島駅東口再開発の計画イラスト、市が公表 共用スペース注力  日本経済新聞",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌市 再開発",
-      "first_seen": "2026-11-28T07:55:29.824545+09:00",
-      "lang": "ja"
     }
   ]
 }
