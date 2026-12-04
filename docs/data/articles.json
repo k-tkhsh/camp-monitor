@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-04T17:07:26.297534+09:00",
-  "last_run_new_count": 33,
+  "last_updated": "2026-12-04T18:06:51.002051+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "493a323a54057aba2ed51dd86ab4c8f0",
+      "title": "来福　もろみ酒　720ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195076410",
+      "source": "地酒仙丸",
+      "published": "2026-12-04T16:10:56+09:00",
+      "summary": "酵母の生きてるシュワっと活性、コスパ抜群のにごり酒！\n\n◇使用米：国産米\n◇精米歩合：60％\n◇アルコール度数：15度\n\n麹由来の甘やかな香りに、シュワっとガス感、にごりのシルキーな舌触りに豊潤な甘味がたっぷり！甘めながら、サラッとした余韻で後引く味わいです...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-04T18:06:31.129346+09:00",
+      "lang": "ja"
+    },
     {
       "id": "fdc991b04d9792bc0bdf47b4357ef6bd",
       "title": "Apple、壊れたiPhone Duoユニットの今後の扱い方を変更すると報じられている",
@@ -10781,20 +10794,6 @@
       "first_seen": "2026-11-28T13:42:52.956447+09:00",
       "lang": "en",
       "title_en": "$799 Smart Glasses Promise Vision Pro-Style Controls in a 45g Frame"
-    },
-    {
-      "id": "200568da7df8272c12ddd22a92a0f78a",
-      "title": "製品(RED) HomePod mini 2は噂の発表よりも先に登場するようだ [U]",
-      "url": "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/",
-      "source": "9to5Mac",
-      "published": "2026-11-28T12:07:04+09:00",
-      "summary": "Earlier this week, Bloomberg reported that Apple was gearing up to launch Product(RED) versions of select products, including the HomePod mini 2. However, a retail store may have inadvertently put the",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-11-28T13:42:52.956447+09:00",
-      "lang": "en",
-      "title_en": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]"
     }
   ]
 }
