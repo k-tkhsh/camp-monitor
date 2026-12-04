@@ -1,0 +1,76 @@
+name: 定期実行の見張り役
+
+# GitHub の定期実行（schedule）は混雑するとほとんど動かない（1日48回の予約で1回の日があった）。
+# そこでこの見張り役が1回の実行の中で30分ごとに時刻を確認し、時間が来た収集を起動する。
+# 約5時間半たったら自分の次の回を起動して終わる（1回の実行は最長6時間のため）。
+#
+#  - 通常の収集（news_collector.yml）: 前回から110分以上たっていれば起動（24時間）
+#  - 酒屋の新着チェック（fast_collector.yml）: 日本時間 9:00〜20:00 の間、前回から110分以上で起動
+#
+# 見張り役が何かの理由で止まった場合に備え、schedule でも3時間ごとに起動を予約している。
+# 同時に動く見張り役は1つだけ（concurrency）。公開リポジトリなので実行時間の料金はかからない。
+on:
+  schedule:
+    - cron: "7 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: ticker
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Watch and dispatch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          end=$((SECONDS + 330 * 60))
+          last_regular=-100000
+          last_fast=-100000
+          while [ $SECONDS -lt $end ]; do
+            git fetch -q origin main || true
+            git show origin/main:docs/data/status.json > status.json 2>/dev/null || echo '{}' > status.json
+            due=$(python3 - <<'PY'
+          import json
+          from datetime import datetime, timedelta, timezone
+          now = datetime.now(timezone(timedelta(hours=9)))
+          try:
+              status = json.load(open("status.json", encoding="utf-8"))
+          except ValueError:
+              status = {}
+          def minutes_since(key):
+              try:
+                  return (now - datetime.fromisoformat(status[key])).total_seconds() / 60
+              except (KeyError, ValueError, TypeError):
+                  return 10**6
+          due = []
+          if minutes_since("checked") >= 110:
+              due.append("regular")
+          if 9 <= now.hour < 20 and minutes_since("fast_checked") >= 110:
+              due.append("fast")
+          print(" ".join(due))
+          PY
+            )
+            echo "$(TZ=Asia/Tokyo date '+%H:%M') 時間が来た収集: ${due:-なし}"
+            # 起動した直後は結果が保存されるまで時間がかかるので、同じ収集を100分以内に再び起動しない
+            if [[ " $due " == *" regular "* ]] && [ $((SECONDS - last_regular)) -ge 6000 ]; then
+              gh workflow run news_collector.yml --ref main && last_regular=$SECONDS
+            fi
+            if [[ " $due " == *" fast "* ]] && [ $((SECONDS - last_fast)) -ge 6000 ]; then
+              gh workflow run fast_collector.yml --ref main && last_fast=$SECONDS
+            fi
+            sleep 1800
+          done
+          echo "次の見張り役を起動して終わります"
+          gh workflow run ticker.yml --ref main
