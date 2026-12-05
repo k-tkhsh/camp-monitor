@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-05T17:08:45.631422+09:00",
-  "last_run_new_count": 30,
+  "last_updated": "2026-12-05T19:08:18.212177+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "8073abcac68acdb802935c496c393caa",
+      "title": "🌾日本酒 新着❄ 秋田県由利本荘市 齋彌酒造店様より 「雪の茅舎 初春大入」 が入荷しました 未の絵馬付き。金箔付きなのでお酒を注いだ酒器の中に飾り入れても良いですね。冷蔵庫など涼しい場所で定温…",
+      "url": "https://x.com/sakenomarumi/status/2128685740938629491?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-04T12:00:04+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-05T19:08:01.722982+09:00",
+      "lang": "ja"
+    },
     {
       "id": "36b6e9b96c27ac6fb7d5542d20b30aaa",
       "title": "令和9年度税制改正動向ニュース～与党税調の議論の行方～",
@@ -10814,19 +10827,6 @@
       "source": "Yahoo!ニュース 経済",
       "published": "2026-11-30T10:38:16+09:00",
       "summary": "週明け30日午前の東京株式市場は、日経平均株価（225種）が続伸した。前週末の米ハイテク株高が追い風となり、半導体関連銘柄を中心に買い注文が先行した。上げ幅は一時1100円を超え、5万9000円を回復",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "01fecbcf58435d8a581697b509cb059b",
-      "title": "エヌビディアCEOを米議会が聴取へ　日銀総裁の名古屋での発言に注目　今週の株価は？(テレビ朝日系（ANN）)",
-      "url": "https://news.yahoo.co.jp/articles/b5b7e1ca26682aa145be8c8f1eb02ae7281712b6?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-11-30T10:23:46+09:00",
-      "summary": "先週の日経平均株価は、週明けから大きく値を戻す展開となり、27日は5万8711円で取引を終えました。 今週は、国内外での発言が注目されます。 30日は日銀の植田和男総裁が、名古屋で経済界の代表者らと懇",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
