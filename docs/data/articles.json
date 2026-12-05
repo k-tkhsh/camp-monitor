@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-05T13:09:19.938053+09:00",
-  "last_run_new_count": 25,
+  "last_updated": "2026-12-05T15:08:04.598929+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "fa1f271d8b727cc8c0ee8b3f9def895b",
+      "title": "🌾日本酒 新着❄ 千葉県印旛郡酒々井町 飯沼本家様より 「甲子 純米生原酒 大辛口 初しぼり」 が入荷しました フレッシュさやガス感はしぼりたてでより爽やかに 精米歩合80%にして旨味を感じられる濃醇…",
+      "url": "https://x.com/sakenomarumi/status/2129078311842173012?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-05T14:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-05T15:07:47.691026+09:00",
+      "lang": "ja"
+    },
     {
       "id": "4f3cba59078100f58e86957cb3945d07",
       "title": "Apple初のタッチスクリーンMacBook Proはすでに300ドルオフ",
@@ -10828,19 +10841,6 @@
       "first_seen": "2026-11-30T05:26:06.232443+09:00",
       "lang": "en",
       "title_en": "These US states recently said ‘no’ to Apple Wallet driver’s licenses"
-    },
-    {
-      "id": "e1ea4813b70f3c5d3ca53046bf07334a",
-      "title": "おでかけするならココ！北海道の週末おすすめイベント3選【2026年11月28日・29日】",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54X2pReGtpb2Z0M0NySngteXh1ZEIzSzd5RFpDcDU5cXY2NDFvM2RyMVVkZzR6NnVHZFNsVmctbVJUdC1IVGN4dHZycw?oc=5",
-      "source": "domingo.ne.jp",
-      "published": "2026-11-25T11:57:47+09:00",
-      "summary": "おでかけするならココ！北海道の週末おすすめイベント3選【2026年11月28日・29日】  domingo.ne.jp",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 アウトドア イベント",
-      "first_seen": "2026-11-30T05:26:06.232443+09:00",
-      "lang": "ja"
     }
   ]
 }
