@@ -1,8 +1,374 @@
 {
-  "last_updated": "2026-12-05T21:09:11.224486+09:00",
-  "last_run_new_count": 24,
+  "last_updated": "2026-12-05T23:09:14.958559+09:00",
+  "last_run_new_count": 28,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "346e9a3184d0067070a5d6f9082cb96f",
+      "title": "iOS 27.3 はもうすぐ登場します: これが今後の内容です",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGd5TmM5TFVKdXpjZzRsTWs1dWtlWHI0ekRMZ3UzRnNVTVQ3YU50M1hFYTU2UjRWeUFWUHE4bnRHTzJRVllKWHp4ZElNRUtpWjZUNm5DYk83M2xwVkF5b3ZkckN6Z3drNmI2M21wRHJrYV8tSEhObzNhNzRkLTRZeHdtanpkdWx5NmZSd3Z6SVhNVDdCeTFxSjdsVTY5VkFQT1HSAacBQVVfeXFMTTJJR29WaGJsNzEwNkhOenlaVWpUMmJkeHhoWmNzcFBUcHd0WkkzTjhEZlZacXh0YVJQcUVYZ05xNmdJNVo4WTBiSkRmLUFiZ1FGZnIycGxsR1RYMVAxdTdsSzFyQ2RXQWFaUFEzODlELVRwZmlXd1Nocm9wcURBeGg1bEhNbV9mSjF1emM5WTkxR216eVh5T2hmSFpvbVNPeTBodkhlVmc?oc=5",
+      "source": "The Apple Post",
+      "published": "2026-12-01T02:07:50+09:00",
+      "summary": "iOS 27.3 is just around the corner: Here’s what’s coming  The Apple Post",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "iOS update",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "en",
+      "title_en": "iOS 27.3 is just around the corner: Here’s what’s coming"
+    },
+    {
+      "id": "f4cdc701b2784ae28f83de271dd00ed8",
+      "title": "週末の Apple セール: AirPods 5 が過去最低の 99 ドル、シルバー (RED) Max 2 が 100 ドル割引、MacBook Air が 400 ドル割引など",
+      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
+      "source": "9to5Mac",
+      "published": "2026-12-05T21:47:10+09:00",
+      "summary": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPo",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "9to5Mac",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "en",
+      "title_en": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more"
+    },
+    {
+      "id": "4593613ca8e2244b2778af19c5f1db89",
+      "title": "地下鉄宮の沢駅周辺地区での取組",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nT0J0X3NIRkNDSDVfMWVUWW9fRHNLempmRkNqYWNmU29YbTBOYldIWWc3bHNKcWQwZzRrM25pVjZpQllpaVRsNG8tWUhaOTNHQ25uaF9kd3JnRUNBdGx0dzZKMVV2dUIxZmc?oc=5",
+      "source": "札幌市",
+      "published": "2026-12-02T17:00:00+09:00",
+      "summary": "",
+      "category": "sapporo",
+      "category_label": "🏗️ 札幌",
+      "keyword": "札幌 商業施設 オープン",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "3060b1cadecd1ac548c6cdebfe2e8388",
+      "title": "「プレミスト鷺沼」販売開始",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YdEo4SUo5LVRVRDZNRmJ3cWVDeUEwREYzRFlUaVREM0g2NnRSUGdrUTI3dDBWaW1qYW9vYloydHkxbno1Wm1meGJHQXY2cldEM0pnRWtUTkcxQQ?oc=5",
+      "source": "北海道新聞デジタル",
+      "published": "2026-12-04T10:26:00+09:00",
+      "summary": "「プレミスト鷺沼」販売開始  北海道新聞デジタル",
+      "category": "sapporo",
+      "category_label": "🏗️ 札幌",
+      "keyword": "北海道 建築計画",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "f99fa6bf866bd073043fdb6c39e68408",
+      "title": "【1976（昭和51）年12月5日】任期満了による初の総選挙",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OZzByZVRkX1J1Ukd1WS1iMU52c0xBZ01OYzlWN05wWnhsTWgtN1k2YzFndlBHTXplaWI5TWlpVDBQYVBKSkttaWpkTmh5T1lyMUNWQ0lsZ1lrZw?oc=5",
+      "source": "トウシル",
+      "published": "2026-12-05T07:30:00+09:00",
+      "summary": "【1976（昭和51）年12月5日】任期満了による初の総選挙  トウシル",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "NISA 新着",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "6d9b928740a0a3feb34e0f936ba910c9",
+      "title": "ゆうちょ銀行で投資信託と国債の両方を持つ人は、1月4日から書類の受け取り方が1つに。両方とも郵送で受け取りたいなら期限はいつ？(LIMO)",
+      "url": "https://news.yahoo.co.jp/articles/5f5c00e1d7dcd14c8cd9eff4787e22412cb454ae?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-05T21:48:00+09:00",
+      "summary": "ゆうちょ銀行で投資信託と国債の両方を持っている人は、1月4日から、取引報告書などの書類を受け取る方法がそろいます。郵送か電子交付かを、投資信託と国債で別々に選ぶことはできなくなります。◆【画像】12月",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "a8e94dd20515b6acb57699bc91369210",
+      "title": "バルコラ",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%90%E3%83%AB%E3%82%B3%E3%83%A9&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-05T23:08:48+09:00",
+      "summary": "スポーツ・ツイート 2,082件 ／ 関連: ケルケズ、ムニョス、マクアリスター、イラオラ、次節出場停止",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "465e00b8698abb84a941fa44e8536cd7",
+      "title": "うつろ舟",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%86%E3%81%A4%E3%82%8D%E8%88%9F&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-05T23:08:48+09:00",
+      "summary": "ツイート 114件 ／ 関連: UFO",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "abb719344c5cfad4fd6f9950c7392761",
+      "title": "グリッジドアイズ",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B0%E3%83%AA%E3%83%83%E3%82%B8%E3%83%89%E3%82%A2%E3%82%A4%E3%82%BA&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-05T23:08:48+09:00",
+      "summary": "アニメ・ゲーム・ツイート 401件 ／ 関連: wa、gi",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "4e701a78e0451c4e4c58250778a7c9f8",
+      "title": "おねがいアイプリ",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%8A%E3%81%AD%E3%81%8C%E3%81%84%E3%82%A2%E3%82%A4%E3%83%97%E3%83%AA&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-05T23:08:48+09:00",
+      "summary": "アニメ・ゲーム・ツイート 449件 ／ 関連: 2期制作決定、テレビアニメ、アイプリ2期、アイプリ",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "225fefd8fa23ddfbb9f200b068cd979f",
+      "title": "パレストラ",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%91%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-05T23:08:48+09:00",
+      "summary": "スポーツ・ツイート 1,082件 ／ 関連: カイセド、ケルケズ、チャバリア、ウェルベック、ラヴィア",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "2516013dbefcbf2ee83eae66b7183ba3",
+      "title": "青野拓海、逆転サヨナラ2ランホームランでNPB選抜が決勝進出――アジアウインターリーグ準決勝でファン歓喜、壮絶な延長戦を制し",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/e079474094114e1ab364228f30939edb-1796479200?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-05T23:00:00+09:00",
+      "summary": "NPB選抜の青野拓海が、延長11回裏に逆転サヨナラ2ランホームランを放ち、6-5で台湾山林チームを下し、見事に決勝進出を決めたみたいです！試合の流れは9回と10回に同点に追いつくドキドキ展開で、最後の一撃が本当にカッコよかったとファンは大絶賛しています。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "a13722d7161c704056298d5fa6cefe2b",
+      "title": "「グランディオーゼ・ポルツィオーン号」登場でファン歓喜「カッコ良すぎる」と称賛の声",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/b445ea62c81447cc8bae60548221890c-1796479200?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-05T23:00:00+09:00",
+      "summary": "「グランディオーゼ・ポルツィオーン号」の名前が作品内で明らかになり、マミさんが付けたとされることがSNSで広がり、インパクトの強さが注目されている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "484882591c763ed0319cc84015c7e4cd",
+      "title": "なにわ男子、AAA2026でBest Artist受賞　「日本のアイドルという魂」感動のスピーチにファン歓喜",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/15995660529045df9f6c8ef2c0519d3e-1796479200?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-05T23:00:00+09:00",
+      "summary": "2026年12月5日、AAA2026でなにわ男子がBest Artist賞を受賞し、スピーチで「日本のアイドルという魂を胸に突っ走っていきたい」と熱く語った。レッドカーペットでもキラキラ輝き、ファンから祝福の声が多数上がった。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "dfa884f0b28ccf84ab4a059247e00fd0",
+      "title": "橋本将生、初主演映画『お姉ちゃんの翠くん』舞台挨拶でファン歓喜・眼鏡自撮りが話題に",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/0a3db3bdbf3e4061a5af3a80a23231f9-1796479200?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-05T23:00:00+09:00",
+      "summary": "橋本将生が初主演映画『お姉ちゃんの翠くん』の舞台挨拶を連日こなし、ファンはブログ更新や眼鏡自撮りに大歓喜。ライブビューイングで大画面鑑賞も楽しみ、映画を何度も観ようと盛り上がっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "a8975b91b58f21dd7677ace5c6b6d314",
+      "title": "佐藤日向、大阪で1人飲み中に女性から握手要請と芸能人デビューの期待コメント",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-5af4ace3ba3d3f277a336497?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-05T22:58:41+09:00",
+      "summary": "佐藤日向は大阪の居酒屋で一人飲みをしていた際、隣にいた女性から『手がすごく綺麗、握手してもいい？』と声を掛けられ、さらに『芸能人になれそうだ』と冗談交じりに称賛された。投稿は大阪らしいフレンドリーさとして受け止められ、リプライでは『笑える』『大阪の日常』『応援したい』といった共感や応援の声が多数寄せられ、同様に『もう芸能人だ』と冗談で返すコメントも目立った。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "73d529885de5d5209a92b127a29e7000",
+      "title": "久しぶりの投稿がこんな炎上騒ぎで大変心苦しいのですが… この投稿主の妻です。 年少の息子が幼稚園で描いた絵が、こども絵画コンクールの0〜4歳部門で銀賞を頂き、ルーブル美術館地下ショッピングセンターの催事場にて展示される件…",
+      "url": "https://x.com/guunondai/status/2129181705709969488?utm_source=yjrealtime&utm_medium=search",
+      "source": "Yahoo!リアルタイム検索 X投稿",
+      "published": "2026-12-05T20:50:51+09:00",
+      "summary": "いいね 6,320・リポスト 260・返信 45",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "炎上",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "14289d914b6575c4f107feee3be338ad",
+      "title": "これすごい。 清掃員バカにして炎上してた奴が、金無いアピールでスパチャ催促してるのを叩かれ始めたら体調不良 これ、炎上逸らすためだけじゃなくてクリスマスに大切な人と過ごすためのウォーミングアップの可能性ある。最近体調ずっ…",
+      "url": "https://x.com/chinposky/status/2129007601816072335?utm_source=yjrealtime&utm_medium=search",
+      "source": "Yahoo!リアルタイム検索 X投稿",
+      "published": "2026-12-05T09:19:01+09:00",
+      "summary": "いいね 3,749・リポスト 314・返信 13",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "炎上",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "223c9129604858590c56ce93ba7b1da3",
+      "title": "単身赴任中、中2の長男から「救急車よんだ」「おかあさんがやばい」とLINEが…→急いで東京へ向かう父親の一連の投稿に、読んでるこちらもドキドキする",
+      "url": "https://togetter.com/li/2778984",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T20:08:59+09:00",
+      "summary": "りょーた @ 東京→新潟 単身赴任2年目 @bellryo0211 妻が救急車で運ばれました。 中2の長男からLINE 『救急車よんだ』 『おかあさんがやばい』 今後起こるだろうことを教える。 両親へも連絡し、向かってもらう。 自分は車で新潟から東京へ向かうことに。 救急隊の方から電話。 『脳卒中等の可能性があるので対応できる病...",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "ネットで話題",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "8668319e76da0924478a86f20731281c",
+      "title": "映画『VIVANT』レビュー。「面白さ」への根本的な疑問と、壮大な「社会実験」の果てに待っていたものとは ＜連載：逃げない映画考察＞ | 映画 ねとらぼ",
+      "url": "https://nlab.itmedia.co.jp/cont/articles/4130819/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T19:40:10+09:00",
+      "summary": "「これまでのあらすじ」がない、かなり「一見さんお断り」の内容だった そうした熱狂を生んだ社会実験そのものは興味深い。だが、今回の劇場版を実際に観て筆者個人が抱いたのは、「『VIVANT』という作品そのものが、果たして面白いのか？」という根本的な疑問だった。 そして、ここでもう言ってしまうが、『VIVANT』は...",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "ネットで話題",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "eccb8f64ced6503ad55215349fa1ee7b",
+      "title": "朝の支度に「男性より時間がかかる」高市首相の国会答弁になぜモヤモヤしてしまうのか　女性保守政治家の研究者が示した、意外な読み解き方 | NEWSjp",
+      "url": "https://news.jp/i/1498598947936780770",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T19:35:36+09:00",
+      "summary": "▽「偏見に首相が材料提供してどうするのか」 Ｘで注目を集めたのは、首相発言への怒りの投稿だ。 「女性の社会進出を妨げてきた偏見に、女性首相が材料提供してどうするのか」 「子どもの世話をして家事をこなしながら男性と同じ拘束時間で働いている女性なんて、いくらでもいる」 男性中心社会で踏ん張ってきた自分たち...",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "ネットで話題",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "ba9aa6692b2a67cbce83907131264ff7",
+      "title": "読み終えた瞬間に「生涯これを超える作品にはもう出会えないかもしれない」と思った本はありますか？そんな1冊を教えてください",
+      "url": "https://togetter.com/li/2777599",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T18:00:21+09:00",
+      "summary": "読み終えた瞬間に「生涯これを超える作品にはもう出会えないかもしれない」と思った本はありますか？そんな1冊を教えてください",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "ネットで話題",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "e9503b54b27652a74e5b41953d0926ca",
+      "title": "子どもを産んでからいっしょに家に帰ってきたら、猫が明らかにびっくりしている「うちもそうだったので準備大事！」",
+      "url": "https://togetter.com/li/2778946",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T17:23:53+09:00",
+      "summary": "子どもを産んでからいっしょに家に帰ってきたら、猫が明らかにびっくりしている「うちもそうだったので準備大事！」",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "ネットで話題",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "ec56d8b081c3c1f22072690dc418bc51",
+      "title": "企業のサイバー対応業務、残業上限規制の例外に　政府が指針検討 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T16:34:02+09:00",
+      "summary": "政府は相次ぐサイバー攻撃を受け、エンジニアらに労働基準法が認める時間外・休日労働の例外規定を適用する調整に入った。攻撃の調査・分析や脆弱性対策といった業務にあたる際、法定労働時間を超えて働けるようにする。国家サイバー統括室（NCO）が厚生労働省などと連携して運用指針の検討を進める。指針にサイバー対応...",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "ネットで話題",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "8de61cd88250942a6fe4f93a24ff3f22",
+      "title": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T16:05:21+09:00",
+      "summary": "3　政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。 （「グッド！モーニング」2026年12月5日放送分より） 行政相...",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "ネットで話題",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "2549f3a8f234f3a6d113168fb98a56ee",
+      "title": "「今はスケートのことは考えたくない」フィギュア・佐藤駿がもらした悲痛な思い エキシビションでも笑顔なく…",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RVnZUZ1NXZ2N5MUg5Vk56VzBTOHlYanVuOUtpbklXSnBGRXppVmE3ZFN3WGkzR2kxams4X3pTd21KX1lmLTduUTU3RU5kVFg1T3NJSmZnaVY4T1lzWGlmWjZ3cjdrR3FFMk9uRXRCcThiUnBxbVJnQUM0SQ?oc=5",
+      "source": "日テレNEWS NNN",
+      "published": "2026-11-29T15:53:00+09:00",
+      "summary": "「今はスケートのことは考えたくない」フィギュア・佐藤駿がもらした悲痛な思い エキシビションでも笑顔なく…  日テレNEWS NNN",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "フィギュア",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "d589f2c6668afdf3432865b4fe9910e7",
+      "title": "イラストレーター rurudo氏のオリジナルキャラクターフィギュア「SUGAR GOSPEL ver.」レビュー",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11bUd2VFNJN2RaOXlsZ1lINmRfWkcyTFpTcXh6X1paWlZzcW9RV3hwTHlobkc3RVlNZzR2SXdYVkg1VEhQVnlzekVVekFzaTg4T0VCLWFIQXRaMXRSWGlpU0tWbnNWSkFwdGc?oc=5",
+      "source": "hobby Watch",
+      "published": "2026-11-30T00:00:00+09:00",
+      "summary": "イラストレーター rurudo氏のオリジナルキャラクターフィギュア「SUGAR GOSPEL ver.」レビュー  hobby Watch",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "フィギュア",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "6edb316394fde687f4bcfb0b6fd57f87",
+      "title": "【フィギュア】りくりゅう、木原さん母校訪問「諦めないで」子どもたちへエール…児童から大歓声 - フィギュア写真ニュース",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3dyS0NsNnhjWER5T3NWbzlrSmxGRjd5bnU2bU43VWJRY0dZWF9TU1N3UDVWQ3ZoTUN0RFhJRDVfUF9jekxUaDJGTHJnbzhhYVR4OWR4dE1jbnhLZHVkZHJRLW1lVGVMVEhxdE1KQXEzU242NmMxemR0dlh1QlctMkREVnhjZkpLeVVsbzk1RGNQSzFJN2c?oc=5",
+      "source": "日刊スポーツ",
+      "published": "2026-12-02T13:52:00+09:00",
+      "summary": "【フィギュア】りくりゅう、木原さん母校訪問「諦めないで」子どもたちへエール…児童から大歓声 - フィギュア写真ニュース  日刊スポーツ",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "フィギュア",
+      "first_seen": "2026-12-05T23:08:18.793582+09:00",
+      "lang": "ja"
+    },
     {
       "id": "dca8dc4997f62478ef3593cbcd657490",
       "title": "最高の Apple Vision Pro アプリ",
@@ -1418,7 +1784,16 @@
       "category_label": "💹 投資",
       "keyword": "インデックス投資 最新",
       "first_seen": "2026-12-05T13:08:37.643664+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "Yahoo! JAPAN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjUnNYVHJyWXJoZERrRWxNYmZxR2pTNldkRUhjSzluQzVvaEt4X3FEUmtHUTE2amxWZGMta2laVnNrSjAwRGJpajFoaE5PZFhOd3dmbA?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "dde425b036082b317d640b27ad3dba1b"
+      ]
     },
     {
       "id": "5420b715f836dd9b9919c13e03e6ec1c",
@@ -2521,45 +2896,6 @@
       "lang": "ja"
     },
     {
-      "id": "d2c853bdbf423c27ed6c5c2618efc182",
-      "title": "映画の開始時間を時刻表のように一覧できる「シネマ時刻表」を作った話 - 大西ブログ",
-      "url": "https://onishi.hatenablog.com/entry/2026/12/05/013601",
-      "source": "はてなブックマーク",
-      "published": "2026-12-05T01:37:00+09:00",
-      "summary": "この記事は、onishi アドベントカレンダー 2026 の5記事目です。 京都シネマ時刻表を作りました 昨日に引き続き、今年作った便利サービスの紹介です。 映画館の上映時間を、時刻表のようにまとめて見られるサービス「シネマ時刻表」を作りました。 京都シネマ時刻表 なぜ作ったか 今年の春頃、「名探偵コナンの劇場版の...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-05T09:08:35.740876+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "7f86a4266ccca572cd208e971742e4b1",
-      "title": "アレフ関係者宅でピンポン100回以上　公安調査官、刑事裁判へ：朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVD435H6VD4OIPE00MM.html",
-      "source": "はてなブックマーク",
-      "published": "2026-12-05T01:08:21+09:00",
-      "summary": "オウム真理教の後継団体「アレフ」に関する調査をめぐり、名古屋地裁（梅沢利昭裁判長）は、公安調査庁の調査官ら2人を団体規制法違反（職権乱用）の罪で審判に付す決定を出した。2日付。今後、刑事裁判が開かれ…",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-05T09:08:35.740876+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "af2759ac72dd5cf50314f5208a7a8a68",
-      "title": "ロシア「英仏がカリーニングラード奪取を話し合った」…真偽不明文書を報じた記者「出所は日本だ」",
-      "url": "https://www.yomiuri.co.jp/world/20261204-GYT1T00287/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-05T00:47:21+09:00",
-      "summary": "【読売新聞】　バルト海沿岸にあるロシアの飛び地カリーニングラード州をめぐり、ロシアのプーチン政権が欧州への批判を強めている。真偽不明の文書をもとに「英仏がカリーニングラード奪取を話し合った」などと主張。ウクライナを支援する欧州を好戦",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-05T09:08:35.740876+09:00",
-      "lang": "ja"
-    },
-    {
       "id": "cbda45366def172a59f6e0ae31dab7bc",
       "title": "66",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85YVp3T0RkNHAyOE9reDQ4T281V1A2UnRUZ29HM1F0MGY4Q3lHNmwwQ2J2UEliY2xwQTVNOUFNbGh5WGYyR0RoYjVCd21CLXpiRVE5QWNReXdZUFFjY0lfYnRn?oc=5",
@@ -2879,136 +3215,6 @@
       "lang": "ja"
     },
     {
-      "id": "0166c841a7e3507700707ba52310835c",
-      "title": "ウルライヒ",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A6%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%92&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-05T07:07:36+09:00",
-      "summary": "スポーツ・ツイート 216件 ／ 関連: オリーセ、伊藤洋輝、バイエルン",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "275f10b40b53b46a8a97c1daa8332ebf",
-      "title": "バミューダ",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%90%E3%83%9F%E3%83%A5%E3%83%BC%E3%83%80&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-05T07:07:36+09:00",
-      "summary": "ツイート 118件 ／ 関連: バミューダトライアングル、アメリカ海軍、1945年、飛行機が",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "0bacb8eaac2529096c5f64200ede192d",
-      "title": "ボローニャ",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9C%E3%83%AD%E3%83%BC%E3%83%8B%E3%83%A3&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-05T07:07:36+09:00",
-      "summary": "スポーツ・ツイート 104件 ／ 関連: ディバラ、カストロ",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "20e466501dd0ec772643c7ae270aa257",
-      "title": "の朝は早い",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%AE%E6%9C%9D%E3%81%AF%E6%97%A9%E3%81%84&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-05T07:07:36+09:00",
-      "summary": "ツイート 314件",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "8f21c3cbabedd18ea0ec325dde786339",
-      "title": "ボローニャ、ローマに1-0で勝利　スコルプスキのPKストップに歓喜の声",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/2381f454f2d146c3b82e7fcb27e4201c-1796421600?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T07:00:00+09:00",
-      "summary": "ボローニャがローマを1-0で下し、チームの守備力が光った。PKをスコルプスキが止めたおかげで同点のチャンスが潰れ、唯一のゴールで勝ちを決めた。ローマは決定機を逃したが、ボローニャの根性が光った試合だった。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "eef7a149d07dda309b541754e2d100f3",
-      "title": "毎日新聞社広報担当アカウントが凍結、ユーザーからは軽いコメントが寄せられる",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/f3b951d40bb14f19885277593901ea75-1796421000?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T06:50:00+09:00",
-      "summary": "毎日新聞社広報担当のXアカウントが凍結され、ユーザーからは軽いコメントが寄せられ、凍結の真相や今後の対応が関心を集めている。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "b18cdcbb4e9453e6f0aa8466fae66fee",
-      "title": "「一番くじ ゼルダの伝説 ハイラルコレクション」発売、マスターソード目覚まし時計にファン歓喜",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/c358d0592e40420a88de23f6e30cc7fb-1796421000?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T06:50:00+09:00",
-      "summary": "『一番くじ ゼルダの伝説 ハイラルコレクション』が12月5日からローソンなどで販売開始。マスターソードの目覚まし時計やルピー音付き貯金箱、あきビンのグラスが登場し、早朝に並んだり完売したりとファンの熱狂がSNSに広がっている。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "aa5327e62695b6e72d7f4b2b77686384",
-      "title": "ボローニャ、PKストップでローマに1-0勝利　「スコルプスキやべえ」歓喜の声",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/a4a0e0fbd5e44672a4545f57a70d8257-1796421000?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T06:50:00+09:00",
-      "summary": "ボローニャがローマに1-0で勝ち、スコルプスキのPKストップが話題になっている。マレンのPK失敗でローマは黒星を喫し、ボローニャの守備力が称賛されている。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "04e87b98f8ca14a6aefcdfd0acf0a78f",
-      "title": "NVIDIA、10‑Q提出遅延で株価急落　「7％安」や「8％下落」の声が広がる",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/2b6cf1b6f2e04cf8a4aff811ae41e1ec-1796421000?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T06:50:00+09:00",
-      "summary": "NVIDIAの10‑Q提出が遅れたみたいで、株価が一気に下がっちゃったんだって。みんな「7％安」や「8％下落」ってツイートしてて、半導体株がざわついてる様子。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "5f6481072b98ea155ff88ab01a195e80",
-      "title": "毎日新聞の件。何も考えず「社内基準」って単語脳死で使って育ってきた無能の回答過ぎるし、謝罪も言えないカス基準の会社は廃刊でいいよ。仕事の前に道徳、倫理、常識を勉強しろとしか言えない。",
-      "url": "https://x.com/boku_higuma/status/2128785078063136865?utm_source=yjrealtime&utm_medium=search",
-      "source": "Yahoo!リアルタイム検索 X投稿",
-      "published": "2026-12-04T18:34:48+09:00",
-      "summary": "いいね 1,837・リポスト 207・返信 9",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "謝罪",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "ja"
-    },
-    {
       "id": "d536b18621591066c042851730d1eae7",
       "title": "フィギュア GPファイナル進出者 女子3人 男子1人 ペア1組に",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1US2hUbkxrT3Z2MkpmbWtSOGUxckx0eGNyTldEMURWUkN3M1Y0a05leXhBUjZON0tXTVVSUEwxa3hmb1ZqQnNqTGxQa1NfWUVsNlF6V2hOWElVUFZSNG5V?oc=5",
@@ -3156,84 +3362,6 @@
       "first_seen": "2026-12-05T05:07:08.855447+09:00",
       "lang": "en",
       "title_en": "DistroKid Seeks Dismissal of Universal Music Copyright Lawsuit, Accusing It of Trying to Kill Rival With ‘Superior Value’"
-    },
-    {
-      "id": "b5997b4781b404ec6e4f09de0ca6286e",
-      "title": "ゲーム年齢",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B2%E3%83%BC%E3%83%A0%E5%B9%B4%E9%BD%A2&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-05T05:06:24+09:00",
-      "summary": "アニメ・ゲーム・ツイート 6,776件 ／ 関連: 39歳で、21歳で、30歳で、15歳で、50歳で",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-05T05:07:08.855447+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "e92b44b53e0ed6271ef9a5aa7b671806",
-      "title": "日本U-17代表、齋藤翔と木村風斗の圧巻ゴラッソで追加点、無料ライブ配信が話題に",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-614fe26de15c9fe5fa0f74bc?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T05:06:00+09:00",
-      "summary": "DAZN Japanが、FIFA U-17ワールドカップ日本対コロンビア戦で、齋藤翔の個人技から放たれた圧巻のゴラッソと、続く木村風斗の追加点を紹介し、要無料会員登録の無料ライブ配信を案内した。SNS上では「うまい」「鳥肌もの」「上手すぎる」などの称賛が相次ぎ、両選手のテクニックや今後の準々決勝への期待が高まっている。視聴者は試合のハイライトを何度も見返したいとの声も多く、U-17日本代表の躍進が",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T05:07:08.855447+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "4809722e0d13b885efd676d6c26cada9",
-      "title": "クマムシの驚愕捕食シーンが顕微鏡映像で公開、衝撃の微細殺人現場",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-f0fd5ecb371786d3d83bbf21?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T05:05:56+09:00",
-      "summary": "とあるユーザーが「A microscopic murder scene...」というタイトルで、クマムシが微小な獲物を吸い取る様子を映した顕微鏡動画を投稿した。映像は「血液を吸う」ように見えることから衝撃的と受け止められ、ユーザーは「怖い」「AIか」「クマムシ？」と驚きを示すと同時に、微生物動画が溢れていることやウイルス戦争ゲームのアイデアまで提案する声が上がった。一方で「下らないゴミ動画」などの",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T05:07:08.855447+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "1b1ae866e02854c5cab8e66fafbc7a81",
-      "title": "筋肉増強を実感したユーザーが投稿、重力レンズ効果のジョークが拡散",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-3d0b92d3d1b1c530c4f1f8e8?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T04:55:18+09:00",
-      "summary": "あるユーザーが、最近のトレーニングで筋肉増強の効果を実感したと投稿し、SNS上では「筋密度が高すぎて重力が発生している」や「空間が歪むほどのオーラ」などのジョークが多数寄せられ、称賛と笑いが拡散した。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T05:07:08.855447+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "857026d0b3336de9992311877a570a69",
-      "title": "スビン誕生日祝福続出、ファンが「いつもありがとう」熱狂的な愛情を表明",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/8742dbb2d57f4b66ad81617d3fe7197f-1796413200?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T04:40:00+09:00",
-      "summary": "スビンの誕生日が12月5日にやってきて、ファンがハッシュタグを添えてたくさんの祝福メッセージを投稿したよ。みんな「誕生日おめでとう」や「いつもありがとう」って気持ちを届けている様子が伝わるね。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T05:07:08.855447+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "55501609785224e8083513ff056eecb8",
-      "title": "「量子力学」議論沸騰、観測問題否定や哲学的解釈がツイッターで話題に",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/0ffa98b8840b49c7940522d3bdd458f9-1796412900?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-05T04:35:00+09:00",
-      "summary": "Twitterで量子力学が話題に。観測問題が実在しないと主張するツイートや、哲学的に「人間の営み」だと語る投稿が次々に登場し、賛否が交錯している様子が見られた。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-05T05:07:08.855447+09:00",
-      "lang": "ja"
     },
     {
       "id": "c61cd752f574938f17f462c002af2a29",
@@ -5553,10 +5681,15 @@
         {
           "source": "khb東日本放送",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZZVVsenRmc2Vwd043Z1V5YzJrZHRDQ09PeE50QzJFcWxWUTJiYUprTnFiQjdsOWFYeDlucWQyN2tBSGZHejhqYUhnNm1kaGs?oc=5"
+        },
+        {
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fV01HNFhEY0F5QzRJWFlpRWlwb1dpYlE5ZnQybjd3VzlfLTRYWmt6ZndVRXVVTEZTT2JmUXd6U1VLbjItaFNpU2xoY3JSaFZEdnM1YUhzNUV2ZElwZWIwSTF4NG9XdEw2UXlSNklESHh2UQ?oc=5"
         }
       ],
       "merged_ids": [
-        "256bbcffd45265d8f266a5a3e2140dd9"
+        "256bbcffd45265d8f266a5a3e2140dd9",
+        "e164710adaf11715fb8f254d0d6e201e"
       ]
     },
     {
@@ -6744,7 +6877,16 @@
       "category_label": "💹 投資",
       "keyword": "日経平均 週間",
       "first_seen": "2026-12-04T03:47:34.918416+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "ABEMA",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YNGdqemwyRFpvRHJQTUJTV21ZdkFiSExXeGhBTUEyVHVJazVVYm1icTBmdngtdjh3UmxTMVRybGU4ZDh6S1l0NVFmTW9jNEJCaTFqa3NBak96Tkk?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "27a42a20cb683288bc117c8f1e74a145"
+      ]
     },
     {
       "id": "837753ef7ee0eb6aa977e8a37a4c0f63",
@@ -7844,7 +7986,16 @@
       "category_label": "🏠 住宅・補助金",
       "keyword": "北海道 住宅補助金",
       "first_seen": "2026-12-03T01:45:47.712449+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "ｄメニューニュース",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WUGs1V29QVHRQMHd0NE50aGZtMm80MjVKbWRkNk4tcUtMb0FyZm5iaHNtamRWbG5DRUU5WUZYdGl5OGRKZ0o0cWJTdkcwakNwUkhrb29yTV9Jd3JzX3FpSlN5RmttNjZrSkV3bg?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "b56d0674c91ae51e4ea1cbdfee63bb29"
+      ]
     },
     {
       "id": "8f573848012f70ee49abc29884fe6982",
@@ -10694,135 +10845,6 @@
       "category_label": "🍶 日本酒",
       "keyword": "新着商品",
       "first_seen": "2026-11-30T17:42:39.036076+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d8ddb137e1f7e75ad80994b8128802cb",
-      "title": "大和桜　進取（しんしゅ）　720ml",
-      "url": "https://senmaru.shop-pro.jp/?pid=194729287",
-      "source": "地酒仙丸",
-      "published": "2026-11-24T16:02:35+09:00",
-      "summary": "◇原材料：黄金千貫\n◇蒸留方法：常圧蒸留\n\n今期のテーマは「Fall seven,stand up eight」（七転び八起き）。\n造り麹、甕壺仕込みと、徹底した昔ながらの「手造り」にこだわる大和桜の新酒です。\n新酒ならではの、オイリーで芳醇な芋の香りと、芳ばしく力強い甘み、旨...",
-      "category": "sake",
-      "category_label": "🍶 日本酒",
-      "keyword": "新着商品",
-      "first_seen": "2026-11-30T17:42:39.036076+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "da1e72714e07baf038900803142dcd21",
-      "title": "大和桜　進取（しんしゅ）　1.8L",
-      "url": "https://senmaru.shop-pro.jp/?pid=194729219",
-      "source": "地酒仙丸",
-      "published": "2026-11-24T16:01:20+09:00",
-      "summary": "◇原材料：黄金千貫\n◇蒸留方法：常圧蒸留\n\n今期のテーマは「Fall seven,stand up eight」（七転び八起き）。\n造り麹、甕壺仕込みと、徹底した昔ながらの「手造り」にこだわる大和桜の新酒です。\n新酒ならではの、オイリーで芳醇な芋の香りと、芳ばしく力強い甘み、旨...",
-      "category": "sake",
-      "category_label": "🍶 日本酒",
-      "keyword": "新着商品",
-      "first_seen": "2026-11-30T17:42:39.036076+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "c163dc808965569e1f0b26ece44543e8",
-      "title": "iPhone をアップデートすると CarPlay エクスペリエンスが向上する理由",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVlpM0R3YnZVM0dLdUpubFY5SHZ6dnZQNjNLV1MySTkxSGo1THJpdDZnRXdVVGdZSG1hVUdkUTZtQ0lBTWhUdzUxY1lfYkRpeGRTaHFRSWxPU0lQZkpiZjdjRGxMZ01oQ0ViZ1lYZTFLbEhSTUlLdHFibzRSeExqZw?oc=5",
-      "source": "Engadget",
-      "published": "2026-11-29T01:00:00+09:00",
-      "summary": "Why Updating Your iPhone Can Improve Your CarPlay Experience  Engadget",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
-      "lang": "en",
-      "title_en": "Why Updating Your iPhone Can Improve Your CarPlay Experience"
-    },
-    {
-      "id": "4e9e4bee8ff39c91466c6b9a97686f59",
-      "title": "AmazonのサイバーマンデーセールでAirPods Pro 3が100ドル節約",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzJyaXJPNWtCalF6b1A3enNkSVhTTVdqdXE3Y3pON0RZcGZMU3JvWTdadFFtVVhBSzFyb1RrWXhRS2FObXFzOVlxZENlY0NCUmxmLXUwYV83OTBCbUU2c1Y5aTU4YXpSc0kzOGtKcHVnY2pUR3dGaVptZ3N1Q0hQSU0zb21EWmtIUktkT0Jfak0wX3REcGhGY2FzTERkZ1NqR0ZCMW9FVnpQQW8?oc=5",
-      "source": "AppleInsider",
-      "published": "2026-11-28T23:38:00+09:00",
-      "summary": "Save $100 on AirPods Pro 3 with Amazon's Cyber Monday deal  AppleInsider",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "AirPods",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
-      "lang": "en",
-      "title_en": "Save $100 on AirPods Pro 3 with Amazon's Cyber Monday deal",
-      "related": [
-        {
-          "source": "Mashable",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tMUZhMUpoTVd1TV9rZkptN0ZZVnhEMF9PMWlmV2RZcnd3U0NuN2padkJUMXpDaFZCN1JpQ1lodDlVTzZwVkQxSW9iXzFNRUs5VzF3RllQV085bERYblE5YW9uYmhva2x2RkRlZTIxUQ?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "6938f2b5a4d82badd9dfddc07cd778a0"
-      ]
-    },
-    {
-      "id": "ccf6f86679717026c5f90763aac5a979",
-      "title": "Apple Vision Pro Gaming vs 3 人のライバル、$599.99 から",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWU9CT3NFZFNHYzNfUDZhcVFDWWY5Z2RqOUFSNE1ZRUIxMl9rYVRBU0FrOW9ILXNTaXVYR3ZOOEpONjlhLUNmWERHb3R3VnQ4dGlkSmRGcDJGOFd6c0Rpb3RkekszOUZHYnZXdnBQQzg4cXVyQ2hZN0VSYkpRdmRkR0RaWXFpaXZEN2lF?oc=5",
-      "source": "shattered.io",
-      "published": "2026-11-24T04:11:12+09:00",
-      "summary": "Apple Vision Pro Gaming vs 3 Rivals, From $599.99  shattered.io",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Vision Pro",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
-      "lang": "en",
-      "title_en": "Apple Vision Pro Gaming vs 3 Rivals, From $599.99"
-    },
-    {
-      "id": "bdb7fa466ba2e3df17982a059181e191",
-      "title": "札幌環状高速の期成会発足 地下道案、事業費1兆円近く 財源や用地に課題",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFT3A2RU5YeGRTTFdiYVFmWFRLWXo0V0VSdWxhbktySWhXODJlV3NpTjI1SWJyOWhXLXVEdnNRcUZBWTQ5eExRWnUxVlRxazU3RE1aTGxHckJSUQ?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-11-28T22:43:03+09:00",
-      "summary": "札幌環状高速の期成会発足 地下道案、事業費1兆円近く 財源や用地に課題  北海道新聞デジタル",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌市 再開発",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "c086fb4f0460c760f4da6e6dd8dbcb26",
-      "title": "【12月着工】JR富士駅北口の再開発工事を前に起工式 複合施設や富士山が眺められる広場設置へ（静岡・富士市）",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xeEU1M0E4b0kwZVFYenlaTi1aMzVQLWJRM3pKN0VQZV9vWVNpRm9xTFp4MDA0YXVxS240Z05KQzl4U0pGbTMzMXAwdw?oc=5",
-      "source": "TVer",
-      "published": "2026-11-29T12:25:30+09:00",
-      "summary": "【12月着工】JR富士駅北口の再開発工事を前に起工式 複合施設や富士山が眺められる広場設置へ（静岡・富士市）  TVer",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌市 再開発",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "b281a92772c1494c3053dbfd2dd3c850",
-      "title": "建設リサイクル法の届出",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KWC1LcnVldlA3WmZ5RVRPdXYzQk9MZ3FwbUpQVmU3YUlBYmZscDNCSjZYN2lnb281SDNDdXlMcmZrYm5iWmlnZlBUSmt1VGFpcGlYU0JR?oc=5",
-      "source": "札幌市",
-      "published": "2026-11-25T17:00:00+09:00",
-      "summary": "",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "北海道 建築計画",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "b47d8e952c8d5ad72fd10b43089e9196",
-      "title": "森にツリーハウス、夜は古民家居酒屋 北海道・仁木町「ノチウアウトドアPARK」で初の年越しキャンプ：あさってキャンプ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CY054SEFKU1J1cThKNDhmRWR1bTRTWnU4c29HT0pwTkhJbEM0WHFGekRxdjQzNHZaZzNoMXZ3V3pBQWhrMzV3aVAwZnloWTZFN1dSVlJKeDhLQQ?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-11-23T18:00:00+09:00",
-      "summary": "森にツリーハウス、夜は古民家居酒屋 北海道・仁木町「ノチウアウトドアPARK」で初の年越しキャンプ：あさってキャンプ  北海道新聞デジタル",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 アウトドア イベント",
-      "first_seen": "2026-11-30T11:12:07.053280+09:00",
       "lang": "ja"
     }
   ]
