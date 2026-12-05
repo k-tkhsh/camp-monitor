@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-05T11:09:41.599983+09:00",
-  "last_run_new_count": 34,
+  "last_updated": "2026-12-05T13:08:03.154897+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "cd39f3c7e84a257fd4c099834a2d1010",
+      "title": "🌾日本酒 新着❄ 青森県弘前市 六花酒造様より 「杜來 あおもりテロワール 微発泡」 が入荷しました 元々蔵でも甘さと酸味が白ワインを思わせると表現しているあおもりテロワールの微発泡バージョン アルコ…",
+      "url": "https://x.com/sakenomarumi/status/2129048121766514762?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-05T12:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-05T13:07:45.901115+09:00",
+      "lang": "ja"
+    },
     {
       "id": "59c96b4fe4edefe46566b6f7e37955d4",
       "title": "AirPods Pro 3のブラックフライデー価格は依然として過去最低の149ドル",
@@ -10813,19 +10826,6 @@
       "source": "野村證券",
       "published": "2026-11-27T17:00:00+09:00",
       "summary": "野村證券の日銀見通しを変更 9月利上げをメインシナリオに、年内2回利上げのリスクシナリオも 野村證券・森田京平  野村證券",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "金利 政策",
-      "first_seen": "2026-11-30T05:26:06.232443+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d4550a4f46d010deb6ab0c6733c89368",
-      "title": "日銀利上げ「12月と27年3月」で政策金利は1.75％、物価“2％定着”シナリオで重要度増す高市財政政策 | 日銀 早耳深掘",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MdDhHd1IxUWs0Zi1aWnpSMEdCWU5RYm5waS05UEJBOUZPbU5QN1RuR1phaEN3cW9GOEJoWlo5eXJsdkZWVVN3VkUzVGI?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-30T04:20:00+09:00",
-      "summary": "日銀利上げ「12月と27年3月」で政策金利は1.75％、物価“2％定着”シナリオで重要度増す高市財政政策 | 日銀 早耳深掘  ダイヤモンド・オンライン",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "金利 政策",
