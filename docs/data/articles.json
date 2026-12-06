@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-06T11:10:38.001707+09:00",
-  "last_run_new_count": 29,
+  "last_updated": "2026-12-06T13:09:27.525643+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "5c51095d2845b755cf7562e2ca6af66e",
+      "title": "🌾日本酒 新着❄ 秋田県大仙市 秋田清酒様より 「出羽鶴 純米大吟醸生 Silent Night」 が入荷しました 出羽鶴蔵の冬の純米大吟醸。しぼりたての生原酒です Silent Nightで静かな…",
+      "url": "https://x.com/sakenomarumi/status/2129410499846816122?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-06T12:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-06T13:09:09.997237+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "3d07656fa804ea3a735aed8edddba8ab",
+      "title": "共栄堂　K25AK_RZ （ロゼ）750ｍｌ",
+      "url": "https://senmaru.shop-pro.jp/?pid=195099756",
+      "source": "地酒仙丸",
+      "published": "2026-12-06T12:41:07+09:00",
+      "summary": "◇品種:非公開\n◇産地:山形県+甲州市+山梨市\n◇Alcool:11％\n◇F-SO2：5ppm\n◇T-SO2：20ppm以下\n\n※ブドウ品種等、詳細は当店には知らされておりますが、先入観なく気軽にナチュールワインを楽しんでいただきたいとの思いから、非公開としています。",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-06T13:09:09.997237+09:00",
+      "lang": "ja"
+    },
     {
       "id": "3e6500b6d12dbb1d2c73de7e07cfc44b",
       "title": "【想定利回り9.98%・1DK×24戸】地下鉄東豊線「栄町」",
@@ -10830,34 +10856,6 @@
       "first_seen": "2026-11-30T21:17:54.653273+09:00",
       "lang": "en",
       "title_en": "Apple Watch Ultra 4 Hits New Best-Ever Price of $649.99 for Black Friday"
-    },
-    {
-      "id": "f3cd6957c6fe242cc34b902ff1980ccb",
-      "title": "Apple Watch SE 3 と Series 12: このホリデーシーズンにはどちらを買うべきですか?",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXFhaFVoRDFwcnZiOWI0MHdYdnZxX2otMndUdkRvVEdvai15VXpLbGhRYWpyRjNxUC1nQnlmcHd5a0FLR1EtdEI3RzRXOG8wemhlR1lSMmFwanJpQ3Jmd0VxT1dyZnk4a3V1RFg2cUl4bG1rcjRJNTdkR2FOVHkyT3RwR0pUUG85QnNreTVmZVRPSGNUQ01zdHZGcnAzT2RMVUpYVA?oc=5",
-      "source": "9to5Mac",
-      "published": "2026-11-24T05:26:00+09:00",
-      "summary": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?  9to5Mac",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Watch",
-      "first_seen": "2026-11-30T21:17:54.653273+09:00",
-      "lang": "en",
-      "title_en": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?"
-    },
-    {
-      "id": "e37474661e4bd9eec17ff259ad6bfcf5",
-      "title": "Apple Watch のブラック フライデー ベスト セールは 179 ドルから始まり、最大 250 ドル割引になります",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN19wS2ZQS3Y4OHpLUWNTTzBSTEd2YzZ5ME5wRjc1VVgzRXJWUXBza3VTVnFJNXVIMFZqXzlaNE50NDVZY2hINjBELWxGSHVhMDNSY2lTRXRKN3VJUDNDbEwyM3BxOTFoMVRyRzJLZWlPZjZxeFg1R3YtenJuaTZuYkhPbWFmSW5lekp3SzBfZnhuYV9mMHlucjZ1cnd6bHRKTV9SSGNCcTdzZFlndHNZ?oc=5",
-      "source": "AppleInsider",
-      "published": "2026-11-28T06:51:00+09:00",
-      "summary": "Best Black Friday Apple Watch deals start at $179 with up to $250 off  AppleInsider",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Watch",
-      "first_seen": "2026-11-30T21:17:54.653273+09:00",
-      "lang": "en",
-      "title_en": "Best Black Friday Apple Watch deals start at $179 with up to $250 off"
     }
   ]
 }
