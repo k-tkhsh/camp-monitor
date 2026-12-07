@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-07T09:12:28.998923+09:00",
-  "last_run_new_count": 7,
+  "last_updated": "2026-12-07T11:10:55.103134+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "e98cd6e506f21384ae2fce7e3baaf6d7",
+      "title": "🌾日本酒 新着❄ 石川県白山市 菊姫様より 「菊姫 にごり酒」 が入荷しました にごり酒ラヴァーの皆様、お待たせしました 今年も変わらず見るからにたまらない、たっぷりのに・ご・り お値段も変わらず、なんとお求めや…",
+      "url": "https://x.com/sakenomarumi/status/2129742688266211391?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-07T10:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-07T11:10:37.338771+09:00",
+      "lang": "ja"
+    },
     {
       "id": "7a6125e0a6f96fd7617470698c9d667f",
       "title": "Apple iPhone 18の発売日：2027年3月 新たな報道を受けて発売に圧力がかかる",
@@ -10832,20 +10845,6 @@
       "first_seen": "2026-12-02T06:02:24.520331+09:00",
       "lang": "en",
       "title_en": "BumaStemra sues AI music company YourNeuroTune over Suno-generated tracks “that would not exist without the work of our members”"
-    },
-    {
-      "id": "c09e042ed166fa9b9f7730ae983db21c",
-      "title": "ザ・チックス、AI音楽プラットフォームSunoに対するジェイソン・イズベルの訴訟に参加",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOallNbjRZWDRxb0g3VGFDV3ZTU0RUdGhRU0FyVzFPQ0poODZTbndKRTEyaF9nandwRlRjZG1ybnRFN0x4ZU0zMERhdEVtVTY2c19mQUpMTFhCcmczR2V1RS05Z0dhM2ZNVS1tbHM3MVlwQU1mOUVyWW5Lblp4NjVYX3R1a2NJek1Ga3FpNXY1T3pTV25sd19oUDFiTmt2QzRsaHkwbnhaN21EV1JX?oc=5",
-      "source": "CelebrityAccess",
-      "published": "2026-11-29T01:51:46+09:00",
-      "summary": "The Chicks Join Jason Isbell’s Lawsuit Against AI Music Platform Suno  CelebrityAccess",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Suno AI music",
-      "first_seen": "2026-12-02T06:02:24.520331+09:00",
-      "lang": "en",
-      "title_en": "The Chicks Join Jason Isbell’s Lawsuit Against AI Music Platform Suno"
     }
   ]
 }
