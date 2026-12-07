@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-07T11:12:28.865333+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-07T13:10:58.247730+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "691fbc6c79b7a85250b3c5465b8e347d",
+      "title": "🌾日本酒 新着❄ 長野県北安曇郡松川村 甍酒蔵様より 「甍 黒 無濾過原酒 生酒」 が入荷しました イラカシリーズの王道、黒から今年の新酒、生酒が登場です ラベルも白の差し色が入りましたね。もろみの白か、…",
+      "url": "https://x.com/sakenomarumi/status/2129772895094128951?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-07T12:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-07T13:10:38.401924+09:00",
+      "lang": "ja"
+    },
     {
       "id": "0cc9c492e25f27aba0f5d73b0de55c8f",
       "title": "Apple AirPods ブラックフライデーのベストセール：AirPods Pro 3 は 149 ドル",
@@ -10828,19 +10841,6 @@
       "source": "CoinDesk",
       "published": "2026-12-01T13:24:00+09:00",
       "summary": "トランプ・メディア、保有ビットコインを担保に4億5000万ドル借り入れ BTC購入資金に充てた借入金を返済へ  CoinDesk",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "インデックス投資 最新",
-      "first_seen": "2026-12-02T06:02:24.520331+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "e5759a29054722d2e619934f588e0c2e",
-      "title": "Strategy（MSTR）のMSCI株価指数からの撤退がビットコイン価格に下押し圧力をかける可能性：Crypto Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1F4dTdOMUNQOGphZ2l5YkhOeUI0cFUxOEJRSWM1dUNvR0xPVG14dXZnN3dwMlJ1Zjljem02N1lFYTgyOEhaQkdpaTZfeUtLa05hWEpoc0RzeGl1UmhDSThnU0tUb0s3Tkg5cWIzdGlBS2FkaHFTTGdnUE1CV0x2TzJ6ajhZRlpJdE1JQkRBTlJKdkNJMzNNeXY4U0ltdWh2cFFna2pCSlQ?oc=5",
-      "source": "CoinDesk",
-      "published": "2026-11-30T21:53:27+09:00",
-      "summary": "Strategy（MSTR）のMSCI株価指数からの撤退がビットコイン価格に下押し圧力をかける可能性：Crypto Daily  CoinDesk",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "インデックス投資 最新",
