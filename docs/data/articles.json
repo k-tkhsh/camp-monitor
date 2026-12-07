@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-07T13:12:26.407435+09:00",
-  "last_run_new_count": 35,
+  "last_updated": "2026-12-07T15:11:07.197061+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "d7cde0939b0ebc8d765afbfc74b7c00b",
+      "title": "🌾日本酒 新着❄ 新潟県妙高市 千代の光酒造様より 「千代の光 しぼりたて 純米 生」 が入荷しました このみずみずしさや弾ける躍動感を感じる『生』の文字 フレッシュな中に甘みも感じるしぼりた…",
+      "url": "https://x.com/sakenomarumi/status/2129803090987831729?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-07T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-07T15:10:51.269545+09:00",
+      "lang": "ja"
+    },
     {
       "id": "614eb3309d6ed2d94afa075bd6ff22e5",
       "title": "自動販売機にマルチロッカー 活用広がる駅の空きスペース 効果や狙いはどこに… 北海道札幌市",
@@ -10831,19 +10844,6 @@
       "category": "sapporo",
       "category_label": "🏗️ 札幌",
       "keyword": "札幌 都市計画",
-      "first_seen": "2026-12-02T06:02:24.520331+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d1b7545abcbfff0574f79276685cb284",
-      "title": "新得サホロリゾートスキー場が今季オープン、初日は2コース開放",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0Mjl1Szh5MF8wN1NGU3JyNC1aeU1iOG1NVXU3MHlwWGN2Y3VSVWZuYU9idnE0blVfalpuMG9RNUlUeUVNLUlnQ3hRX3Z4Y2tXNzhsMWVOb3BYQQ?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-12-01T12:23:03+09:00",
-      "summary": "新得サホロリゾートスキー場が今季オープン、初日は2コース開放  北海道新聞デジタル",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 キャンプ場 オープン",
       "first_seen": "2026-12-02T06:02:24.520331+09:00",
       "lang": "ja"
     }
