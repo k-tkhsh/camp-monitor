@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-08T09:43:16.913160+09:00",
-  "last_run_new_count": 42,
+  "last_updated": "2026-12-08T11:12:35.707475+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "7af3313625c558f6a2011fc1cb49c097",
+      "title": "大阪到着。 暑い。20℃。 札幌補正があるとはいえ暑すぎる",
+      "url": "https://x.com/nemotoshoten/status/2127626496286376439?utm_source=yjrealtime&utm_medium=search",
+      "source": "北海道根本商店（X）",
+      "published": "2026-12-01T13:51:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "北海道根本商店",
+      "first_seen": "2026-12-08T11:12:18.150802+09:00",
+      "lang": "ja"
+    },
     {
       "id": "fdcd4f9d92514c373f17ff77cdbc5520",
       "title": "あなたの iPhone には iOS 27 が搭載されていますが、今後どのような新機能が登場するのでしょうか?",
@@ -10714,19 +10727,6 @@
       "url": "https://x.com/sakenomarumi/status/2127613665981747521?utm_source=yjrealtime&utm_medium=search",
       "source": "酒のマルミ（X）",
       "published": "2026-12-01T13:00:01+09:00",
-      "summary": "",
-      "category": "sake",
-      "category_label": "🍶 日本酒",
-      "keyword": "酒のマルミ",
-      "first_seen": "2026-12-04T10:13:27.611477+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "9f781a9a8e2f6be8d72557b6bb2f77dc",
-      "title": "🌾日本酒 新着❄ 新潟県長岡市 河忠酒造様より 「想天坊 純米酒 にごり生酒」 が入荷しました 青いラベルのしぼりたてに対して、緑のラベルも\"高嶺錦\"使用のしぼりたて。ただこちら、にごりが含まれます…",
-      "url": "https://x.com/sakenomarumi/status/2127598586376421632?utm_source=yjrealtime&utm_medium=search",
-      "source": "酒のマルミ（X）",
-      "published": "2026-12-01T12:00:06+09:00",
       "summary": "",
       "category": "sake",
       "category_label": "🍶 日本酒",
