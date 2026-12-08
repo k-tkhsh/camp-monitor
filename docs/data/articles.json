@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-08T17:43:41.706021+09:00",
-  "last_run_new_count": 38,
+  "last_updated": "2026-12-08T19:13:06.254944+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "6344f1bebe926e1541424f1bcd792ae9",
+      "title": "🌾日本酒 新着❄ 秋田県由利本荘市 齋彌酒造店様より 「雪の茅舎 純米吟醸 生酒」 が入荷しました 皆様は日本酒ヌーボーは解禁されましたか？ 雪の茅舎の文字も普段の青色と違いピンク色に輝いている…",
+      "url": "https://x.com/sakenomarumi/status/2128655536111706432?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-04T10:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-08T19:12:48.478871+09:00",
+      "lang": "ja"
+    },
     {
       "id": "738bbd46c6583cd7b0c7adc920b87cf8",
       "title": "札幌開建 創成川通の今冬の除雪を強化へ 都心アクセス道路工事の混雑緩和",
@@ -10694,28 +10707,6 @@
       "keyword": "NISA 新着",
       "first_seen": "2026-12-04T13:06:18.753945+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "3d1ab3fd15872469eae0157a8e008f91",
-      "title": "2027年の日本株5選：AI物色の次は医薬品、小売・外食、建設・不動産",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XLUtVaEpCMTc5NHN3RkFFTEVLSVpTdkQ3bU0tSUU0dXV3RVhvRUNxYWs5TENvMHFSeFQzQjcwdU1KUFNlNTRXZXdMR3c2MjV5d2k4ZzR0eHh0dw?oc=5",
-      "source": "media.rakuten-sec.net",
-      "published": "2026-12-04T13:00:00+09:00",
-      "summary": "2027年の日本株5選：AI物色の次は医薬品、小売・外食、建設・不動産  media.rakuten-sec.net",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "NISA 新着",
-      "first_seen": "2026-12-04T13:06:18.753945+09:00",
-      "lang": "ja",
-      "related": [
-        {
-          "source": "トウシル",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XLUtVaEpCMTc5NHN3RkFFTEVLSVpTdkQ3bU0tSUU0dXV3RVhvRUNxYWs5TENvMHFSeFQzQjcwdU1KUFNlNTRXZXdMR3c2MjV5d2k4ZzR0eHh0dw?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "b5dc3e381a2465cec43bc738d832dec1"
-      ]
     }
   ]
 }
