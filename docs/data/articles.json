@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-08T13:43:20.854804+09:00",
-  "last_run_new_count": 32,
+  "last_updated": "2026-12-08T15:13:01.436580+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "d04add343be3b934b8fd4131a2a3e0a9",
+      "title": "🌾日本酒 新着❄ 長野県諏訪市 宮坂醸造様より 「MIYASAKA 美山錦 しぼりたて生原酒」 が入荷しました 7号酵母発祥で『真澄』の銘柄を醸す信州諏訪の酒蔵、宮坂醸造様。その蔵の名前を…",
+      "url": "https://x.com/sakenomarumi/status/2130165482196193310?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-08T14:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-08T15:12:47.840424+09:00",
+      "lang": "ja"
+    },
     {
       "id": "c5af7485f9a197e9adec50b0b5fdfedd",
       "title": "【札幌・篠路】地元民がガチで選ぶ「世界に一つだけの味」TOP3！秘伝のホイコーローから圧巻の極厚チャーシュー麺まで",
@@ -10714,20 +10727,6 @@
       "first_seen": "2026-12-04T11:06:09.648933+09:00",
       "lang": "en",
       "title_en": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac"
-    },
-    {
-      "id": "34cb5c3231a409762bbaf33410406021",
-      "title": "Apple Arcade には、Plants vs. Zombies や Balatro スタイルのソリティアを含む 4 つのゲームが追加されます",
-      "url": "https://9to5mac.com/2026/12/03/apple-arcade-adds-four-games-including-plants-vs-zombies-and-a-balatro-style-solitaire/",
-      "source": "9to5Mac",
-      "published": "2026-12-04T06:21:04+09:00",
-      "summary": "Apple Arcade subscribers have four more games to choose from starting today, two of which are brand-new releases. Here are the details.\n\n\n\n more…",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-04T11:06:09.648933+09:00",
-      "lang": "en",
-      "title_en": "Apple Arcade adds four games, including Plants vs. Zombies and a Balatro-style solitaire"
     }
   ]
 }
