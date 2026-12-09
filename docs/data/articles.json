@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-09T17:45:39.708052+09:00",
-  "last_run_new_count": 50,
+  "last_updated": "2026-12-09T19:14:58.541063+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "8073abcac68acdb802935c496c393caa",
+      "title": "🌾日本酒 新着❄ 秋田県由利本荘市 齋彌酒造店様より 「雪の茅舎 初春大入」 が入荷しました 未の絵馬付き。金箔付きなのでお酒を注いだ酒器の中に飾り入れても良いですね。冷蔵庫など涼しい場所で定温…",
+      "url": "https://x.com/sakenomarumi/status/2128685740938629491?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-04T12:00:04+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-09T19:14:44.131210+09:00",
+      "lang": "ja"
+    },
     {
       "id": "4f3cba59078100f58e86957cb3945d07",
       "title": "Apple初のタッチスクリーンMacBook Proはすでに300ドルオフ",
@@ -10764,19 +10777,6 @@
       "category": "sapporo",
       "category_label": "🏗️ 札幌",
       "keyword": "札幌 商業施設 オープン",
-      "first_seen": "2026-12-05T23:08:18.793582+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "3060b1cadecd1ac548c6cdebfe2e8388",
-      "title": "「プレミスト鷺沼」販売開始",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YdEo4SUo5LVRVRDZNRmJ3cWVDeUEwREYzRFlUaVREM0g2NnRSUGdrUTI3dDBWaW1qYW9vYloydHkxbno1Wm1meGJHQXY2cldEM0pnRWtUTkcxQQ?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-12-04T10:26:00+09:00",
-      "summary": "「プレミスト鷺沼」販売開始  北海道新聞デジタル",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "北海道 建築計画",
       "first_seen": "2026-12-05T23:08:18.793582+09:00",
       "lang": "ja"
     }
