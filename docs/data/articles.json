@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-09T09:44:57.245714+09:00",
-  "last_run_new_count": 38,
+  "last_updated": "2026-12-09T11:14:10.061633+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "ef101c91347f169d6b91bd96f490e695",
+      "title": "🌾日本酒 新着❄ 静岡県掛川市 土井酒造場様より 「開運 無濾過純米 生酒 山田錦」 が入荷しました 今年はどんな良いことがありましたか？ なんて、1年を振り返る時期になってますね。運が良かった人も…",
+      "url": "https://x.com/sakenomarumi/status/2130105078639907205?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-08T10:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-09T11:13:53.687263+09:00",
+      "lang": "ja"
+    },
     {
       "id": "6ecef195413a8ebca0fa1b67c23add32",
       "title": "iPhone Duo 1 か月レビュー: Apple は間違っていた",
@@ -10763,20 +10776,6 @@
       "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-05T07:07:11.372880+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "a34a34268155214c8bf6c37fe054ea79",
-      "title": "英国グループPRS、AI Music Co.のスノが著作権侵害を主張",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oSHRna2dZbmVWb0t1NGVHS0pQc2hITk1kWXFfemUtZll3VHFBa0tuYU1uc2hlRG9OMWpWeDdJcmZWajdNWVo1SUxzMW9idWthLXJIaDhB0gFWQVVfeXFMTmhIdGdrZ1luZVZvS3U0ZUdLSlBzaEhOTWRZcV96ZS1mWXdUcUFrS25hTW5zaGVEb04xalZ4N0lyZlZqN01ZWjVJTHMxb2J1a2EtckhoOEE?oc=5",
-      "source": "Law360",
-      "published": "2026-12-05T04:03:00+09:00",
-      "summary": "UK Group PRS Alleges AI Music Co. Suno Violates Copyright  Law360",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "AI music copyright",
-      "first_seen": "2026-12-05T07:07:11.372880+09:00",
-      "lang": "en",
-      "title_en": "UK Group PRS Alleges AI Music Co. Suno Violates Copyright"
     }
   ]
 }
