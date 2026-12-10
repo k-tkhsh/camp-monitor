@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-10T13:47:05.235251+09:00",
-  "last_run_new_count": 37,
+  "last_updated": "2026-12-10T15:16:15.463630+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "fd6b110a1ec6f9d51deb0e2f0338cea5",
+      "title": "🌾日本酒 新着❄ 山形県東根市 六歌仙様より 「山法師 純米吟醸 あらばしり生酒」 が入荷しました 山法師のしぼりたて、更に搾りの中でも最初に出てくる荒走りの部分です 酒米や精米歩合は定番の純吟と同じ…",
+      "url": "https://x.com/sakenomarumi/status/2130890254311976960?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-10T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-10T15:15:58.439628+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "d7cde0939b0ebc8d765afbfc74b7c00b",
+      "title": "🌾日本酒 新着❄ 新潟県妙高市 千代の光酒造様より 「千代の光 しぼりたて 純米 生」 が入荷しました このみずみずしさや弾ける躍動感を感じる『生』の文字 フレッシュな中に甘みも感じるしぼりた…",
+      "url": "https://x.com/sakenomarumi/status/2129803090987831729?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-07T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-10T15:15:58.439628+09:00",
+      "lang": "ja"
+    },
     {
       "id": "041582fe7798dd655f9b81e049ba0cba",
       "title": "1年前にANTI-MacBookを購入しました。ここに良いもの、悪いもの、そして醜いものがあります。 |マイケル スウェンゲル著 | 2026 年 12 月",
@@ -10780,32 +10806,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "日経平均 週間",
-      "first_seen": "2026-12-07T17:41:10.752769+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "e72c6247e7b067b5c885835bddbea496",
-      "title": "非上場株の相続見直し反対 自民、投資抑制を懸念",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YQTlSTDFwR25IYkRPQUI5X3Q4ZE1scDc5YWROWnZ3T3lSQ29LVDhGTTVKa1FnTE5RNGIybE81M1NDV3dXWnczSUxrSGpSSkZGSXNMTGZVSWtta0FwZ2E2NXVUNUlxN3pFcXc?oc=5",
-      "source": "山陽新聞",
-      "published": "2026-12-06T15:40:47+09:00",
-      "summary": "非上場株の相続見直し反対 自民、投資抑制を懸念  山陽新聞",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "税制改正 投資",
-      "first_seen": "2026-12-07T17:41:10.752769+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "160d2da68eaefe47d32289b3c079d511",
-      "title": "純資産1.3兆円超！「たわらノーロード先進国株式」の連動指数は「オールカントリー」とは違う？ 組み入れ銘柄や注意点もまとめて解説！(Finasee)",
-      "url": "https://news.yahoo.co.jp/articles/ed8e1b9a8c749a94bf2d3b13c3991e2a6cdf55dc?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-07T17:30:44+09:00",
-      "summary": "NISAの普及で投資信託は身近になった。しかし、どの商品が自分に合っているのかを見極めるのは難しい。長期投資家に支持される投資信託にはどんな魅力があり、またなぜ支持されているのか。ここでは、アセットマ",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-07T17:41:10.752769+09:00",
       "lang": "ja"
     }
