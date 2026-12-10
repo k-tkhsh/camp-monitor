@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-10T15:47:05.708434+09:00",
-  "last_run_new_count": 28,
+  "last_updated": "2026-12-10T17:16:35.463367+09:00",
+  "last_run_new_count": 3,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "f5fb054a361b832c28552e30be579eb5",
+      "title": "東魁盛 純米吟醸 自社田 五百万石 生原酒　720ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195177353",
+      "source": "地酒仙丸",
+      "published": "2026-12-10T16:19:34+09:00",
+      "summary": "◇使用米：「五百万石」（自社田）\n◇精米歩合：60％\n◇アルコール度数：15度\n\n自社田「五百万石」を使用した純米吟醸です。\nイソアミル系の、バナナやメロンのような香り、生原酒らしく少しピリッと感じるフレッシュさもあります。\nジューシーでフルーティーな日本酒...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-10T17:16:21.980953+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "59c19408c1062898cd6f8dba314a2d98",
+      "title": "東魁盛 純米吟醸 自社田 五百万石 生原酒　　1.8L",
+      "url": "https://senmaru.shop-pro.jp/?pid=195177334",
+      "source": "地酒仙丸",
+      "published": "2026-12-10T16:18:42+09:00",
+      "summary": "◇使用米：「五百万石」（自社田）\n◇精米歩合：60％\n◇アルコール度数：15度\n\n自社田「五百万石」を使用した純米吟醸です。\nイソアミル系の、バナナやメロンのような香り、生原酒らしく少しピリッと感じるフレッシュさもあります。\nジューシーでフルーティーな日本酒...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-10T17:16:21.980953+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "9bc45975cbec4d307ce8e1858bb54791",
+      "title": "作田 特別純米酒  雪にごり 720ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195176600",
+      "source": "地酒仙丸",
+      "published": "2026-12-10T16:03:32+09:00",
+      "summary": "※「作田純米吟醸酒雪にごり」は活性生原酒です。\n発送の際はクール便（＋675円）のみの対応といたします。\n\n◇使用米：青森県産米\n◇アルコール度数：14〜15％ \n◇精米歩合：60％\n\n雪のように淡く真似らかな特別純米にごり。\n軽快でありながら、お米の旨味も豊かに感...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-10T17:16:21.980953+09:00",
+      "lang": "ja"
+    },
     {
       "id": "8eb1c87195da98d5327d3d5f0d054845",
       "title": "Apple (AAPL)、iPhone Duo 発売から6週間で修理部品不足に直面",
@@ -10765,46 +10804,6 @@
       "first_seen": "2026-12-07T17:41:10.752769+09:00",
       "lang": "en",
       "title_en": "WhatsApp Just Cut Off Support For iPhones Running iOS 15.1 — Check Yours Now"
-    },
-    {
-      "id": "26bd7148e87578f8f2d2caf220fd8efe",
-      "title": "Apple Watch Series 12とSE 3がサイバーマンデーで史上最低価格に",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFR2Wk1xOElVN0phQmJRTFgtZ2x2dzlVVHNBUHV0UXNpY053ZWhSUTFYLWc1NmxOM1FMd1BUcUxrbzdSS3JaLUllcHBvVHZieWZ5ZFZHVkRLSzNFTVl2dUtYYlA2WkJyNkNpVmFkTFpBREhmNkIyOEtmQ2k3dkZpMlZRQkFqbmRJYnlHYjQ5eXZFbmNyVFE?oc=5",
-      "source": "Business Insider",
-      "published": "2026-11-30T20:01:00+09:00",
-      "summary": "The Apple Watch Series 12 and SE 3 are at all-time low prices for Cyber Monday  Business Insider",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Watch",
-      "first_seen": "2026-12-07T17:41:10.752769+09:00",
-      "lang": "en",
-      "title_en": "The Apple Watch Series 12 and SE 3 are at all-time low prices for Cyber Monday"
-    },
-    {
-      "id": "d7fff201eb77995774c1ceedf9b84b55",
-      "title": "新MICE施設整備の概要",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpaHpDQ2FQSmV1bjRYVlQxbllyVXBlanR1c0s5ZUpSR3ZNMTF6SElLeVlWNVJXWU10SzU0YU5EeWRQMVo1dTRMNjZWNXZHNER2Y00yZnMtTkZRUWRLYVhIQzdGblRHLXJRRmc?oc=5",
-      "source": "札幌市",
-      "published": "2026-12-02T17:00:00+09:00",
-      "summary": "",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌市 再開発",
-      "first_seen": "2026-12-07T17:41:10.752769+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "79f90ff9f9e15d487c6c04d4e821151c",
-      "title": "UDトラックス北海道、総工費5億円で小樽市銭函に複合型室内練習場、2027年10月開業",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NFJ1bFI4ZFpTd1NYU0U4Qllubjk5RXQ2UFRBWFRiRGdKMUhzYWdXb1VsWloxUzR2YWlDZlZUR1BhclhwaFNNT0hhYmdZa0Zrb1RpYjMxVjBGZw?oc=5",
-      "source": "リアルエコノミー",
-      "published": "2026-12-01T07:30:00+09:00",
-      "summary": "UDトラックス北海道、総工費5億円で小樽市銭函に複合型室内練習場、2027年10月開業  リアルエコノミー",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌 商業施設 オープン",
-      "first_seen": "2026-12-07T17:41:10.752769+09:00",
-      "lang": "ja"
     }
   ]
 }
