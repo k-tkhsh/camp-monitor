@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-10T09:46:40.300940+09:00",
-  "last_run_new_count": 48,
+  "last_updated": "2026-12-10T11:16:15.043017+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "0ef14f1eef7586ab0b73e4d6db8ba1df",
+      "title": "🌾日本酒 新着🌾 秋田県横手市 日の丸醸造様より 「まんさくの花 純米吟醸 MK-X」 が入荷しました MK-X、正式はMansakunohana Koubo project-X。地上の星が…",
+      "url": "https://x.com/sakenomarumi/status/2130497682355507219?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-09T12:00:04+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-10T11:15:58.352878+09:00",
+      "lang": "ja"
+    },
     {
       "id": "39ce94c457fd10bd9eee5b4e60e37a95",
       "title": "Apple は、目を保護し、バッテリー寿命を節約できるクールな新機能を iOS 27.3 に導入します。",
@@ -10782,20 +10795,6 @@
       "keyword": "酒のマルミ",
       "first_seen": "2026-12-07T11:10:37.338771+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "7a6125e0a6f96fd7617470698c9d667f",
-      "title": "Apple iPhone 18の発売日：2027年3月 新たな報道を受けて発売に圧力がかかる",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUXh5Rm1mQ2Z3aWRvbnpsZ3VFMU0xLV9yLTVCTXo1X2hGNnhON1czLWNQamt2UWgtV2c0SGJWSlVkRkhlVWoyZE9CR3VtYnlVVHFCcU5paEtraEdPQVZBYURWQndFV183QXp0OFpfMjhLZzAtOEpsbmFXLUFobXh2NTZwaWQ5OE5vb2hONTB3ci0yYS1fb0ZJWGNEUjVQUDFUOVF2QUdyNGFQRVl4em5aTEphdWhna1RYaUh6SHExcTh5Z2MyeHFkS1ZoYw?oc=5",
-      "source": "Forbes",
-      "published": "2026-12-07T01:26:00+09:00",
-      "summary": "Apple iPhone 18 Release Date: March 2027 Launch Under Pressure After New Report  Forbes",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple iPhone",
-      "first_seen": "2026-12-07T09:11:46.276490+09:00",
-      "lang": "en",
-      "title_en": "Apple iPhone 18 Release Date: March 2027 Launch Under Pressure After New Report"
     }
   ]
 }
