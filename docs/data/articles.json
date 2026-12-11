@@ -1,8 +1,327 @@
 {
-  "last_updated": "2026-12-12T05:49:32.613313+09:00",
-  "last_run_new_count": 18,
+  "last_updated": "2026-12-12T07:49:44.537642+09:00",
+  "last_run_new_count": 24,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "cc6eb9839320d1133cdbf2b7dd1c559c",
+      "title": "2026年のMacBook ProとMacBook Air用のベストモニター6選",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hczhQOXB5bWdsYkFXSDRiTE9lXzBCaUpUOG5KV3BoZ1VHNHRlX0tBU2d1d3FpcVZCQW0tSjZfX1NhRUgzLUUwX1lGZkhQNEtKdjdYczlBTWxqVkxVTFRtUEdaZlZ2cFNodVVlQkxFLXhhdw?oc=5",
+      "source": "RTINGS.com",
+      "published": "2026-12-12T03:24:14+09:00",
+      "summary": "The 6 Best Monitors For MacBook Pro And MacBook Air of 2026  RTINGS.com",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "MacBook Pro M",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "en",
+      "title_en": "The 6 Best Monitors For MacBook Pro And MacBook Air of 2026"
+    },
+    {
+      "id": "a8de5b4baa4bd7b2026c5c8d56712f19",
+      "title": "ストッキングでいっぱい：Apple AirPods Pro 3 はちょうど 149 ドルに達し、さらに多くのホリデーセールが予定されています",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnQVZpUXhXRFVJVG1vWExLbmtZOEl5ZXhSUXB2SThfV1dpSEctRk9TQUg1TTFfM1ZfWFlzd0hIVGFxdHBPOGE0MElXMWY1cXd6Q2Z4aVBURzBYZ1FGWDJoZ1Vn?oc=5",
+      "source": "CNET",
+      "published": "2026-12-09T18:09:00+09:00",
+      "summary": "Stocking Stuffed: Apple AirPods Pro 3 Just Hit $149, With More Holiday Deals to Come  CNET",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "AirPods",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "en",
+      "title_en": "Stocking Stuffed: Apple AirPods Pro 3 Just Hit $149, With More Holiday Deals to Come"
+    },
+    {
+      "id": "b3b9c09ca3fdef8553502ee6bdb21519",
+      "title": "今週末、Apple Pay でドミノ・ピザなどが 35% オフになります",
+      "url": "https://9to5mac.com/2026/12/11/apple-pay-dominos-pizza-35-percent-off/",
+      "source": "9to5Mac",
+      "published": "2026-12-12T07:44:09+09:00",
+      "summary": "Looking to save some money on a meal this weekend? Domino’s is offering 35% off your menu-priced order when you check out with Apple Pay. Details below.\n\n\n\n more…",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "9to5Mac",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "en",
+      "title_en": "Apple Pay gets you 35% off Domino’s pizza and more this weekend"
+    },
+    {
+      "id": "4a67c4fe6f11d557745ba90b4da33aba",
+      "title": "今週末、Apple TV で「チャーリー・ブラウンのクリスマス」を無料で視聴する方法",
+      "url": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
+      "source": "9to5Mac",
+      "published": "2026-12-12T06:46:03+09:00",
+      "summary": "As it has done in recent years, Apple TV is making the classic Peanuts holiday special “A Charlie Brown Christmas” available to stream for free this weekend, no subscription required. Here’s how to wa",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "9to5Mac",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "en",
+      "title_en": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend"
+    },
+    {
+      "id": "2522b0ddad8065651ffd4d74174b6351",
+      "title": "ファーウェイの Apple Watch Air は、全体を見るまでは素晴らしく見えます",
+      "url": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
+      "source": "9to5Mac",
+      "published": "2026-12-12T06:41:50+09:00",
+      "summary": "Impressive. Huawei seems to have gotten around to copying an Apple product that Apple itself hasn’t actually made yet. Should it?\n\n\n\n more…",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "9to5Mac",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "en",
+      "title_en": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing"
+    },
+    {
+      "id": "cb64142e916c3c2741f7942709fd3743",
+      "title": "WhatsAppは長年要望されていたメディア共有機能に取り組んでいる",
+      "url": "https://9to5mac.com/2026/12/11/whatsapp-is-working-on-a-long-requested-media-sharing-feature/",
+      "source": "9to5Mac",
+      "published": "2026-12-12T06:19:57+09:00",
+      "summary": "WhatsApp Plus subscribers might soon get an easier way to share uncompressed photos and videos, but there are a couple of caveats. Here are the details.\n\n\n\n more…",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "9to5Mac",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "en",
+      "title_en": "WhatsApp is working on a long-requested media sharing feature"
+    },
+    {
+      "id": "ac79426c95a7657d34491e80ea414409",
+      "title": "Apple、AirPods の新しいカスタム EQ 機能が非常にシンプルな理由を説明",
+      "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
+      "source": "9to5Mac",
+      "published": "2026-12-12T06:01:33+09:00",
+      "summary": "With iOS 27 this year, Apple added a long-awaited feature for AirPods users: Custom EQ. This gives you more control over how your AirPods sound, with the ability to adjust the highs, the mids, and the",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "9to5Mac",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "en",
+      "title_en": "Apple explains why the new Custom EQ feature on AirPods is so simple"
+    },
+    {
+      "id": "90cc93e9f2f47b3d0ede1362489dd1f2",
+      "title": "【新NISA】つみたて投資枠対象となる投資信託・ETF等一覧 :投資信託 :マーケット :日経電子版",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZHVzbmNUNzRKTmxhRFVpdFhWU2Z0RWc3VmJOel9ZRHZfbGtZbzBxYWdhdml3QXFvVE5OVlpwXzdkcmlGM2RNS0EzaDIwQ1c2ZmNHN2gzWTFlczN3ZkZzUzNmbmtBcldlMVpYYkxzRGlYS3RkZnhYNi1paXJlb08wMWJsLVg0LTFVUERuODNuY0dtUHB3SV93bzJWTHN3M1hMUnhhZW1FbTlRdWNQNjc0WHdlV2x4dm55Y1hLSTRqeU5WQQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-12T04:09:58+09:00",
+      "summary": "【新NISA】つみたて投資枠対象となる投資信託・ETF等一覧 :投資信託 :マーケット :日経電子版  日本経済新聞",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "NISA 新着",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "6c8f746a38ad1ba1c3b45c4048479282",
+      "title": "設備投資で消費税の還付を受けるには？個人事業主の届出は12月31日まで【2026年】",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUGxpY3UxUlRfcjRLcUZvZ1NvNzhMOEpia3FXNmxoVWlGV3VtMDBoSjUzbzMzTnp4LXFqZ0laRDNoeVNsczdlTk1kaXFhMGRvWjBwR2l3UExuSjFUdFV4aFZXdFBCbHM?oc=5",
+      "source": "寺田税理士・社会保険労務士事務所",
+      "published": "2026-12-05T17:00:00+09:00",
+      "summary": "設備投資で消費税の還付を受けるには？個人事業主の届出は12月31日まで【2026年】  寺田税理士・社会保険労務士事務所",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "税制改正 投資",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "0e5b11410c66c28ab6bcf2a0ee5c8fc7",
+      "title": "投資で「何を買っても損する人」に共通する残念な特徴3つ(ダイヤモンド・オンライン)",
+      "url": "https://news.yahoo.co.jp/articles/bef02fadde5c362b9d29866fdc1fc525bb23a6c6?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-12T07:30:35+09:00",
+      "summary": "投資でお金を増やすつもりが、気づけば資産を減らしている……。そんな人は、知らず知らずのうちに「損する投資」をしているのかもしれない。『すごい分散投資』の著者であり、日銀出身、元証券会社チーフ金利ストラ",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "031e7040804b425c0072f4a06f16c0e7",
+      "title": "2027年1月開始「こどもNISA」0歳から利用可能も原則18歳まで引き出し制限「いつ引き出せる？」12歳・18歳のルールと課税の仕組みを解説(LIMO)",
+      "url": "https://news.yahoo.co.jp/articles/95fa4998a3b939d2c0d4865d4746ba17f9d7d338?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-12T07:05:00+09:00",
+      "summary": "年末年始は、家族や親族が集まり、子どものお金について話す機会が増える時期です。筆者はFPとして、これまで多くの家計のご相談業務に携わってきましたが、「子どものために積み立てたお金を、必要なときに引き出",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "7ee9d47019bfd0354be0c825ce297d71",
+      "title": "NY株続落、154ドル安　米追加利上げ懸念で売り(共同通信)",
+      "url": "https://news.yahoo.co.jp/articles/0a6fc612fe542f27f60b8699b605f0a0e5560f72?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-12T06:49:07+09:00",
+      "summary": "【ニューヨーク共同】11日のニューヨーク株式市場のダウ工業株30種平均は3日続落し、前日比154.71ドル安の4万8993.88ドルで取引を終えた。米連邦準備制度理事会（FRB）高官が相次いで追加利上",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "0712f94806fa6d2ab35f573214557024",
+      "title": "住宅ローン金利、崩れる「年2回改定」 利上げ加速で銀行対応に差",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrX0tSdno4Z0F4bUlKNkNZMFp5Wkl6X3k3XzJGQnRZaG5tMWNESm1YMzFWVXVfZDBUNUU2NUp5V3NNYjRVNG9Tdm5hU3FXcGFNNl9LZ2g0RndZWUxSRk1iWU1tLVNxdWw3X3RYLQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-12T05:00:00+09:00",
+      "summary": "住宅ローン金利、崩れる「年2回改定」 利上げ加速で銀行対応に差  日本経済新聞",
+      "category": "housing",
+      "category_label": "🏠 住宅・補助金",
+      "keyword": "住宅ローン 金利",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "9ade7b09bccd1a661b64bb34619a8ea2",
+      "title": "【追加分】令和8年度練馬区カーボンニュートラル化設備設置補助金：練馬区公式ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DZTlvaEhQWGFPdWZ4RDJ1c3RWVnZMSDg1dXJEY1JHRmhKVXFObVUxazlfWVUzajVKTUIxY2FIenYzOUZnUEpseElQOU1YdEx4OFRIT0Fub2hydVdINjloV0k4NHhBTWtram1GVEE0MnJpLTA?oc=5",
+      "source": "練馬区公式ホームページ",
+      "published": "2026-12-07T17:00:00+09:00",
+      "summary": "【追加分】令和8年度練馬区カーボンニュートラル化設備設置補助金：練馬区公式ホームページ  練馬区公式ホームページ",
+      "category": "housing",
+      "category_label": "🏠 住宅・補助金",
+      "keyword": "省エネ住宅 補助金",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "2f1eaf9843517c3a6e09f2bc059ec4f7",
+      "title": "ひかリュウ",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%B2%E3%81%8B%E3%83%AA%E3%83%A5%E3%82%A6&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-12T07:47:38+09:00",
+      "summary": "ツイート 1,219件",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "66d391584f003ccf5908755aff838f44",
+      "title": "ドラマリレー",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%89%E3%83%A9%E3%83%9E%E3%83%AA%E3%83%AC%E3%83%BC&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-12T07:47:38+09:00",
+      "summary": "エンタメ・ツイート 194件 ／ 関連: ドラマ出演、こーち",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "3b146ac795d900f5675e6f43295f7a44",
+      "title": "岩本照のロウリュウしてもいいですか",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E5%B2%A9%E6%9C%AC%E7%85%A7%E3%81%AE%E3%83%AD%E3%82%A6%E3%83%AA%E3%83%A5%E3%82%A6%E3%81%97%E3%81%A6%E3%82%82%E3%81%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-12T07:47:38+09:00",
+      "summary": "ツイート 372件 ／ 関連: 岩本照",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "6005f1029f6840e7e2be69d71fafe443",
+      "title": "夜明けのラヴィット",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E5%A4%9C%E6%98%8E%E3%81%91%E3%81%AE%E3%83%A9%E3%83%B4%E3%82%A3%E3%83%83%E3%83%88&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-12T07:47:38+09:00",
+      "summary": "エンタメ・ツイート 215件",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "cb4574781c5d0ea2dde07fe9c3e5536b",
+      "title": "正門くん",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E6%AD%A3%E9%96%80%E3%81%8F%E3%82%93&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-12T07:47:38+09:00",
+      "summary": "ツイート 344件 ／ 関連: サタプラ",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "46e82dd79221eedb42fa25c13154f0ac",
+      "title": "伊野尾慧、ババ抜き最弱王決定戦参戦で新年テレビ出演にファン歓喜",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/b9a66cb6f09a47bf9defd40b6e049405-1797028800?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-12T07:40:00+09:00",
+      "summary": "伊野尾慧がババ抜き最弱王決定戦に出演することがSNSで広がり、正月からテレビでの姿が見られるとファンが大歓喜。「ババ抜きに伊野尾くん！？ うっひょーー！！！嬉しい〜！！！」と盛り上がっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "c58a511485878ad4f4ab3034c24ea4c0",
+      "title": "BABA抜き最弱王決定戦、光一＆宮近海斗ら出演でファン歓喜「嬉しい」「楽しみ」",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/aa7564d888ae46c0815c03c64426cc1f-1797028800?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-12T07:40:00+09:00",
+      "summary": "堂本光一が『BABA抜き最弱王決定戦』に出演し、宮近海斗やジェシーがゲストとして名前が上がっている。放送は2027年1月3日で、出演者発表がSNSで広がっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "58d66dda32b1eeb525c483c504cd28d2",
+      "title": "SOX指数が約4％上昇、半導体株が急反発で市場が持ち直し",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/3ed5febb14704cf0880628812e303541-1797028800?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-12T07:40:00+09:00",
+      "summary": "米国市場で前日の急落後、半導体株が買い戻しに転じてSOX指数が約4％上がり、NASDAQ100や他指数も上昇した。一方、原油は約5％下がりエネルギー株は下落した。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "cfecefd60ae1dbc687a2d652d096bbce",
+      "title": "『ひかリュウ』新コーナー本日スタート、岩本照が朝7:30にBOOSTでテンションUP",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/2b3d9b3d917a445ca6f1fbecc1f78364-1797028500?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-12T07:35:00+09:00",
+      "summary": "7時30分からNACK5で始まった新ラジオコーナー『ひかリュウ』が本日スタートし、Snow Manの岩本照が出演。番組内で『BOOST』が流れ、リスナーは「朝からブチアゲ」や「かっこいい」などと盛り上がっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "67e47856ba559a856664491028c35dae",
+      "title": "岩本照パーソナリティの新ラジオ『ひかリュウ』が土曜朝7時30分にスタート、ファンは「楽しみ！」と歓喜",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/4b96ff6b2a7c49179a219c1c5e754a70-1797028200?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-12T07:30:00+09:00",
+      "summary": "岩本照が司会を務める新ラジオコーナー『ひかリュウ』が、土曜朝7時30分からNACK5で放送開始し、リスナーは早起きしてリアルタイムで聴取、挑戦状や新企画への期待をコメントで表現している。ファンは「楽しみ」と声を上げ、朝のひかリュウがSNSで盛り上がりを見せている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-12T07:48:46.314619+09:00",
+      "lang": "ja"
+    },
     {
       "id": "eee5bd8303943d67662967c76df295b5",
       "title": "Apple、iPhone 向け iOS 27.3 RC をリリース",
@@ -2180,7 +2499,16 @@
       "category_label": "🏕️ キャンプ",
       "keyword": "北海道 キャンプ場 予約 開始",
       "first_seen": "2026-12-11T19:48:02.998365+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "Excite エキサイト",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ReGpCRldrWXpEWHVjQ0RRbmdXLTF5WjY5TDFOTUlkZ2h2eVpYanFYMWtWaXBQOTNKSFpuYVBQdkFLeDBpdWJwODM5b2taUFBsT25tY1pwd3JPMl9GRHctQ1E4RDFhcFZjWEtLbGt3dWNQQ0U?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "9f05d238cf1f779f633dd4750239fd8d"
+      ]
     },
     {
       "id": "347af00ff5cbb16ece08581564460cef",
@@ -3642,136 +3970,6 @@
       "category": "sns_trends",
       "category_label": "🔥 SNS炎上・バズ",
       "keyword": "急上昇ワード",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "83c6e9beada05bfa9f4fa009d82d7142",
-      "title": "リメイク",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%AA%E3%83%A1%E3%82%A4%E3%82%AF&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-11T13:47:42+09:00",
-      "summary": "アニメ・ゲーム・ツイート 41,940件 ／ 関連: ティファ、劣化レプリカ、PS5、失敗したら、Switch2",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "f3ba07d47e1b3be6b75394a2a1d1bb67",
-      "title": "ナタリア",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%8A%E3%82%BF%E3%83%AA%E3%82%A2&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-11T13:47:42+09:00",
-      "summary": "エンタメ・ツイート 753件 ／ 関連: ジェイド、ガイ、ティア、アニス、3D",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "510727fbceb8e3b9a43fc2a44f34e1f6",
-      "title": "古来からのティファ使い",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E5%8F%A4%E6%9D%A5%E3%81%8B%E3%82%89%E3%81%AE%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E4%BD%BF%E3%81%84&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-11T13:47:42+09:00",
-      "summary": "ツイート 707件 ／ 関連: 古来からの、ティファ使い、この世で一番",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "65604a75fab54a6e2c39098391e333c0",
-      "title": "ウマ娘 韓国サーバーにスティルインラブ実装、育成率1.5倍＆プレミアム抽選開催",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-cb0ce16a873b835186b5d918?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-11T13:38:14+09:00",
-      "summary": "ウマ娘 プリティーダービー 韓国公式ツイッターは、12月13日（日）のメンテ完了後に★3シナリオ「スティルインラブ」が実装されることを告知した。イベント期間中は★3育成ウマ娘の提供率が1.5倍に上昇し、さらに4.5周年を記念したプレミアム抽選も開催される。ファンは「スティルが来た」「育成が楽しくなる」などと喜びの声を上げ、ガチャへの期待やシナリオプレイへの関心が高まっている。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "6656397ca6fdfb143fe032e702e7ba42",
-      "title": "「Forza Horizon 6: Racers Paradise」沖縄拡張が1月21日リリースへ – 期待と驚きの声が広がる",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-3597d22dd7faa8f06559963c?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-11T13:38:10+09:00",
-      "summary": "公式アカウントForza Horizonが、次回拡張『Forza Horizon 6: Racers Paradise』が沖縄を舞台にし、2026年1月21日にリリースされることを告知した。SNS上では、沖縄の観光名所や地元出身プレイヤーから「走れるのが嬉しい」「期待が高まる」などの喜びや驚きの声が多数寄せられ、ミーム的なコメントや承認欲求を絡めたツイートも混在するが、全体的にポジティブな反応が目",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d54f0ae660512293cc17728c770e7280",
-      "title": "『ファイナルファンタジーVII リベレーション』円卓の騎士団が登場、ファン熱狂の声が続出",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-85ad82452bafbe0eefdd6781?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-11T13:38:08+09:00",
-      "summary": "FINAL FANTASY VIIが『ファイナルファンタジーVII リベレーション』に登場する円卓の騎士団の演出を公式に発表した。12人の騎士が連続で敵を攻撃し、アルス・ザ・ピースメーカーが最後に敵を二つに斬り裂くシーンが紹介された。ファンは「かっこいい」「期待感が高まる」「映像がかっこよすぎる」などと歓喜し、ツイートやコメントで熱狂的な称賛が相次いだ。また、デザインが中世風の甲冑やメカ剣といった",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "f4d26513fafdf7c415c0284ef57e0d88",
-      "title": "Mrs. GREEN APPLEがローソンとのクリスマスキャンペーンTVCM放送開始を発表",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-e561cd093d5fedd418b4aeeb?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-11T13:38:07+09:00",
-      "summary": "Mrs. GREEN APPLEが公式に、ローソンとのコラボクリスマスキャンペーン『みんなでパーティー』の新TVCMが12月15日（火）から全国で放送開始されることを発表した。ファンはウインクシーンやビジュアルの可愛さに歓喜し、ローソンへ足を運び『ハピろー』を体感したいとコメント。クリスマス感あふれる映像とバンドの優しい歌声が好評で、SNS上では「楽しみ」「ハピります」などのポジティブな声が多数寄",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "dbf3977093bffa3ecb628616147538d2",
-      "title": "表情包がSNSで拡散　ユーザーが笑いと共感を連発し、日常のイラストが話題に",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-70f28810022841e6f58a5d92?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-11T13:38:07+09:00",
-      "summary": "あるユーザーが「誰がこの表情包を作ったのか、笑いが止まらない」と投稿し、奇抜な表情の画像が拡散した。リプライでは「笑死我了」「毎日」「私も同じ」など笑いと共感の声が多数寄せられ、引用ツイートでも同様に「毎日」や「イラスト描きたくなる」などのコメントが続き、SNS上で大きな笑いの波が広がった。さらに、ユーザーは自分のイラストやキャラクターの表情を投稿し、同様に「完全私だ」「笑いが止まらない」などの反",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "599f604ee0590d05b4c9d15def89b7fb",
-      "title": "緒方さん何も悪くないし個人のアカウントだから何発言してもいいはずなのに炎上してる日本がおかしいんだよ。戦争反対って前までTVでも言ってたじゃん。8月になるとたくさん戦争特集やってたじゃん。学校でも原爆投下の日に黙祷してた…",
-      "url": "https://x.com/yuyumejoo/status/2131178398525554722?utm_source=yjrealtime&utm_medium=search",
-      "source": "Yahoo!リアルタイム検索 X投稿",
-      "published": "2026-12-11T09:05:00+09:00",
-      "summary": "いいね 6,079・リポスト 1,072・返信 261",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "炎上",
-      "first_seen": "2026-12-11T13:47:39.657657+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "b77e3596f15b331ab056c5e46a44a100",
-      "title": "謝罪はもちろんいらないし、予定日を過ぎても、補填がなくてもいいのでまた遊べたら嬉しいです この心の応援が丸ごと何かの力になったらいいのに、おのれは無力",
-      "url": "https://x.com/mo_lunlun_gu/status/2130955108234174675?utm_source=yjrealtime&utm_medium=search",
-      "source": "Yahoo!リアルタイム検索 X投稿",
-      "published": "2026-12-10T18:17:43+09:00",
-      "summary": "いいね 45,145・リポスト 1,926・返信 41",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "謝罪",
       "first_seen": "2026-12-11T13:47:39.657657+09:00",
       "lang": "ja"
     },
@@ -7696,7 +7894,16 @@
       "keyword": "Udio music generation",
       "first_seen": "2026-12-10T07:45:31.793771+09:00",
       "lang": "en",
-      "title_en": "11 Best AI Music Video Generator Workflows of 2026"
+      "title_en": "11 Best AI Music Video Generator Workflows of 2026",
+      "related": [
+        {
+          "source": "Film Threat",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWR2enIxQVBSNDRoQXRNcWl1c256MDJzT3NvaUV6bVd1ZDZQbV8tU2FXVTd1RkZCUksyd0RwVlVfUEVzTjJvRXRacXJ2Y2g3eGhSUTFGU1Z5UDIySUwxSHpxNVRGazV6VG1JT1VhNXBHOFR6RXFldDByRXMtcDliODYtR3ZHUQ?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "566ff923b0d070e717e87143a540a774"
+      ]
     },
     {
       "id": "d9710248f55a6792c53999b63894f648",
@@ -8547,7 +8754,16 @@
       "keyword": "Apple Vision Pro",
       "first_seen": "2026-12-09T21:44:46.443702+09:00",
       "lang": "en",
-      "title_en": "YouTube expands 3D video support with native iPhone and Apple Vision Pro spatial uploads"
+      "title_en": "YouTube expands 3D video support with native iPhone and Apple Vision Pro spatial uploads",
+      "related": [
+        {
+          "source": "MacDailyNews",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcThidHJjU0tTQnphVVhEN29PWG1kM2F0d1ZiM2RvNVJUeDhkc1lzenFBeENMQW41X2xMa2VwUFpVRkI5SVNXQXlNMGwtY3ZPVVR0d3FEMThOaE8xZGNOLUtWNDZJemxyQlBNSVZ1Y0tFd1liV1ZmYUpXTi1YU2RxR1c2T3VjRnlscnhJWXp6VngtSXJkaDJqMk40ZlZBMDAzdF96ZExUTHprSUpYaG95T3IzdTcycm9ZTGlqQnhRamlOdER50gHKAUFVX3lxTE1HYTBxR1F3S3d2QWJmeFY1SWt6YmtXWHNldEl4MW5sVWkyZWRSMzFpN1hKYlZheG9Fa25BV2FGTXVobjRiLUJKUHRQSkFmQmZmalJnYTdaOHZ1cW5UTWlVclYyeTJXVllkY1pUN3ZDLXJ5blc5UkxGM0NHeTZRdkxrN2lsTHZWMUQwQld5NHJReEhHYUZNSmo1VXFsV2tSS29XQnV6QUxodUNfTHVkTkl3M2N4Z1pIVW5ZQ0RJM1F2M2ZBUDMwN1h1SEE?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "168b6b6d053d2fb7024de0e88cfd79f3"
+      ]
     },
     {
       "id": "c801b0832db1f8649fad6724ec223927",
@@ -10658,219 +10874,6 @@
       "first_seen": "2026-12-09T07:43:56.439613+09:00",
       "lang": "en",
       "title_en": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list"
-    },
-    {
-      "id": "f52e3856bde17e5fa6d1f661a2d88ceb",
-      "title": "macOS 27.3 RC では、新しいプライバシー ライブ アクティビティにさらなる変更が加えられています",
-      "url": "https://9to5mac.com/2026/12/08/macos-27-3-rc-makes-more-changes-to-the-new-privacy-live-activity/",
-      "source": "9to5Mac",
-      "published": "2026-12-09T06:38:19+09:00",
-      "summary": "macOS 27.3 includes new privacy controls for Full Disk Access and System & App Protection Override. One part of this is a new indicator that appears when an app is controlling another app.\n\n\n\nThis has",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "en",
-      "title_en": "macOS 27.3 RC makes more changes to the new privacy Live Activity"
-    },
-    {
-      "id": "662448dd9175bec162919a23f4486780",
-      "title": "レポート: Apple、ロボット HomeView で進歩、2027 年の発売に向けて",
-      "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
-      "source": "9to5Mac",
-      "published": "2026-12-09T06:01:48+09:00",
-      "summary": "Bloomberg reports that Apple is aiming to launch the robotic version of the HomeView smart display by the end of next year, with a potential preview at WWDC in June. Here are the details.\n\n\n\n more…",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "en",
-      "title_en": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch"
-    },
-    {
-      "id": "90e73c3ad0303a2db576d7eb808696af",
-      "title": "札幌・北大植物園前でオフィスビルが竣工 NTT都市開発",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5dGtuRUl6RXVxRzFCbjVIbmxTOGd5ZWJmWG9qUGRfbGQ3UGU0aDdiYVEyNlRrVzBWRURvZVhvSXZDaHoyY0xxZEZVZ1h4dTZmaGdOSHVSNFd6RkUzZ1d5MnB2Y0ZFU0xHcDZhU0hEU0h6U3B5VDJQbENRQ0U?oc=5",
-      "source": "estie",
-      "published": "2026-12-09T06:11:46+09:00",
-      "summary": "札幌・北大植物園前でオフィスビルが竣工 NTT都市開発  estie",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌市 再開発",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "8dad393669fcee41ec0846171a4f4265",
-      "title": "火事で利用停止のエスカレーターが運行再開 復旧工事終えるも火事の原因は調査中 札幌ステラプレイス",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTdXl6Sk5vcldrYWlHVC1TOFVJVW8xNEtjQWo3U2NRT051ZU1hZ0hEN1VQbVBrd2pXN1FqRDFVck9qNkw5dG1jM2JpZw?oc=5",
-      "source": "TVer",
-      "published": "2026-12-05T12:47:16+09:00",
-      "summary": "火事で利用停止のエスカレーターが運行再開 復旧工事終えるも火事の原因は調査中 札幌ステラプレイス  TVer",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌 商業施設 オープン",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "9b75d59bd1b34cc342d90f07729df4b3",
-      "title": "ロシア、北海道ミサイル配備計画巡り日本に抗議 対抗措置を警告 | ロイター",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3VnSHVWMldNaVNRMmQwN0c4TVdhZ3dVeEwybmF5T1ZTRVl1UW9kbjlDTEdST0tZYTJJYmt6WVBzMG5oc2RHenNISmlRbVIwVk1tU0ZQcmZGQThnZDBtTlRXejNqWEJmaUtnLVotaEt4QjlhMnJWaGhleE5ZVWZac2x5aw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-09T01:49:21+09:00",
-      "summary": "ロシア、北海道ミサイル配備計画巡り日本に抗議 対抗措置を警告 | ロイター  Reuters",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "北海道 建築計画",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja",
-      "related": [
-        {
-          "source": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XcldTX2c3clV6OGFGYmFPck5QQTZQcjRlUnhsamZYNTQtOGdkdFc0Z0ZITFdlNmNrNEowRUVrZDE0OGt4N2o3TGZVLURHM0lTd2wteVBmTU1xcjRIYWNvRnN2OE5oUVdzSWpoeDFB?oc=5"
-        },
-        {
-          "source": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LV3ZRaXhFeUdSaWtub05Vc3FTUGg5dk5WUUpGa1kxZ1NUQU1IbENEX0pTUzl5U19KeDdPNk1wUzdZRVpTMlBtUDNHbFNNSmMwdURMMkNrNGNHXzJOTWd0Q2I5ZFNIWG54NFNQMUFvZm1TbkUxb2JBSUlYUjlONHc?oc=5"
-        },
-        {
-          "source": "ニューズウィーク日本版",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NV0dRUFp2SFdOUTFqVUNrZ1VKLVA0Ry1POGhHX005TjdoN2gyOW0xWi1jalRwUjlHSWhESk9ZbDJkQlJIc3FPQlZKUTB0YWdic1RydlZJQjRSQQ?oc=5"
-        },
-        {
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IZnNPUWNwalNXcTJFdzEtanQzbWhUUk95WTh6N2RYMC05V1kzVWJJWGVQa1VvSDdaZ25XbXYtNFYxellmektNOUZOcU52MDlhdGtUZG91WU43UkhiWnRUMUlmNnIyalkwTVhqNzl3YVdQQTJsQjBF?oc=5"
-        },
-        {
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IZnNPUWNwalNXcTJFdzEtanQzbWhUUk95WTh6N2RYMC05V1kzVWJJWGVQa1VvSDdaZ25XbXYtNFYxellmektNOUZOcU52MDlhdGtUZG91WU43UkhiWnRUMUlmNnIyalkwTVhqNzl3YVdQQTJsQjBF?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "5726eb82b3aaac16d95a0889eeda0f19",
-        "826e05a7c192064d6d99955bd09e018d",
-        "570120e0620681cddb8708ea0da8fa32",
-        "284e8ef4ef86c45c50c542e2fe092564",
-        "21bde7aee0df2b41556027b2a91b259b"
-      ]
-    },
-    {
-      "id": "b23c23da66d0013e1412ef571b6cb99c",
-      "title": "車のＣＯ２、走るほど回収 マツダやスズキ 開発注力",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pSjVlcHZOWS01dF9qZEZtaS1qZjhXVWxHWXYyQ01jMVlCS0psN2gzR2g4UU9zUFdJS21HYTNJVjZ2dzZsSFpWVmZJMEIyRDgtajBIaFRHMEtubldmWFlrak0wZF9hbWYyRW5RU1RFREhOX1E?oc=5",
-      "source": "www.chukei-news.co.jp",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "車のＣＯ２、走るほど回収 マツダやスズキ 開発注力  www.chukei-news.co.jp",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "大通 再開発",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "9af5ec7939438302008af82da93a8777",
-      "title": "あすから「北欧展」開催 ジェイアール名古屋高島屋",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lMWkzbFZMdWFFMXU2SzhidnE3cFd5ZnJSck9WVy1pX0h2RkU2NHJOOXRQUUJubDA4aWJYbDRRVzctZFN3RWo1djJmUDhNOEE0RDdEU2s3UklFeThFSDhLTmZvLXotRmdOemxlWWx1Rm03amc?oc=5",
-      "source": "www.chukei-news.co.jp",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "あすから「北欧展」開催 ジェイアール名古屋高島屋  www.chukei-news.co.jp",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "大通 再開発",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d02712e7003e82820d7ade120e598d1c",
-      "title": "麻薬取締官80年 薬物根絶へ、不断取り組み",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RZXNSRTNuSkxvTGtpRkl2SENwNkVucmVvSWxaaHk1R2FWVHdVN2pLOGdMbmlnQ3EzTEk1RUhOeGJ2RDlNMTh2bGtBbGxrelNrQU5xb3JvSWdaNXJaQmVWR2pZWWx4ZkozT3dTUGRmWWFFbDA?oc=5",
-      "source": "中部経済新聞",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "麻薬取締官80年 薬物根絶へ、不断取り組み  中部経済新聞",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "大通 再開発",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "798737b0dc880c9fedeb03da334cfa58",
-      "title": "常滑市の「やきもの散歩道」 訪日客の来訪率、伸び率全国首位 旅行博出展で台湾がけん引",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xbXNyWDJwQW5ZeTNoS0ZielhCRmVyR0pyYWpKdkdoaVM0aXRnM25KUGFXdjgtU0ctT3ZSM0tQa0llMVU4LXVXRnhXcjBmb3lobnJJemNod2I0ZDVEd0lZYnpKQzlwUFdqMHNyVFhudGJBN0k?oc=5",
-      "source": "中部経済新聞",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "常滑市の「やきもの散歩道」 訪日客の来訪率、伸び率全国首位 旅行博出展で台湾がけん引  中部経済新聞",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "大通 再開発",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d30307440dee1424e8416dfac586f00a",
-      "title": "池田温泉再生へ始動 岐阜県池田町、湯の華と基本協定",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBcUhxQ0FTQUN6ejVoZW5acEg0YnRMNTlqVzVfV2tFcUw5VWxsUnY1WUNJb2FnRnQ2blZJc2JFM0xJWHFkamg0eEJXYzNoREhCVWdXRHF4NU5MNmtXdm1hZW1VZERfcFJDMGJRNllwdEYwdUk?oc=5",
-      "source": "中部経済新聞",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "池田温泉再生へ始動 岐阜県池田町、湯の華と基本協定  中部経済新聞",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "大通 再開発",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "e89f902087e695da3f7473888714d293",
-      "title": "画像13 / 16＞キャンプ場徹底解剖！「浜オートキャンプ場」(愛知県美浜町)｜2023年3月オープン！本当は教えたくない!?海を満喫できる絶景キャンプ場",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CTUthWm1VYS0tVjdNRGszQUxtSHdyaW94bGxEWHMyTTlyQXNZbFYxblRVMXdpdFNhMGhQUnRzZ21KZU1Qem5Hck9faHMtbHBFc3o5alFKTWtSSFZYSG14RzB5OGRfLXdjQnFaRVBR?oc=5",
-      "source": "ウォーカープラス",
-      "published": "2026-12-04T21:49:19+09:00",
-      "summary": "画像13 / 16＞キャンプ場徹底解剖！「浜オートキャンプ場」(愛知県美浜町)｜2023年3月オープン！本当は教えたくない!?海を満喫できる絶景キャンプ場  ウォーカープラス",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 キャンプ場 オープン",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "f34542a04e5977ab04192401e4fc2c6c",
-      "title": "北海道は警報級大雪 秋田では屋根吹き飛ぶ突風 異例の暖冬でスキー場はオープン延期 カラカラ天気で火災も",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RalFkT3kweUQ3TW4yZHRsMkZscEpaRlM2SjR0d19hU3VqY21oSmdVZFZrUjlYQTFxTHpyNVRsb3lJWU5XdUx5Z0l4WW13elZaVlR0dlJNZGJCM1ZYYm1VRFFhQmxKNTEzQVlHUnQ1SFdnZEJHaFE?oc=5",
-      "source": "tenki.jp",
-      "published": "2026-12-04T19:11:00+09:00",
-      "summary": "北海道は警報級大雪 秋田では屋根吹き飛ぶ突風 異例の暖冬でスキー場はオープン延期 カラカラ天気で火災も  tenki.jp",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 キャンプ場 オープン",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "17aaf9f577d37c274d16e51e7e153601",
-      "title": "全長約300mの雪上スライダーはスリル満点「大雪ダムde冬遊び」普段入れないダム湖の上で遊べる！1/13から開催",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBadEN1RzlSSUVCaUpUOFpTN1N6V0NFTTd2M25fTFBGSERBNWRmTWJZemo0YVlXV0tzeS1TckJFdm84dllCNkFnY25sMXc3dVVBSGkwXzBVUHZpeDBwR2c?oc=5",
-      "source": "SASARU",
-      "published": "2026-12-09T06:17:31+09:00",
-      "summary": "全長約300mの雪上スライダーはスリル満点「大雪ダムde冬遊び」普段入れないダム湖の上で遊べる！1/13から開催  SASARU",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 アウトドア イベント",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "dfc438eb185b972b3c5e6691fe9c6a03",
-      "title": "ベビーシッター減税で追い風期待!注目の｢連続最高益｣銘柄",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yT2RtTVFXSkhhYzF4S2FvZWNISXN5ZEhHZVJCazAwQm56V2p3SU5ycUo4QkY5dU5hNWFvb0ZSTVhIUk80UlMxcHlZRVpGbHRlVU5hb3F4cw?oc=5",
-      "source": "四季報オンライン",
-      "published": "2026-12-09T06:00:00+09:00",
-      "summary": "ベビーシッター減税で追い風期待!注目の｢連続最高益｣銘柄  四季報オンライン",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "税制改正 投資",
-      "first_seen": "2026-12-09T07:43:56.439613+09:00",
-      "lang": "ja"
     }
   ]
 }
