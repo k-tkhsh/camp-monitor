@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-11T13:48:36.624072+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-11T15:17:55.470034+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "f720d900e15e1b203c4dfbf04b6d1ded",
+      "title": "🌾日本酒 新着🌾 青森県弘前市 六花酒造様より 「杜來 純米大吟醸 山田錦 雫取り」 が入荷しました 年末年始の贈り物に⋯なんなら贈られたい、そんな贈答向きな価格帯の商品も増えてきましたね 35%まで…",
+      "url": "https://x.com/sakenomarumi/status/2131192254953881954?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-11T10:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-11T15:17:41.899754+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "d04add343be3b934b8fd4131a2a3e0a9",
+      "title": "🌾日本酒 新着❄ 長野県諏訪市 宮坂醸造様より 「MIYASAKA 美山錦 しぼりたて生原酒」 が入荷しました 7号酵母発祥で『真澄』の銘柄を醸す信州諏訪の酒蔵、宮坂醸造様。その蔵の名前を…",
+      "url": "https://x.com/sakenomarumi/status/2130165482196193310?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-08T14:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-11T15:17:41.899754+09:00",
+      "lang": "ja"
+    },
     {
       "id": "a1682d339bf7024597e13caca7a0e8e0",
       "title": "AppleはiPhoneを置き換えるのではなく、AIのためにiOSを再発明する必要がある",
@@ -10822,33 +10848,6 @@
       "first_seen": "2026-12-08T15:42:43.063581+09:00",
       "lang": "en",
       "title_en": "Weekend price drop is slashing AirPods 5 to $99"
-    },
-    {
-      "id": "52c831cac572dec5405bcdb041ece483",
-      "title": "Apple Watch Ultra レビュー: 批評家 2 名、メディア スコア /100",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95aXhwUzVJeTc3RUlZN3NxRFppMlVMeEoySEFZMXE3NVpLczJiRi1rekg2bGJ6QXFJUjJWN05ZSFlGdDFQNTA3bTBuRnc0TFJ4MnI2dThzWlRSd2ZXdHpGS2RPUnpiNXZHWUpiOVdIaw?oc=5",
-      "source": "www.theshortcut.com",
-      "published": "2026-12-01T20:41:18+09:00",
-      "summary": "Apple Watch Ultra reviews: 2 critics, /100 media score  www.theshortcut.com",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Watch",
-      "first_seen": "2026-12-08T15:42:43.063581+09:00",
-      "lang": "en",
-      "title_en": "Apple Watch Ultra reviews: 2 critics, /100 media score"
-    },
-    {
-      "id": "e80ecb7c4141eb6f0608d17820633181",
-      "title": "もみじ台再編、札幌市が2案 東公園の団地、戸建てと距離確保 年度内決定へ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pRVYxeXk5WC00NUFTR01QUkl3Y01CUnhDU2RsUnE2MlB6U0V3M1h6TzdILTlMQ3l4eUx4aGJKTDVxRDRvcHA1NGdlZzNKX091YlI1RHprOExEZw?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-12-01T16:00:00+09:00",
-      "summary": "もみじ台再編、札幌市が2案 東公園の団地、戸建てと距離確保 年度内決定へ  北海道新聞デジタル",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌市 再開発",
-      "first_seen": "2026-12-08T15:42:43.063581+09:00",
-      "lang": "ja"
     }
   ]
 }
