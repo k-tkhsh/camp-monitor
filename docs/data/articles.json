@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-11T09:48:21.245907+09:00",
-  "last_run_new_count": 45,
+  "last_updated": "2026-12-11T11:17:37.593389+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "d8f4eb954ed1b2a031acef3aea3f32b5",
+      "title": "🌾日本酒 新着❄ 宮城県塩竈市 佐浦様より 「浦霞 しぼりたて 特別純米生酒」 が入荷しました 浦霞の出来立てのお酒、みずみずしく爽やかなフレッシュさが魅力 しかも今年から垂れ壺とポンプが新しくなり、より空気に触…",
+      "url": "https://x.com/sakenomarumi/status/2130829854316585244?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-10T10:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-11T11:17:20.432717+09:00",
+      "lang": "ja"
+    },
     {
       "id": "48d15a76ddd222372cf2a8f0b0a99bcf",
       "title": "Apple の iOS 27.3 iPhone リリースに期待すること: 日付と主なアップグレード",
@@ -10844,19 +10857,6 @@
       "first_seen": "2026-12-08T11:42:20.850867+09:00",
       "lang": "en",
       "title_en": "Xbox announces Apple Account support for new account sign-ups"
-    },
-    {
-      "id": "1a7552bc72e473470ce31a965653ec07",
-      "title": "すすきの南7西5に203室ホテル、2028年4月竣工 — 必要ADR1.77万〜1.91万円を月別採算で試算",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXBPdmxGZmNVaGFlTjV3X0Y2VGtRMUZiQWFxdVlCbXVjLTNkallURDRTNjA0bjNYSmpoTU8tUy1QWTJjeHlGUnFzeEJuYk9DaEFScm91NThKekFrb0dyYm1ob3UxRXo3UnNTbF9qTnU2T3lVMm1CdjJ0a0hmZmNKLVd2eU9BaHF4cEJfVUhJd2x6bzI5R1FWMHktVndtUTZKWlNr?oc=5",
-      "source": "HotelBank",
-      "published": "2026-12-08T11:12:52+09:00",
-      "summary": "すすきの南7西5に203室ホテル、2028年4月竣工 — 必要ADR1.77万〜1.91万円を月別採算で試算  HotelBank",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "北海道 建築計画",
-      "first_seen": "2026-12-08T11:42:20.850867+09:00",
-      "lang": "ja"
     }
   ]
 }
