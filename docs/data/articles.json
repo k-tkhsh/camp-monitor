@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-11T15:48:32.571769+09:00",
-  "last_run_new_count": 24,
+  "last_updated": "2026-12-11T17:18:00.790415+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "957e7b851c0873862c1ef69701defedf",
+      "title": "ENJOY日本酒スパークリング Xmas Edition",
+      "url": "https://www.winefood.jp/shopdetail/000000004620/",
+      "source": "ワインフードわたらい",
+      "published": "2026-12-11T17:17:48.228217+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新商品",
+      "first_seen": "2026-12-11T17:17:42.435063+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "750d4e3e7435aa5971f214aec06bf5b8",
+      "title": "駒泉 吟醸 かすみにごり 創業250年記念　1.8L",
+      "url": "https://senmaru.shop-pro.jp/?pid=195193331",
+      "source": "地酒仙丸",
+      "published": "2026-12-11T15:59:47+09:00",
+      "summary": "◇使用米：青森県産米\n◇原材料：米・米麹・醸造アルコール\n◇精米歩合：60％\n◇アルコール度数：15度以上16度未満\n\n-------------------------------\n〜蔵元より〜\n北国・青森を思わせる、きめ細やかな絹のように滑らかな口当たり。\nやさしいお米の旨味が広がる、繊...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-11T17:17:42.435063+09:00",
+      "lang": "ja"
+    },
     {
       "id": "c5af7485f9a197e9adec50b0b5fdfedd",
       "title": "【札幌・篠路】地元民がガチで選ぶ「世界に一つだけの味」TOP3！秘伝のホイコーローから圧巻の極厚チャーシュー麺まで",
@@ -10840,33 +10866,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-08T17:42:49.096381+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "18dc2a6e23d9dd2c704c83f99f4147b9",
-      "title": "どんでん返し: Suno が YouTube の AI 音楽を 100% 非収益化する動きを支持",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmFleEpubXM0WXI1Z0xRUE94bDlMOWxsWFZiX3Zqcm45Rmo4UVVxbndtUzluMGhPUk1YaGNmQnBCc1hwS2pZRl9VNmJacmRNU243bi1wM3N2T1ZxRXFlQ05rOEpJSVVJOXkzS2g3VjVVSnlWOTczdk94N0pVQkd1SG82cUp5cFMtSWpoRU40ZkMtYUN3NmEyNWtSVFFLLXo2bmRv?oc=5",
-      "source": "Music Business Worldwide",
-      "published": "2026-12-08T03:38:10+09:00",
-      "summary": "Plot twist: Suno backs YouTube move to demonetize 100% AI music  Music Business Worldwide",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Suno AI music",
-      "first_seen": "2026-12-08T17:42:49.096381+09:00",
-      "lang": "en",
-      "title_en": "Plot twist: Suno backs YouTube move to demonetize 100% AI music"
-    },
-    {
-      "id": "9a7b88b12489e14062342e3199f3accc",
-      "title": "グーグル画像生成AI「Nano Banana 3」登場間近か(アスキー)",
-      "url": "https://news.yahoo.co.jp/articles/b0b0c4917492fcb892ade1380d29d8a49ad2a8f6?source=rss",
-      "source": "Yahoo!ニュース IT",
-      "published": "2026-12-08T17:40:00+09:00",
-      "summary": "画像生成AI「Nano Banana」、次世代モデルの登場はまもなくかもしれない。米GoogleのAI開発環境「Google AI Studio」プロダクト責任者を務めるLogan Kilpatric",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Yahoo!ニュース IT",
       "first_seen": "2026-12-08T17:42:49.096381+09:00",
       "lang": "ja"
     }
