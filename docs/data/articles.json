@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-12T13:49:54.664581+09:00",
-  "last_run_new_count": 22,
+  "last_updated": "2026-12-12T15:19:18.433971+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "a9a0a76a8c4570c808dde10f9fa4db9b",
+      "title": "🌾日本酒 新着❄ 福井県福井市 常山酒造様より 「常山 純米大吟醸 荒磯 直汲生」 が入荷しました 日本海の荒波が如く、弾けるようなフレッシュさの純大 ラベルデザインは紋章上絵師の波戸場承龍様 荒波を…",
+      "url": "https://x.com/sakenomarumi/status/2131554641619918980?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-12T10:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-12T15:18:58.426448+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "ef101c91347f169d6b91bd96f490e695",
+      "title": "🌾日本酒 新着❄ 静岡県掛川市 土井酒造場様より 「開運 無濾過純米 生酒 山田錦」 が入荷しました 今年はどんな良いことがありましたか？ なんて、1年を振り返る時期になってますね。運が良かった人も…",
+      "url": "https://x.com/sakenomarumi/status/2130105078639907205?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-08T10:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-12T15:18:58.426448+09:00",
+      "lang": "ja"
+    },
     {
       "id": "7ba090a86d46e60e52aed59dc6e1c583",
       "title": "システム開発のピボットプラス プロゴルファーと気軽にラウンド マッチングサービス開始 (中部経済新聞)",
@@ -10839,33 +10865,6 @@
       "first_seen": "2026-12-09T11:43:54.207133+09:00",
       "lang": "en",
       "title_en": "UK Group PRS Alleges AI Music Co. Suno Violates Copyright"
-    },
-    {
-      "id": "7f8f1f0226b97ec0be60f24ce90cef94",
-      "title": "DistroKid、「優れた価値」でライバルを潰そうとしたとしてユニバーサルミュージック著作権訴訟の却下を求める",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUExaQ3VtWS1WSlZWVkRIR29jRjNNeS1NTDNlNWQzYm9XbVVLWDhLMzJoWWxpclVlMU9URnpDTU5zcHFqa2JqRTNzbVcyM1JGT0JOcDFtUHpuc2c1ZHJOa3ZMNmF3NGQ3QXVQdWk0RTBRZDVZYXdSeXlzV21EenhHZDF1N0tfWWp1OEs3TmUtbjdGNVlSRVI4bnFJRk9mX0o4OVd3b1Vna0Exdw?oc=5",
-      "source": "Variety",
-      "published": "2026-12-05T03:15:00+09:00",
-      "summary": "DistroKid Seeks Dismissal of Universal Music Copyright Lawsuit, Accusing It of Trying to Kill Rival With ‘Superior Value’  Variety",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "AI music copyright",
-      "first_seen": "2026-12-09T11:43:54.207133+09:00",
-      "lang": "en",
-      "title_en": "DistroKid Seeks Dismissal of Universal Music Copyright Lawsuit, Accusing It of Trying to Kill Rival With ‘Superior Value’"
-    },
-    {
-      "id": "b2a1cd5fbb174cca0a94de53e78b910e",
-      "title": "Geminiに新画像生成AI「Nano Banana 3」。進化したAI編集機能で“作り込み”がアツくなってる(ギズモード・ジャパン)",
-      "url": "https://news.yahoo.co.jp/articles/e36464b22e81358436f72801b3372e803c38ac0f?source=rss",
-      "source": "Yahoo!ニュース IT",
-      "published": "2026-12-09T11:00:01+09:00",
-      "summary": "思うがままよ。Googleが新しい画像生成AI「Nano Banana 3」をリリースしました。GeminiやGoogle AI Studioなどで利用できるようになっています。作例も多数公開されてい",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Yahoo!ニュース IT",
-      "first_seen": "2026-12-09T11:43:54.207133+09:00",
-      "lang": "ja"
     }
   ]
 }
