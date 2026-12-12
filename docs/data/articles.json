@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-12T09:49:33.712765+09:00",
-  "last_run_new_count": 35,
+  "last_updated": "2026-12-12T11:18:58.790023+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "c4d5f0eb0acb42b97508e6912ab4e26f",
+      "title": "🌾日本酒 新着❄ 福井県鯖江市 加藤吉平商店様より 「梵の初雪 しぼりたて 五百万石」 が入荷しました 今年は初雪も過ぎ、もう根雪だなという頃合いの札幌 例年このお酒を入荷する頃が雪生活の始まりなん…",
+      "url": "https://x.com/sakenomarumi/status/2131252645801185669?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-11T14:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-12T11:18:41.008995+09:00",
+      "lang": "ja"
+    },
     {
       "id": "65ea8d0475f83dc2bb69132cbe38389a",
       "title": "iPhone Duoを返品しました。もう懐かしいです",
@@ -10858,19 +10871,6 @@
       "source": "Yahoo!ニュース 経済",
       "published": "2026-12-09T09:00:35+09:00",
       "summary": "米国ではインフレ圧力が根強く、FRBによる追加利上げが焦点となっています。一方、AI関連株の調整や雇用の減速も進み、大幅利上げは景気を冷やすリスクも…。そのような中、筆者は、2027年1月に利上げ局面",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-09T09:43:52.434104+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "3bc0e585b80d8f2c27c3fe93018b8c19",
-      "title": "「毎月3万円で節税できる！」と夫が“個人年金保険”に加入！ 年間36万円を積み立てていますが、調べてみると「36万円すべてが控除されるわけではない」と判明…。実際に税金はいくら安くなる!? NISAと比べてもお得なのでしょうか？(ファイナンシャルフィールド)",
-      "url": "https://news.yahoo.co.jp/articles/c3f6e80fdb4e9ce80fb725c9e7a17e2fb43073a5?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-09T08:10:34+09:00",
-      "summary": "老後の生活に備えながら税金の負担を軽減するために、個人年金保険に加入している人もいるでしょう。しかし、毎月3万円の保険料を支払うとなれば、年間の支出は36万円に上ります。NISAなど、税制上の優遇措置",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
