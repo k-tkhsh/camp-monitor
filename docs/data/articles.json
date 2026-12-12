@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-12T17:50:11.555731+09:00",
-  "last_run_new_count": 21,
+  "last_updated": "2026-12-12T19:19:38.290640+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "43ee15d718c2f556b4a4536b0b67d152",
+      "title": "🌾日本酒 新着❄ 福井県福井市 常山酒造様より 「常山 スパークリング にごりさけ」 が入荷しました 透明瓶だからこそ見えるにごりの動き。スクリューキャップなのも嬉しいところ 瓶内二次発酵のスパークリ…",
+      "url": "https://x.com/sakenomarumi/status/2131615025773379817?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-12T14:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-12T19:19:23.814022+09:00",
+      "lang": "ja"
+    },
     {
       "id": "44d98a1351b32cf27c6d5f012affee4e",
       "title": "Apple Watch Ultra 4 のセール: キャリアセール、下取りオファーなど",
@@ -10850,19 +10863,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "インデックス投資 最新",
-      "first_seen": "2026-12-09T11:43:54.207133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "4ca459a0e8fc7ce472eeef6f39c1a25b",
-      "title": "NISA枠の使い切り、旧NISAの非課税期限…年末に確認したいこと",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Q3EzRURJUllIY0VZRDFWQTlGd3ZmR2FGX2luenZFamlQMjRMS3RMNDRRUm5uRkpabG1Md3lLLUxUd1Y2UVhQSmY3OGZubUNOVTQ4dHNVUnc0QQ?oc=5",
-      "source": "トウシル",
-      "published": "2026-12-09T07:30:00+09:00",
-      "summary": "NISA枠の使い切り、旧NISAの非課税期限…年末に確認したいこと  トウシル",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "NISA 新着",
       "first_seen": "2026-12-09T11:43:54.207133+09:00",
       "lang": "ja"
     }
