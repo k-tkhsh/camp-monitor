@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-13T09:51:11.289148+09:00",
-  "last_run_new_count": 26,
+  "last_updated": "2026-12-13T11:20:29.606854+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "183ff90b7f7171edc800a6d8e96d30b6",
+      "title": "🌾日本酒 新着❄ 和歌山県海南市 名手酒造店様より 「黒牛 純米酒 しぼりたて 生原酒」 が入荷しました 黒牛の純米酒シリーズ、定番の火入れがあり、無濾過生原酒があり。そして今回は冬のお酒、しぼりた…",
+      "url": "https://x.com/sakenomarumi/status/2131932118267601353?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-13T11:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-13T11:20:13.673137+09:00",
+      "lang": "ja"
+    },
     {
       "id": "7d352845844d3940c768a2a94345d0d1",
       "title": "iPhone Duo vs. Samsung Galaxy Z Fold 8: 私はより軽くて安い方を選びます",
@@ -10866,20 +10879,6 @@
       "first_seen": "2026-12-09T17:44:39.033796+09:00",
       "lang": "en",
       "title_en": "The AirPods I Wish I Owned Are $100 Off Right Now"
-    },
-    {
-      "id": "91b370124acbf5aa39d18f9aec2cfdc9",
-      "title": "新しい Apple Watch Series 12 がブラックフライデー史上最低価格の 299 ドルで販売再開 - 100 ドル節約",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pNW9EalJfT0c4aGVEX2FWMVFWM2p6UW1UYk1VNzFxejdIOW84TUY0QXhabWlJdzZKOWRhQ1lxRTV6eGdGbkFTT0RoS0xJelNBWmNzeU1fbU5nSDN6QTJ4OU42Q2ZPZEdkWlE?oc=5",
-      "source": "Mashable",
-      "published": "2026-12-08T19:11:29+09:00",
-      "summary": "The new Apple Watch Series 12 is back on sale at its record-low Black Friday price of $299 — save $100  Mashable",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Watch",
-      "first_seen": "2026-12-09T17:44:39.033796+09:00",
-      "lang": "en",
-      "title_en": "The new Apple Watch Series 12 is back on sale at its record-low Black Friday price of $299 — save $100"
     }
   ]
 }
