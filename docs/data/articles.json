@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-13T13:51:19.344058+09:00",
-  "last_run_new_count": 35,
+  "last_updated": "2026-12-13T15:20:45.948930+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "ba56b8fb81159fb3372a8f3798b4a8b4",
+      "title": "🌾日本酒 新着❄ 新潟県新潟市 峰乃白梅酒造様より 「菱湖 純米大吟醸 おりがらみ」 が入荷しました 峰乃白梅様が造る峰乃白梅とは別ブランド、香りや甘みが感じられる濃醇旨口なシリーズが菱湖です 今…",
+      "url": "https://x.com/sakenomarumi/status/2131977417933930951?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-13T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-13T15:20:28.098538+09:00",
+      "lang": "ja"
+    },
     {
       "id": "76adc450f7810996f1e6a6d157b7dbc1",
       "title": "私は初めての折りたたみ式 iPhone として Apple の iPhone Duo を毎日運転していましたが、これは私の iPhone や iPad の代わりになる可能性があります。しかし、落とし穴がありました。",
@@ -10855,20 +10868,6 @@
       "first_seen": "2026-12-09T19:44:45.075873+09:00",
       "lang": "en",
       "title_en": "These 15 New Features Are Coming to iOS 27.3"
-    },
-    {
-      "id": "e731aefa64329771849b0178466cafb6",
-      "title": "AirPods Max 2 それとも Beats 360?どの Apple ヘッドフォンを入手するかは次のとおりです",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uLW9CYmZQWlZ4SkZKMUJuSm4tMXhwN21XbmZEUkg3aVZrcy1ERDFNVlZ5RmZGTTBkSTlpRy1aZVR4bE9HQlY2Mkc2SkFxUDF4aGlQbmhUbC1LSGR5WFFaMnpkS2wwM1FGRXZaTnZYbE4xdw?oc=5",
-      "source": "MacRumors",
-      "published": "2026-12-03T05:12:32+09:00",
-      "summary": "AirPods Max 2 or Beats 360? Here's Which Apple Headphones to Get  MacRumors",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "AirPods",
-      "first_seen": "2026-12-09T19:44:45.075873+09:00",
-      "lang": "en",
-      "title_en": "AirPods Max 2 or Beats 360? Here's Which Apple Headphones to Get"
     }
   ]
 }
