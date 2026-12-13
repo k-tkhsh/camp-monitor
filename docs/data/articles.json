@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-13T07:50:58.289665+09:00",
-  "last_run_new_count": 23,
+  "last_updated": "2026-12-13T09:20:24.705115+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "6ab50ac065bd89b746f6e610d16377c2",
+      "title": "🌾日本酒 新着🌾 秋田県横手市 日の丸醸造様より 「まんさくの花 純米吟醸 生もと亀ラベル」 が入荷しました 酒米\"亀の尾\"使用の亀シリーズ。今回は秋田流生酛造り うさぎよりもゆっくり一歩一…",
+      "url": "https://x.com/sakenomarumi/status/2130527869025521812?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-09T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-13T09:20:11.267400+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "bd6156997cadaff9511a2d871763a836",
+      "title": "🌾日本酒 新着❄ 秋田県横手市 日の丸醸造様より 「まんさくの花 純米吟醸 Winter Snowman」 が入荷しました 秋田からやって来た冬の銘酒はスノーマン。北海道の銘菓はノースマン…",
+      "url": "https://x.com/sakenomarumi/status/2130467469764751410?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-09T10:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-13T09:20:11.267400+09:00",
+      "lang": "ja"
+    },
     {
       "id": "efaf283c702e4eba6be14e04ec851cd6",
       "title": "ハンズオン: Baseus PicoGo Air は、iPhone Duo 専用の 5K MagSafe バッテリーです",
@@ -10849,32 +10875,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "インデックス投資 最新",
-      "first_seen": "2026-12-09T17:44:39.033796+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "9f048d9d4b22ecdea9664ba93cf71f50",
-      "title": "家計から1円も出さず｢大学資金500万円｣を作れる…FPが｢こどもNISAの原資に｣と勧める\"国からもらえるお金\"",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHY2bHllWDh1ZzlGbjA1Yy1yZFhEd2hNSTZ4cndMcmRHaWQxZ0lqSFMydU9KX085T3dXQ0xycjFaUWVzdVp1cjdPX0w5WDZDM0x2RmtWNG9leUlGSVM4MndPdzRhYUhfMkphQTJkX0lMVl8zcXZIM1Zxc084TGtnbUloTzhOeDkwdHFYUGYyY0hsSld2em42OEZOLTJtQ0E3?oc=5",
-      "source": "PRESIDENT Online（プレジデントオンライン）",
-      "published": "2026-12-08T13:47:38+09:00",
-      "summary": "家計から1円も出さず｢大学資金500万円｣を作れる…FPが｢こどもNISAの原資に｣と勧める\"国からもらえるお金\"  PRESIDENT Online（プレジデントオンライン）",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "NISA 新着",
-      "first_seen": "2026-12-09T17:44:39.033796+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "1796f5227e63c9120b0d690e3f281472",
-      "title": "NISAの口座変更（金融機関変更）はいつまで？手続きの流れ・必要書類・日数と「保有商品は移せない」など5つの注意点 証券会社を変える前に知りたい届出期限や、積立額を減らすと消える非課税枠のしくみを、編集部試算とあわせて整理します | 概要 | LIMO | くらしとお金の経",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lNVFHVGhLY1QwZEJGNzR0OXkxUmJDdWlJT2JhUUt5WW8tUEhxWHV2RVk2UnBzV3NCYlpxTC14Y25fMFJOUXU1M3B6QWM?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-12-03T15:00:00+09:00",
-      "summary": "NISAの口座変更（金融機関変更）はいつまで？手続きの流れ・必要書類・日数と「保有商品は移せない」など5つの注意点 証券会社を変える前に知りたい届出期限や、積立額を減らすと消える非課税枠のしくみを、編集部試算とあわせて整理します | 概要 | LIMO | くらしとお金の経  LIMO | くらしとお金の経済メディア",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "NISA 新着",
       "first_seen": "2026-12-09T17:44:39.033796+09:00",
       "lang": "ja"
     }
