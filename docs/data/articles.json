@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-14T17:56:11.123121+09:00",
-  "last_run_new_count": 28,
+  "last_updated": "2026-12-14T19:25:42.329052+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "aa356df251c46c9777052fc35593d64a",
+      "title": "🌾日本酒 新着❄ 新潟県東蒲原郡阿賀町 麒麟山酒造様より 「麒麟山 ぽたりぽたり 五百万石」 が入荷しました 麒麟山様の新酒、緑のぽたりぽたりは\"五百万石\"を使用。もちろん奥阿賀産米 ラベルの側面…",
+      "url": "https://x.com/sakenomarumi/status/2132324708662304970?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-14T13:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-14T19:25:25.944290+09:00",
+      "lang": "ja"
+    },
     {
       "id": "863680e145c95a30275768a0550d237a",
       "title": "2027年、Appleはスマートグラスや数多くのiPhoneを発売する可能性がある",
@@ -10844,19 +10857,6 @@
       "category": "sapporo",
       "category_label": "🏗️ 札幌",
       "keyword": "大通 再開発",
-      "first_seen": "2026-12-10T11:45:51.747533+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "608655b98ebc0cff9ebcd27c3cf6a3a2",
-      "title": "三菱UFJ 純金ファンド【03311112】：基準価格・投資信託情報",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mNEtpeXdmblRBVlJBQnJZQXltdTd2dGE4TUVnYnBqazJkNVZ2all3MXVwaEFZNGNaNEVjaDlHNWRrMElRM2lpa2xRZVhLTksyVEh5Qg?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-10T10:11:33+09:00",
-      "summary": "三菱UFJ 純金ファンド【03311112】：基準価格・投資信託情報  Yahoo!ファイナンス",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "インデックス投資 最新",
       "first_seen": "2026-12-10T11:45:51.747533+09:00",
       "lang": "ja"
     }
