@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-14T09:54:40.918416+09:00",
-  "last_run_new_count": 35,
+  "last_updated": "2026-12-14T11:24:00.742979+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "f403d5a941cbb1cfadfb237406201d0a",
+      "title": "🌾日本酒 新着❄ 山形県鶴岡市 亀の井酒造様より 「超辛口 大吟醸 サンタクロースばくれん」 が入荷しました 今年も良い子にしてた皆様に、そしてマルミの元へサンタが来てくれましたよ サンタ姿のば…",
+      "url": "https://x.com/sakenomarumi/status/2132279408602038497?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-14T10:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-14T11:23:44.162320+09:00",
+      "lang": "ja"
+    },
     {
       "id": "398a1442ac3b54f135be3ac186bc962d",
       "title": "T-Mobile が Apple iPhone Duo を無料で配布 - 請求方法",
@@ -10849,19 +10862,6 @@
       "category": "sapporo",
       "category_label": "🏗️ 札幌",
       "keyword": "大通 再開発",
-      "first_seen": "2026-12-10T07:45:31.793771+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "b3341dc01df879fb6b049331cf6d15ea",
-      "title": "円下落、一時161円68銭　4カ月半ぶり円安水準(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/58b8423a3c83e1d91997a64e7e8e25bcbae20936?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-10T07:40:00+09:00",
-      "summary": "【ニューヨーク共同】9日のニューヨーク外国為替市場の円相場は米利上げ決定を受けて対ドルで下落し、一時1ドル＝161円68銭を付けた。7月下旬以来、約4カ月半ぶりの円安ドル高水準。 米連邦準備制度理事会",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-10T07:45:31.793771+09:00",
       "lang": "ja"
     }
