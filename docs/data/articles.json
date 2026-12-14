@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-14T13:55:58.701121+09:00",
-  "last_run_new_count": 31,
+  "last_updated": "2026-12-14T15:25:20.795587+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "e8d9f9c19ec8b8a09a3b6834bca8c0e1",
+      "title": "醸し人九平次 別設 第二章 第五幕〜Auto route du soleil（太陽へ続く道）〜　720ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195222084",
+      "source": "地酒仙丸",
+      "published": "2026-12-14T13:45:47+09:00",
+      "summary": "◇使用米：兵庫県黒田庄産・山田錦100%\n◇アルコール度数：15度\n　純米大吟醸クラス\n\n〜蔵元より〜\n2025年秋、黒田庄町で収穫された山田錦を用い、特別に醸した「別設 第二章 第五幕」。\n「別設」は、醸し人九平次がこれまで積み重ねてきた酒造りの思想を礎に、\nその...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-14T15:25:02.637477+09:00",
+      "lang": "ja"
+    },
     {
       "id": "00479970904b941f72a3016e9b7cc93c",
       "title": "大阪電気通信大学大学院修了生が設計に携わった大阪府民の森「なるかわ園地」トイレが竣工～在学中に大阪府の企画提案公募に参画、大学発ベンチャーと連携し「実学教育」を社会実装",
@@ -10841,20 +10854,6 @@
       "first_seen": "2026-12-10T09:45:36.256204+09:00",
       "lang": "en",
       "title_en": "Vision Pro vs Quest 3: One Changes Your Room and One Changes Your Life"
-    },
-    {
-      "id": "b7ff6ee13c6930c8a864d8e85bc52d73",
-      "title": "Apple Maps が Look Around と Flyover を世界中のさらに多くの場所に拡張",
-      "url": "https://9to5mac.com/2026/12/09/apple-maps-expands-look-around-and-flyover-to-more-locations-worldwide/",
-      "source": "9to5Mac",
-      "published": "2026-12-10T09:32:53+09:00",
-      "summary": "Over the past few weeks, Apple has significantly expanded the coverage of two tentpole Apple Maps features, bringing Look Around and Flyover to dozens of new locations across multiple countries. Here ",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-10T09:45:36.256204+09:00",
-      "lang": "en",
-      "title_en": "Apple Maps expands Look Around and Flyover to more locations worldwide"
     }
   ]
 }
