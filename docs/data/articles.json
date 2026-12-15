@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-15T09:57:02.814869+09:00",
-  "last_run_new_count": 50,
+  "last_updated": "2026-12-15T11:26:32.371633+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "c23f84d25b48a938d791a97214b26a93",
+      "title": "🌾日本酒 新着❄ 石川県白山市 吉田酒造店様より 「手取川 純米生原酒 しぼりたて」 が入荷しました 手取川シリーズ一番最初のお酒です。酒米に\"石川門\"を使用した原酒。原酒だけどアルコール度数は1…",
+      "url": "https://x.com/sakenomarumi/status/2132656891247628634?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-15T11:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-15T11:26:16.175270+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "9a1f720e96fe7dbeb78369755a315381",
+      "title": "🌾日本酒 新着❄ 三重県伊賀市 森喜酒造様より 「すっぴん るみ子の酒 超辛口 特別純米無濾過生原酒」 が入荷しました すっぴんのるみ子さんです。あ、新酒ってことです しかも今回のるみ子さんは超…",
+      "url": "https://x.com/sakenomarumi/status/2132641800040939927?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-15T10:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-15T11:26:16.175270+09:00",
+      "lang": "ja"
+    },
     {
       "id": "82d2b477fece70248198d6724d983134",
       "title": "Apple iPhone 18 Pro Max 分解: A20 Pro、X80、Apple N1",
@@ -10815,32 +10841,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "金利 政策",
-      "first_seen": "2026-12-11T07:47:01.854237+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "1998e66cf4d1e6e56d1e943c540928eb",
-      "title": "4階建てビルから出火 ラッシュアワーのJR線近く 商店や住宅集まる中心部 北海道旭川市",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6N2VkRlhfdlI2SHRvanc2aVpSeWc5SnpCZlZvdERtUThqai1USGkyVnBDVWpiZU1QbTZMRUFoQnpkdjVBNE8ybGxaSU5hekNuMm1nUUFFUQ?oc=5",
-      "source": "TBS NEWS DIG",
-      "published": "2026-12-09T09:09:00+09:00",
-      "summary": "4階建てビルから出火 ラッシュアワーのJR線近く 商店や住宅集まる中心部 北海道旭川市  TBS NEWS DIG",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "北海道 住宅補助金",
-      "first_seen": "2026-12-11T07:47:01.854237+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "92c915c9a6674260bbb94c9b03ff5f11",
-      "title": "令和8年度中津川市省エネ家電購入支援事業",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzRuWl8tbGNrdmZMZV9RT1dTenlqSXRZWl9PTVVRRGZPS2xKTy1DOHdQakE3TGhHSU5BVWs1aGg5QnJKQWJNUDdkVWJpRXJhLW4yTEQtTUtqSl9vNlR4UEl1WUdMcFYydU9Wa0lzUDhqS1ZLM1prb0syMWp6Y3dDN2xB?oc=5",
-      "source": "中津川市",
-      "published": "2026-12-08T17:00:00+09:00",
-      "summary": "令和8年度中津川市省エネ家電購入支援事業  中津川市",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "省エネ住宅 補助金",
       "first_seen": "2026-12-11T07:47:01.854237+09:00",
       "lang": "ja"
     }
