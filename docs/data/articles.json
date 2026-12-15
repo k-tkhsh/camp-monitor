@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-15T15:57:24.814717+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-15T17:26:56.956508+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "d8f4eb954ed1b2a031acef3aea3f32b5",
+      "title": "🌾日本酒 新着❄ 宮城県塩竈市 佐浦様より 「浦霞 しぼりたて 特別純米生酒」 が入荷しました 浦霞の出来立てのお酒、みずみずしく爽やかなフレッシュさが魅力 しかも今年から垂れ壺とポンプが新しくなり、より空気に触…",
+      "url": "https://x.com/sakenomarumi/status/2130829854316585244?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-10T10:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-15T17:26:39.540902+09:00",
+      "lang": "ja"
+    },
     {
       "id": "8a644b2f7442bd5dbcfe791168e1513e",
       "title": "Appleは少なくとも6つの新モデルを備えた2027年のiPhone大成功を計画している",
@@ -10824,20 +10837,6 @@
       "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-11T11:47:22.396756+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "20aa7c3f6a125c687c40975ee03a138d",
-      "title": "AI「音楽」の最新情報すべて",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXl2XzVuUmRDck92VFVjRTNRSkthcnZiakEzMnY0T01qMHpmMGduS2ZaUHJiOVFETy12SHBGelNCZlpRN2twVFJRaDM1ZzROWGJkcHhUNUFJUWU1Z1Y4bFBQRzIyeU1EVjdieDhNWXNPdUZaR0Y4VlVZTHJqcFdfU0NXVF9kUWF4NzBIMjNpbHRXQUE?oc=5",
-      "source": "The Verge",
-      "published": "2026-12-07T01:21:15+09:00",
-      "summary": "All the latest in AI ‘music’  The Verge",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Suno AI music",
-      "first_seen": "2026-12-11T11:47:22.396756+09:00",
-      "lang": "en",
-      "title_en": "All the latest in AI ‘music’"
     }
   ]
 }
