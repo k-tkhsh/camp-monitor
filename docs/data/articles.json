@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-15T11:57:23.136692+09:00",
-  "last_run_new_count": 37,
+  "last_updated": "2026-12-15T13:26:36.905416+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "c40df094f1cfdc26a491e5644b91c979",
+      "title": "🌾日本酒 新着❄ 秋田県大仙市 秋田清酒様より 「やまとしずく 純米吟醸生 ユキノヤマト」 が入荷しました しんしんと雪が降り積もるように、文字も純白に染まった、やまとしずくのしぼりたて いつ…",
+      "url": "https://x.com/sakenomarumi/status/2132687089766748296?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-15T13:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-15T13:26:20.112118+09:00",
+      "lang": "ja"
+    },
     {
       "id": "a99a5f85cac6a91940c0741eb3f7ce5e",
       "title": "Apple iPhoneの和解: 最大95ドルを得るのは誰?クレームの提出方法",
@@ -10818,19 +10831,6 @@
       "source": "Yahoo!ニュース 経済",
       "published": "2026-12-11T09:07:21+09:00",
       "summary": "11日の東京株式市場の日経平均株価（225種）の下げ幅は、一時1600円を超えた。",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-11T09:47:17.210449+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "bb6205fe82119f5ef897de306cfbba24",
-      "title": "東証反落、5万9千円割れ(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/1fc3bbee55b6acb9bb90d1eff50b4f3f681431dd?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-11T09:03:57+09:00",
-      "summary": "11日の東京株式市場の日経平均株価（225種）は反落して始まった。前日終値に比べた下げ幅が一時1000円を超え、5万9000円を割り込んだ。",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
