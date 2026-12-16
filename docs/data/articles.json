@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-16T09:58:32.172933+09:00",
-  "last_run_new_count": 34,
+  "last_updated": "2026-12-16T11:28:05.798034+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "a21b14d81555d315db63909e593b9813",
+      "title": "🌾日本酒 新着❄ 北海道旭川市 男山様より 「男山 純米 しぼりたて」 が入荷しました 旭山動物園で過ごす子たちが描かれた動物ラベル。しぼりたてはホッキョクグマ!! ちなみに今は3頭、ルルとピリカとホクト \"吟風…",
+      "url": "https://x.com/sakenomarumi/status/2133004190699933959?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-16T10:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-16T11:27:50.569713+09:00",
+      "lang": "ja"
+    },
     {
       "id": "a651729db63b008cb2fd02ae675b530b",
       "title": "この賢い回避策により、ChatGPT の Skydive が iPhone と対話できるようになります",
@@ -10794,20 +10807,6 @@
       "first_seen": "2026-12-12T07:48:46.314619+09:00",
       "lang": "en",
       "title_en": "Apple Pay gets you 35% off Domino’s pizza and more this weekend"
-    },
-    {
-      "id": "4a67c4fe6f11d557745ba90b4da33aba",
-      "title": "今週末、Apple TV で「チャーリー・ブラウンのクリスマス」を無料で視聴する方法",
-      "url": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
-      "source": "9to5Mac",
-      "published": "2026-12-12T06:46:03+09:00",
-      "summary": "As it has done in recent years, Apple TV is making the classic Peanuts holiday special “A Charlie Brown Christmas” available to stream for free this weekend, no subscription required. Here’s how to wa",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-12T07:48:46.314619+09:00",
-      "lang": "en",
-      "title_en": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend"
     }
   ]
 }
