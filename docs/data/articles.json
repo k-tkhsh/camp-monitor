@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-16T13:58:43.045773+09:00",
-  "last_run_new_count": 36,
+  "last_updated": "2026-12-16T15:28:20.018416+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "a9a0a76a8c4570c808dde10f9fa4db9b",
+      "title": "🌾日本酒 新着❄ 福井県福井市 常山酒造様より 「常山 純米大吟醸 荒磯 直汲生」 が入荷しました 日本海の荒波が如く、弾けるようなフレッシュさの純大 ラベルデザインは紋章上絵師の波戸場承龍様 荒波を…",
+      "url": "https://x.com/sakenomarumi/status/2131554641619918980?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-12T10:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-16T15:28:03.051209+09:00",
+      "lang": "ja"
+    },
     {
       "id": "cc6eb9839320d1133cdbf2b7dd1c559c",
       "title": "2026年のMacBook ProとMacBook Air用のベストモニター6選",
@@ -10777,19 +10790,6 @@
       "category_label": "📰 電撃ホビーウェブ",
       "keyword": "フィギュア",
       "first_seen": "2026-12-12T17:49:20.769854+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "cb98f0d8e0a8a1b630c9439b7f32b205",
-      "title": "神蔵 純米大吟醸 「愛山50」無濾過無加水生原酒 1.8L",
-      "url": "https://senmaru.shop-pro.jp/?pid=195204442",
-      "source": "地酒仙丸",
-      "published": "2026-12-12T15:22:15+09:00",
-      "summary": "◇使用米：愛山\n◇精米歩合：50％\n◇アルコール度数：15度\n\n〜蔵元より〜\n希少米「愛山」を使用。50％精米の純米大吟醸です。\n無濾過・無加水・生酒で氷点下貯蔵で雑味をまろやかな旨味へと育成。\n芳醇な香りとフルーティーさ、愛山らしいジューシーな旨味と酸味を感...",
-      "category": "sake",
-      "category_label": "🍶 日本酒",
-      "keyword": "新着商品",
-      "first_seen": "2026-12-12T17:19:17.854963+09:00",
       "lang": "ja"
     }
   ]
