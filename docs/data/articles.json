@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-16T15:59:09.381516+09:00",
-  "last_run_new_count": 25,
+  "last_updated": "2026-12-16T17:28:32.871916+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "43ee15d718c2f556b4a4536b0b67d152",
+      "title": "🌾日本酒 新着❄ 福井県福井市 常山酒造様より 「常山 スパークリング にごりさけ」 が入荷しました 透明瓶だからこそ見えるにごりの動き。スクリューキャップなのも嬉しいところ 瓶内二次発酵のスパークリ…",
+      "url": "https://x.com/sakenomarumi/status/2131615025773379817?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-12T14:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-16T17:28:19.453801+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "cb98f0d8e0a8a1b630c9439b7f32b205",
+      "title": "神蔵 純米大吟醸 「愛山50」無濾過無加水生原酒 1.8L",
+      "url": "https://senmaru.shop-pro.jp/?pid=195204442",
+      "source": "地酒仙丸",
+      "published": "2026-12-12T15:22:15+09:00",
+      "summary": "◇使用米：愛山\n◇精米歩合：50％\n◇アルコール度数：15度\n\n〜蔵元より〜\n希少米「愛山」を使用。50％精米の純米大吟醸です。\n無濾過・無加水・生酒で氷点下貯蔵で雑味をまろやかな旨味へと育成。\n芳醇な香りとフルーティーさ、愛山らしいジューシーな旨味と酸味を感...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-16T17:28:19.453801+09:00",
+      "lang": "ja"
+    },
     {
       "id": "48fac4fa8ff1afa81e49a90b97a7c3f3",
       "title": "Apple Vision ProのLiDARテクノロジー",
@@ -10783,32 +10809,6 @@
       "merged_ids": [
         "778470f2c3b1b669b61134e13fc347b5"
       ]
-    },
-    {
-      "id": "563770869cb1281c8ff7e23d51b4750f",
-      "title": "住宅ローン金利、崩れる「年2回改定」 日銀利上げ加速で銀行対応に差",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrX0tSdno4Z0F4bUlKNkNZMFp5Wkl6X3k3XzJGQnRZaG5tMWNESm1YMzFWVXVfZDBUNUU2NUp5V3NNYjRVNG9Tdm5hU3FXcGFNNl9LZ2g0RndZWUxSRk1iWU1tLVNxdWw3X3RYLQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-12T05:00:00+09:00",
-      "summary": "住宅ローン金利、崩れる「年2回改定」 日銀利上げ加速で銀行対応に差  日本経済新聞",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "住宅ローン 金利",
-      "first_seen": "2026-12-12T21:49:28.495862+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "6b2fbab81224cc57969d460531e0b9f6",
-      "title": "フィギュアGPファイナル 女子シングル 日本選手が表彰台独占",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9za29IMkMySm5ObjBqUXEtSTNzbUVzVzZTS3c2MG56LTV5VkpEODFTM0huOHpCWE8tQTJrT1JycGVFX2I2dFUwTkZJYWp0LWs0Mmxpd3llTE9ZLTJxZmkw?oc=5",
-      "source": "NHKニュース",
-      "published": "2026-12-12T21:24:27+09:00",
-      "summary": "フィギュアGPファイナル 女子シングル 日本選手が表彰台独占  NHKニュース",
-      "category": "c26",
-      "category_label": "📰 電撃ホビーウェブ",
-      "keyword": "フィギュア",
-      "first_seen": "2026-12-12T21:49:28.495862+09:00",
-      "lang": "ja"
     }
   ]
 }
