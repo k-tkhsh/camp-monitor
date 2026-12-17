@@ -1,11 +1,50 @@
 {
-  "last_updated": "2026-12-17T09:55:50.994975+09:00",
-  "last_run_new_count": 46,
+  "last_updated": "2026-12-17T11:30:05.072832+09:00",
+  "last_run_new_count": 3,
   "total_articles": 800,
   "articles": [
     {
+      "id": "6a0c3c4f093f63d8af3109d63471e0a7",
+      "title": "🌾日本酒 新着❄ 富山県富山市 富美菊酒造様より 「羽根屋 純米吟醸 プリズム」 が入荷しました 続く名前が「究極しぼりたてHologram Label」 ちなみにホログラムは直訳すると全てが記録…",
+      "url": "https://x.com/sakenomarumi/status/2133366574971277786?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-17T10:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-17T11:29:35.898773+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "7a546a6cdb002fc35b236644bad6a5ad",
+      "title": "🌾日本酒 新着❄ 北海道旭川市 髙砂酒造様より 「えぞ乃熊 純米酒 新酒しぼりたて」 が入荷しました からも定番商品の新酒、生酒が入荷です 北海道産の酒米\"彗星\"を使用 ちなみにひしゃく…",
+      "url": "https://x.com/sakenomarumi/status/2133049479020621886?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-16T13:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-17T11:29:35.898773+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "f403d5a941cbb1cfadfb237406201d0a",
+      "title": "🌾日本酒 新着❄ 山形県鶴岡市 亀の井酒造様より 「超辛口 大吟醸 サンタクロースばくれん」 が入荷しました 今年も良い子にしてた皆様に、そしてマルミの元へサンタが来てくれましたよ サンタ姿のば…",
+      "url": "https://x.com/sakenomarumi/status/2132279408602038497?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-14T10:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-17T11:29:35.898773+09:00",
+      "lang": "ja"
+    },
+    {
       "id": "6a489abba9f6953c563def49c3c015ff",
-      "title": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday",
+      "title": "Apple、iPhone 20 周年に向けて史上最大の製品大騒ぎを計画",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUgtbm9rWXZuRTVjWWNMb3ZRNVBSWUNabmZvckFyLXg5WUtMeU15X2RXblY1NUZrVnRyc1kwUmF5M21BT0pieE1YYWh4NlI5MnRHVzBnZzZORzExSDcyRkp3amtMemJNRHJFc0hiRmxsYVJjYl9pV2Ywd29ITTZ3MXl4MlA5QktoSVZNVTNTd2hxNEtrVU9VU2lJNzE4dFJZR2NHaUdZM2c5ei1kVS0yRklKWGhoeklOSHBoRXRyWGFBRXViLUE?oc=5",
       "source": "Bloomberg",
       "published": "2026-12-14T00:00:02+09:00",
@@ -14,11 +53,12 @@
       "category_label": "🍎 Apple",
       "keyword": "Apple iPhone",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday"
     },
     {
       "id": "44aa1850c094d02df6928032ca420eb0",
-      "title": "Best MacBook Deals in 2026: MacBook Neo, Air and Pro at Their Lowest Prices",
+      "title": "2026 年の MacBook のベストセール: MacBook Neo、Air、Pro が最安値で",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82eG5Ua0dkWk1YX1ZxMUhWbFN3a2pReFo4bTZrdHozOFJHMjg1b2xtM1FxaFJVLUtJWVlOcTFNZl9fWWxrenBjdW5aVTdqZ1NnRldYOHgwaFlnUQ?oc=5",
       "source": "CNET",
       "published": "2026-12-12T00:43:00+09:00",
@@ -27,11 +67,12 @@
       "category_label": "🍎 Apple",
       "keyword": "MacBook Pro M",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Best MacBook Deals in 2026: MacBook Neo, Air and Pro at Their Lowest Prices"
     },
     {
       "id": "b34dbcfb59b3d2f2f8e2e4395c8e702f",
-      "title": "Best MacBook Pro deal: Save $600 on Apple’s M5 Max powerhouse",
+      "title": "MacBook Pro のベストセール: Apple の M5 Max パワーユニットを 600 ドル節約",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWmE0TFVnR2xGV0xpaVR1ZXBfTnN2d3pJRkotbjdOZEUta05WZTdoNXBMenhqMDh2aGc0WERnUF8zMW5oeWdMWnJGWDVzRkd2SjNhdkpFcVJmcGpxUW1RYXQ0dUlSLUp3clJSUHJtOGc?oc=5",
       "source": "Mashable",
       "published": "2026-12-17T08:07:26+09:00",
@@ -40,11 +81,12 @@
       "category_label": "🍎 Apple",
       "keyword": "MacBook Pro M",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Best MacBook Pro deal: Save $600 on Apple’s M5 Max powerhouse"
     },
     {
       "id": "ce3ce680f5f602f6f192a6cf5cfc52c1",
-      "title": "Apple's new iOS 27.2.1 fixes critical bugs, and you should install it now",
+      "title": "Apple の新しい iOS 27.2.1 は重大なバグを修正しているため、今すぐインストールする必要があります",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KWjJMal9aaGJxT1lJdGNpUTJpcExJSTJiZjRRU2lucFp4MDgtbzJ0aXJ0T2d4eXdaazUzMTZkcWw2RFd4VGxTU0d3QlpMWEhvYWh0SjRpRTVDSzNGRVlrelY4dFk?oc=5",
       "source": "Mashable",
       "published": "2026-12-17T05:41:51+09:00",
@@ -53,11 +95,12 @@
       "category_label": "🍎 Apple",
       "keyword": "iOS update",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Apple's new iOS 27.2.1 fixes critical bugs, and you should install it now"
     },
     {
       "id": "9f7e4dbe8c803263d49f4ef766818dcf",
-      "title": "Best AirPods Deals in 2026: AirPods 4, Pro 3 and Max on Sale Now",
+      "title": "2026 年の AirPods ベストセール: AirPods 4、Pro 3、Max がセール中",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZndvdlZwQjVNakRTOG9HOXB6Z2Ytdlk4Q0hGM1hJRXJIdk84RC1mZnpnUHhfM2hLT01pOVFFeW81UExiX253Ri1QMXNWa25jYzNNQnJEemFoZw?oc=5",
       "source": "CNET",
       "published": "2026-12-11T20:43:00+09:00",
@@ -66,11 +109,12 @@
       "category_label": "🍎 Apple",
       "keyword": "AirPods",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Best AirPods Deals in 2026: AirPods 4, Pro 3 and Max on Sale Now"
     },
     {
       "id": "c159a5aa020be965db458797e734def0",
-      "title": "Best AirPods deal: Save $50 on the Apple AirPods Pro 3",
+      "title": "AirPods のベストセール: Apple AirPods Pro 3 が 50 ドル割引",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwQlhCdTFBVnlsZXd1Q2ZnTGxPeks3dVVNcng3UWRLTVFJd3h2NjAyZFBZaFhWZVBPdmhKMHYwT25uM2ZpZXFKVXlRcWJfbHJSMjBMejN1RnB1dy1FM0NMSXVqT1k1bGdQcHc?oc=5",
       "source": "Mashable",
       "published": "2026-12-17T04:42:19+09:00",
@@ -79,11 +123,12 @@
       "category_label": "🍎 Apple",
       "keyword": "AirPods",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Best AirPods deal: Save $50 on the Apple AirPods Pro 3"
     },
     {
       "id": "4199ebcfd4439934c2ad0f4dd2e01f51",
-      "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+      "title": "Apple Arcade は、iPhone、iPad、Mac などのゲームでさらに進化し続けています",
       "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
       "source": "9to5Mac",
       "published": "2026-12-17T09:09:01+09:00",
@@ -92,11 +137,12 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more"
     },
     {
       "id": "226648e6c82a99b728d394e1d6aebf66",
-      "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+      "title": "9to5Mac Daily: 2026 年 12 月 16 日 – iOS 27.4 ベータ 1 の変更点、その他",
       "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
       "source": "9to5Mac",
       "published": "2026-12-17T08:33:23+09:00",
@@ -105,7 +151,8 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more"
     },
     {
       "id": "ad949a844d7b75e2cf6fcc03f8697a53",
@@ -317,7 +364,7 @@
     },
     {
       "id": "c3bbc578d87827197b438243dde5e01a",
-      "title": "Suno \"Stands at the center to link both sides\": AI music also needs to disclose its \"human involvement ratio\"",
+      "title": "スノ「双方を繋ぐために中心に立つ」AI音楽も「人間関与率」開示が必要",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55X0hkRDZoTVRmUVNSRms4eTNWZEJhbksta1A5ZUtjaFE3RVJMSzJrSXdaOFcxb2tyVFhvaElvNVpnelhQXzhYcHppQnBFUHlrWjE4?oc=5",
       "source": "36Kr",
       "published": "2026-12-17T08:52:29+09:00",
@@ -326,7 +373,8 @@
       "category_label": "🎵 音楽AI",
       "keyword": "Suno AI music",
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Suno \"Stands at the center to link both sides\": AI music also needs to disclose its \"human involvement ratio\""
     },
     {
       "id": "cd8f2c0d0b4092681fa6c887f0264d1c",
@@ -10780,45 +10828,6 @@
       "merged_ids": [
         "7edebb05cb5a47490f24ebe076530500"
       ]
-    },
-    {
-      "id": "e9affaa92e75d18b88b11b5a996786a6",
-      "title": "初代iPodの衝撃とiPhone 4の試練、サブスクからAIの時代へ　「音楽の聴き方」で振り返るモバイルの進化(ITmedia Mobile)",
-      "url": "https://news.yahoo.co.jp/articles/19c1bbefc8b91d729554265f5b548c9e5ba2ebef?source=rss",
-      "source": "Yahoo!ニュース IT",
-      "published": "2026-12-14T10:05:12+09:00",
-      "summary": "ITmedia Mobileが2026年で開設25周年を迎えました。本当に素晴らしいことだと実感しています。しかも、記事執筆時にITmedia Mobileの何十年も前の記事を探して、いまだに参照でき",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Yahoo!ニュース IT",
-      "first_seen": "2026-12-14T11:53:45.745480+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "14acba4b25cc60bae4d1a4431195729f",
-      "title": "高校生等奨学給付金はいつもらえる？【2026年12月】都道府県別の振込日・年収490万円までの支給額",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FRnExeXpvNHg0UVlfYXRPUnQtVG80YXVKVlFVOC1PcHZGcldYbmVCTHdXWk0yUG1vZWl3SDZyYTNXYVhhNDhDSzZnaEpxc2VQS3lOYV9HLW9nVS1LNzY0U2Z3?oc=5",
-      "source": "補助金ポータル",
-      "published": "2026-12-11T17:00:00+09:00",
-      "summary": "高校生等奨学給付金はいつもらえる？【2026年12月】都道府県別の振込日・年収490万円までの支給額  補助金ポータル",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "北海道 住宅補助金",
-      "first_seen": "2026-12-14T11:53:45.745480+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "8d73c7b168c6f77770eefa82719804b0",
-      "title": "夫が60歳で定年退職し、「退職金1500万円」を受け取りました。住宅ローンが500万円残っていますが、退職金で完済するのと、年金を受け取るまで手元に現金を残すのでは、どちらがよいのでしょうか？(ファイナンシャルフィールド)",
-      "url": "https://news.yahoo.co.jp/articles/7b80556d1922b14d3cfc95bd4c41ce8d6964fb2f?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-14T11:40:03+09:00",
-      "summary": "定年退職を迎えた時点で住宅ローンの返済が残っている場合、退職金を使って完済しようと考える人もいるでしょう。住宅ローンを完済すれば毎月の返済負担がなくなりますが、手元に残る現金は少なくなります。特に、6",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-14T11:53:45.745480+09:00",
-      "lang": "ja"
     }
   ]
 }
