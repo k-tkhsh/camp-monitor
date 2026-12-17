@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-17T14:00:36.559097+09:00",
-  "last_run_new_count": 35,
+  "last_updated": "2026-12-17T15:29:57.980080+09:00",
+  "last_run_new_count": 3,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "810c118a77cfc33f4f550cd511918095",
+      "title": "🌾日本酒 新着❄ 福岡県久留米市 杜の蔵様より 「杜の蔵 採れたて純米 一の矢」 が入荷しました 採れたて、しぼりたてのうすにごり。福岡県産の酒米\"夢一献\"を使用した新酒です 蔵の敷地内に弓道場があるらしい。そ…",
+      "url": "https://x.com/sakenomarumi/status/2132309618986524944?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-14T12:00:04+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-17T15:29:42.696348+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "a2625b6306a1c67fd2d5208b3f9a739c",
+      "title": "🌾日本酒 新着❄ 山形県東根市 六歌仙様より 「蔵の隠し酒 純米吟醸 氷天花 生酒」 が入荷しました 蔵の隠し酒シリーズ、リニューアル。ラベルも変わり、冬のしぼりたての名は氷天花 氷の結晶の先に草…",
+      "url": "https://x.com/sakenomarumi/status/2132294505407910075?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-14T11:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-17T15:29:42.696348+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "e8d9f9c19ec8b8a09a3b6834bca8c0e1",
+      "title": "醸し人九平次 別設 第二章 第五幕〜Auto route du soleil（太陽へ続く道）〜　720ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195222084",
+      "source": "地酒仙丸",
+      "published": "2026-12-14T13:45:47+09:00",
+      "summary": "◇使用米：兵庫県黒田庄産・山田錦100%\n◇アルコール度数：15度\n　純米大吟醸クラス\n\n〜蔵元より〜\n2025年秋、黒田庄町で収穫された山田錦を用い、特別に醸した「別設 第二章 第五幕」。\n「別設」は、醸し人九平次がこれまで積み重ねてきた酒造りの思想を礎に、\nその...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-17T15:29:42.696348+09:00",
+      "lang": "ja"
+    },
     {
       "id": "350607681e50a1a6a421ec02c5c86c2e",
       "title": "iPhone Duoレビュー：異常なフィット感",
@@ -10785,45 +10824,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "金利 政策",
-      "first_seen": "2026-12-14T15:55:05.898692+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "e246446c2e5c4d84fa76f840185fc9cc",
-      "title": "週間株価高低一覧",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbFVWRjAxRzZURUVPdURYM3RkOGhZUm9Nb0RiZV9vcFZnc0VYZ2lGeTIwa3RlZFpjUFZ5QWtRNzNsS1p0MkN5Rml6MEpUX1VHcTB0Um1iZVRhSU50ZTBUSmNmTlpKaHM0?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-07T17:00:00+09:00",
-      "summary": "週間株価高低一覧  日本経済新聞",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "日経平均 週間",
-      "first_seen": "2026-12-14T15:55:05.898692+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "92e31216ce397dbbe77e0c02a110a831",
-      "title": "東証反発、終値1118円高　ハイテク株中心に買い戻し(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/e1cd618cb2e35820eccba64a76651dc504eec3a0?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-14T15:38:48+09:00",
-      "summary": "週明け14日の東京株式市場の日経平均株価（225種）は反発した。終値は前週末比1118円95銭高の5万8683円56銭。前週末に大幅に下落した反動で、ハイテク株を中心に買い戻しの動きが広がった。上げ幅",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-14T15:55:05.898692+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d28de354c112f7dcc4fe448db6d9315a",
-      "title": "東証終値、1118円高(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/94d61dd8890ac5443cfb38c738b0a362e787c1a1?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-14T15:34:33+09:00",
-      "summary": "週明け14日の東京株式市場の日経平均株価（225種）終値は、前週末比1118円95銭高の5万8683円56銭だった。",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-14T15:55:05.898692+09:00",
       "lang": "ja"
     }
