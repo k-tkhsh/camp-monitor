@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-17T08:00:23.863565+09:00",
-  "last_run_new_count": 41,
+  "last_updated": "2026-12-17T09:29:37.776287+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "ba56b8fb81159fb3372a8f3798b4a8b4",
+      "title": "🌾日本酒 新着❄ 新潟県新潟市 峰乃白梅酒造様より 「菱湖 純米大吟醸 おりがらみ」 が入荷しました 峰乃白梅様が造る峰乃白梅とは別ブランド、香りや甘みが感じられる濃醇旨口なシリーズが菱湖です 今…",
+      "url": "https://x.com/sakenomarumi/status/2131977417933930951?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-13T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-17T09:29:20.271050+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "183ff90b7f7171edc800a6d8e96d30b6",
+      "title": "🌾日本酒 新着❄ 和歌山県海南市 名手酒造店様より 「黒牛 純米酒 しぼりたて 生原酒」 が入荷しました 黒牛の純米酒シリーズ、定番の火入れがあり、無濾過生原酒があり。そして今回は冬のお酒、しぼりた…",
+      "url": "https://x.com/sakenomarumi/status/2131932118267601353?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-13T11:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-17T09:29:20.271050+09:00",
+      "lang": "ja"
+    },
     {
       "id": "5bd1599c5735e718c03113a5fafe334a",
       "title": "Appleはこれらの新しいMacを来年リリースすることを目指している",
@@ -10793,34 +10819,6 @@
       "first_seen": "2026-12-14T05:51:17.048209+09:00",
       "lang": "en",
       "title_en": "Never buy a used MacBook without running this built-in Apple tool"
-    },
-    {
-      "id": "d311ddda776735ccafebffa5a4d19231",
-      "title": "AirPods Pro 3はまだブラックフライデー価格のまま",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NbXpoUVdnRDNwc0dITnM1VDMzX2szLXdzb1NsUGFwU2pjRHFWMFRBQUcybEQtSlVkQlo1Vko4cmN3NjhCYkhZWE54SklZQ0NwNlpWVEpDRWxyX1NRUzh0d3RlbktpUzhVZGpqUVFGOWlPZE5oV1E?oc=5",
-      "source": "WIRED",
-      "published": "2026-12-09T20:45:00+09:00",
-      "summary": "AirPods Pro 3 Are Still at Their Black Friday Price  WIRED",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "AirPods",
-      "first_seen": "2026-12-14T05:51:17.048209+09:00",
-      "lang": "en",
-      "title_en": "AirPods Pro 3 Are Still at Their Black Friday Price"
-    },
-    {
-      "id": "9f7e4dbe8c803263d49f4ef766818dcf",
-      "title": "2026 年の AirPods ベストセール: AirPods 4、Pro 3、Max がセール中",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZndvdlZwQjVNakRTOG9HOXB6Z2Ytdlk4Q0hGM1hJRXJIdk84RC1mZnpnUHhfM2hLT01pOVFFeW81UExiX253Ri1QMXNWa25jYzNNQnJEemFoZw?oc=5",
-      "source": "CNET",
-      "published": "2026-12-11T20:43:00+09:00",
-      "summary": "Best AirPods Deals in 2026: AirPods 4, Pro 3 and Max on Sale Now  CNET",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "AirPods",
-      "first_seen": "2026-12-14T05:51:17.048209+09:00",
-      "lang": "en",
-      "title_en": "Best AirPods Deals in 2026: AirPods 4, Pro 3 and Max on Sale Now"
     }
   ]
 }
