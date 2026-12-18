@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-18T14:02:37.174717+09:00",
-  "last_run_new_count": 33,
+  "last_updated": "2026-12-18T15:02:07.417983+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "2f1a66943c59c64aca7c61652bb03cc9",
+      "title": "🌾日本酒 新着🌾 広島県竹原市 藤井酒造様より 「龍勢 干支ラベル 2027 未」 が入荷しました ラベルのデザインは竹原市出身の舞書家Chad. 様 羊さんも安寧や平和の象徴らしい穏やかな優しい顔を…",
+      "url": "https://x.com/sakenomarumi/status/2133789362517090738?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-18T14:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-18T15:01:49.597477+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "c40df094f1cfdc26a491e5644b91c979",
+      "title": "🌾日本酒 新着❄ 秋田県大仙市 秋田清酒様より 「やまとしずく 純米吟醸生 ユキノヤマト」 が入荷しました しんしんと雪が降り積もるように、文字も純白に染まった、やまとしずくのしぼりたて いつ…",
+      "url": "https://x.com/sakenomarumi/status/2132687089766748296?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-15T13:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-18T15:01:49.597477+09:00",
+      "lang": "ja"
+    },
     {
       "id": "87dd5ea5be4531aa9e1aacf12b8ad21c",
       "title": "特殊詐欺、札幌で６・６億円被害",
@@ -10808,32 +10834,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "NISA 新着",
-      "first_seen": "2026-12-15T13:56:34.638740+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "025a3b10668512042a1c60ddb5c7a6b3",
-      "title": "三菱電機株を2024年1月から新NISAで100株、配当は6回で1万6500円。中間配当は20円から30円に、株価は約2.4倍",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6TjBJN2NRU2kyNnptakdsOWY5ZG1lSW4xWng1d1dhUHBiQXVfZEVZUW83MXBmeUY0elhMMmszdFRoVGJNUmlqMndYWkI?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-12-15T10:50:00+09:00",
-      "summary": "三菱電機株を2024年1月から新NISAで100株、配当は6回で1万6500円。中間配当は20円から30円に、株価は約2.4倍  LIMO | くらしとお金の経済メディア",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "NISA 新着",
-      "first_seen": "2026-12-15T13:56:34.638740+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "24ca4668c5f3991117314212633f31ca",
-      "title": "12月トルコ中銀会合の見通し｜据え置き濃厚で利下げは一休み？焦点は「外貨準備」と政策金利36% 2026年12月9日",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45d3hTQlUzWjh2bXFPc25zbmFwRllBSzdBU0F2eHpnZmZMTGU4dzhoZHQ2VFBoRTBLSnBuLU1QSFN3Yi1Bem4tLUJpcXdnTlcxQXBGRXlQR0xRYXVTVUR2QjY5OA?oc=5",
-      "source": "外為どっとコム",
-      "published": "2026-12-09T09:00:00+09:00",
-      "summary": "12月トルコ中銀会合の見通し｜据え置き濃厚で利下げは一休み？焦点は「外貨準備」と政策金利36% 2026年12月9日  外為どっとコム",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "金利 政策",
       "first_seen": "2026-12-15T13:56:34.638740+09:00",
       "lang": "ja"
     }
