@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-18T17:45:40.993399+09:00",
-  "last_run_new_count": 44,
+  "last_updated": "2026-12-18T19:02:45.439434+09:00",
+  "last_run_new_count": 3,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "c3a3f1ba1e1ad6dca2ee66c9e18fc375",
+      "title": "常徳屋　切り絵干支ラベル2027　720ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195244623",
+      "source": "地酒仙丸",
+      "published": "2026-12-15T18:34:36+09:00",
+      "summary": "◇原材料：大分県産大麦（ハダカ麦）、大麦麹（ハダカ麦・白麹）\n◇蒸留方法：単式常圧蒸留\n◇アルコール度数：25度\n\n毎年人気の干支ラベル！今年も、ニセコ在住の切り絵アーティスト・Taka Yokoyama氏とのコラボラベルで、惚れ惚れしてしまう超絶技巧な美しさは必見。\n...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-18T19:02:31.033060+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "7dbd9a47051f9c75e814b7843af2dc51",
+      "title": "常徳屋　切り絵干支ラベル2027　1.8L",
+      "url": "https://senmaru.shop-pro.jp/?pid=195244543",
+      "source": "地酒仙丸",
+      "published": "2026-12-15T18:33:02+09:00",
+      "summary": "◇原材料：大分県産大麦（ハダカ麦）、大麦麹（ハダカ麦・白麹）\n◇蒸留方法：単式常圧蒸留\n◇アルコール度数：25度\n\n毎年人気の干支ラベル！今年も、ニセコ在住の切り絵アーティスト・Taka Yokoyama氏とのコラボラベルで、惚れ惚れしてしまう超絶技巧な美しさは必見。\n...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-18T19:02:31.033060+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "bc13159e8cfbb2bd7232594af26a452d",
+      "title": "風の森 ALPHA２〜この上なき華〜真中採り〜720ml　美濃焼酒器「風の音」セット",
+      "url": "https://senmaru.shop-pro.jp/?pid=195237078",
+      "source": "地酒仙丸",
+      "published": "2026-12-15T14:25:42+09:00",
+      "summary": "【美濃焼の器「風の音（ね）」】\n今回、特別に誂えました風の森の魅力を引き出してくれる美濃焼の器 「風の音（かぜのね）」をご用意いたしました。風の森の香りを優しく 包み込んでくれるような形状で、より香り味わいを鮮明に感じていただ けます。 \n\n風の森ALPHA2は...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-18T19:02:31.033060+09:00",
+      "lang": "ja"
+    },
     {
       "id": "8a644b2f7442bd5dbcfe791168e1513e",
       "title": "Appleは少なくとも6つの新モデルを備えた2027年のiPhone大成功を計画している",
@@ -10796,45 +10835,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "NISA 新着",
-      "first_seen": "2026-12-15T19:56:50.681388+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "852f33245482de553179bc85becf849b",
-      "title": "日銀の金融政策決定会合、政策金利１・５％への引き上げで調整…物価上振れリスクに対応",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JYVI5Q3BzWG12Z1NKaHNlbTJjTU04eHpXb01Ba05WQUQtM2R4RmhYaG1BZU11N3pMZFJTOGc5ai1uQ1d0QlBvMUo2Zkk2SEU3NnhBTEF0ZHZzYnYtbnFUN2dtc2k?oc=5",
-      "source": "読売新聞",
-      "published": "2026-12-11T05:00:00+09:00",
-      "summary": "日銀の金融政策決定会合、政策金利１・５％への引き上げで調整…物価上振れリスクに対応  読売新聞",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "金利 政策",
-      "first_seen": "2026-12-15T19:56:50.681388+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "5983198fd84a66908bac25469b4860e2",
-      "title": "「米FRB正気ではない」トランプ氏 株急落で金利政策に不満爆発、改めて利下げを求める",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51Ujk3TUQ3LS0wSzVFWFg4LWhucGNSYkNFakpCMlJiR2hsbEZEOHNCTDNPbE1vZlBla0pPSTFBcWJRTnZKdVFWZnBMR3M5cXBYdkU4cDlHOEpxb0Uyc0dxVi1TV0NZTEdpTWNaZVlOWEdlVDdOVHc?oc=5",
-      "source": "産経ニュース",
-      "published": "2026-12-11T08:23:34+09:00",
-      "summary": "「米FRB正気ではない」トランプ氏 株急落で金利政策に不満爆発、改めて利下げを求める  産経ニュース",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "金利 政策",
-      "first_seen": "2026-12-15T19:56:50.681388+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "ce56737f2a6f727fd3a81b2a98ba20de",
-      "title": "日経平均株価が反落 終値は485円安の5万8198円",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5UW95bzZhQmw1MU9wQmJUR2ZlYTNITVJyTHBrVmttT0ppN2JfdGE0WHE3VUtRa05WYmhHR1RBSkhfOVJsMUdER0VlNXFGaVlxX2xxSzFYMkNWS0sxMlFQRWs5VmxkNlZUaGhrOA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-15T09:07:54+09:00",
-      "summary": "日経平均株価が反落 終値は485円安の5万8198円  日本経済新聞",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "日経平均 週間",
       "first_seen": "2026-12-15T19:56:50.681388+09:00",
       "lang": "ja"
     }
