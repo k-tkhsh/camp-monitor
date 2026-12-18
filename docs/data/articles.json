@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-18T12:03:02.382067+09:00",
-  "last_run_new_count": 41,
+  "last_updated": "2026-12-18T13:01:59.106461+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "c23f84d25b48a938d791a97214b26a93",
+      "title": "🌾日本酒 新着❄ 石川県白山市 吉田酒造店様より 「手取川 純米生原酒 しぼりたて」 が入荷しました 手取川シリーズ一番最初のお酒です。酒米に\"石川門\"を使用した原酒。原酒だけどアルコール度数は1…",
+      "url": "https://x.com/sakenomarumi/status/2132656891247628634?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-15T11:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-18T13:01:41.231076+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "9a1f720e96fe7dbeb78369755a315381",
+      "title": "🌾日本酒 新着❄ 三重県伊賀市 森喜酒造様より 「すっぴん るみ子の酒 超辛口 特別純米無濾過生原酒」 が入荷しました すっぴんのるみ子さんです。あ、新酒ってことです しかも今回のるみ子さんは超…",
+      "url": "https://x.com/sakenomarumi/status/2132641800040939927?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-15T10:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-18T13:01:41.231076+09:00",
+      "lang": "ja"
+    },
     {
       "id": "52a9c9a342146cca731b163d8052ee3a",
       "title": "Appleの2027年初頭の発売にはiPhone、MacBook Neoが含まれる",
@@ -33,7 +59,7 @@
     },
     {
       "id": "843ebfd169eec456a6a56c74e2cbbf62",
-      "title": "Rumors of Apple Vision Pro's demise are (slightly) exaggerated",
+      "title": "Apple Vision Proの衰退に関する噂は（少し）誇張されています",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOck5DNFZMdzVPdGtJN09HanFUMHkxN0VGY1EtY25NQklVa0FIbEhxNzFUd2pCOFprNjlYMnlEbGo2aU9Dams0Z3o5TWZ0Rmhob1BWQ1lKa1NUTDNjVTdDb1BoNXNfT0pBb1dhMzB1VGZPX1NIcld5UkVvWkUtaGx5OUZ6ZXgtRVpNV0REcHdzR2E0TVA2dUIyaEVrdnlYMGdNMXc1Xw?oc=5",
       "source": "AppleInsider",
       "published": "2026-12-18T04:19:00+09:00",
@@ -42,7 +68,8 @@
       "category_label": "🍎 Apple",
       "keyword": "Apple Vision Pro",
       "first_seen": "2026-12-18T12:02:04.909868+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Rumors of Apple Vision Pro's demise are (slightly) exaggerated"
     },
     {
       "id": "4d382ea89a618949e7dd44c3b67d1e15",
@@ -10807,32 +10834,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "税制改正 投資",
-      "first_seen": "2026-12-15T11:56:19.623464+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "412841df7f0e5c0f776d927f6ce6bf17",
-      "title": "AIの次を狙う「量子テクノロジー」、信託報酬0%の「楽天・ゼロ」…投信ライターが選ぶ12月前半の注目ファンド(Finasee)",
-      "url": "https://news.yahoo.co.jp/articles/a27f164ce450aedc28a9984089733153be99a5ab?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-15T11:44:31+09:00",
-      "summary": "2026年12月の新規設定ファンド（設定日12月10日まで）では、次世代の成長産業として注目される量子テクノロジーを投資テーマにしたファンドが登場した。一方、楽天投信投資顧問は、こどもNISAをにらん",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-15T11:56:19.623464+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d2874f399a001b9ac6dcb1c8366ef3d2",
-      "title": "東証、午前終値382円安(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/6153c98b7f53ce49374b27d6969256b62b5c304a?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-15T11:35:41+09:00",
-      "summary": "15日の東京株式市場の日経平均株価（225種）午前終値は、前日終値比382円88銭安の5万8300円68銭だった。",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-15T11:56:19.623464+09:00",
       "lang": "ja"
     }
