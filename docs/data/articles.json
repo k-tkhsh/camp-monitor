@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-18T10:02:01.608892+09:00",
-  "last_run_new_count": 38,
+  "last_updated": "2026-12-18T11:01:56.187297+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "910abefabf83d339c3fc48d804af66f6",
+      "title": "🌾日本酒 新着❄ 高知県高岡郡佐川町 司牡丹酒造様より 「司牡丹 船中八策 しぼりたて」 が入荷しました 普段は赤や黒のいかにも超辛口な色をしていますが、ピンクでキュート(？)な色したのがしぼり…",
+      "url": "https://x.com/sakenomarumi/status/2133728967282540730?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-18T10:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-18T11:01:40.491686+09:00",
+      "lang": "ja"
+    },
     {
       "id": "d2901033c09572203a706da4622ee5f5",
       "title": "Apple、iOS 27.3 iPhoneのメジャーアップデートをリリース：ダウンロード方法とすべての主要機能",
@@ -10807,19 +10820,6 @@
       "source": "Yahoo!ニュース 経済",
       "published": "2026-12-15T09:04:02+09:00",
       "summary": "15日の東京株式市場の日経平均株価（225種）は反落して始まり、前日終値からの下げ幅は一時300円を超えた。",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-15T09:56:04.548656+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "2fd663692ac0f3fba8c3a7e9e40abbd1",
-      "title": "孫に100万円渡しただけなのに「贈与税」が…2027年開始「こどもNISA」で祖父母が知っておきたい落とし穴(東洋経済オンライン)",
-      "url": "https://news.yahoo.co.jp/articles/66706c3584b43216d300272a4a30f32035bc8092?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-15T08:30:40+09:00",
-      "summary": "「孫のために何かしてあげたい」「将来、孫がお金に困らないようにしてあげたい」。そう考える祖父母は少なくないでしょう。教育資金をつくる制度としては、直系尊属(父母や祖父母)から30歳未満の子や孫へ教育資",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
