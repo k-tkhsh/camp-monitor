@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-18T08:02:03.847780+09:00",
-  "last_run_new_count": 33,
+  "last_updated": "2026-12-18T09:01:16.133938+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "d5becd3a1b6a4746d7bda5c4054c8e26",
+      "title": "🌾日本酒 新着❄ 北海道釧路市 福司酒造様より 「福司 活性清酒 純生」 が入荷しました 北海道の活性酒、二大巨頭。この子が来ると の冬が本格的に始まった気持ちに 裏に冷暗所で保存、4月以降…",
+      "url": "https://x.com/sakenomarumi/status/2133411873928135104?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-17T13:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-18T09:00:58.005381+09:00",
+      "lang": "ja"
+    },
     {
       "id": "9d8e139205bc5a109fd3d92771187d65",
       "title": "一部の iPhone 所有者は 95 ドルを支払う必要があるかもしれません: 支払いを請求するまでの時間は残りわずかです",
@@ -10803,20 +10816,6 @@
       "first_seen": "2026-12-15T07:56:00.637048+09:00",
       "lang": "en",
       "title_en": "iOS 27.3 just upgraded iPhone Duo with three new features"
-    },
-    {
-      "id": "5eb3cf7114bef0d54c6a65637939b167",
-      "title": "Xcode 27.3 では、GitHub Copilot サポートが追加され、エージェント コーディング ツールとスキルが拡張されます。",
-      "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
-      "source": "9to5Mac",
-      "published": "2026-12-15T06:02:11+09:00",
-      "summary": "Apple today released Xcode 27.3 with multiple new features, chief among them an expansion of its built-in coding assistant to support GitHub Copilot, alongside new capabilities for AI coding agents. H",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-15T07:56:00.637048+09:00",
-      "lang": "en",
-      "title_en": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more"
     }
   ]
 }
