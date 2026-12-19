@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-19T14:00:54.746387+09:00",
-  "last_run_new_count": 26,
+  "last_updated": "2026-12-19T15:04:17.584857+09:00",
+  "last_run_new_count": 3,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "0f5a718650f6a2bb0aadc74528a566dd",
+      "title": "🌾日本酒 新着❄ 秋田県にかほ市 飛良泉本舗様より 「飛良泉 山廃純米 マル飛 しぼりたて」 が入荷しました 多酸性酵母No.77と山廃による酸と、甘みが魅力のマル飛シリーズ しぼりたての瑞々しさ…",
+      "url": "https://x.com/sakenomarumi/status/2134151744578072776?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-19T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-19T15:04:03.854143+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "97900902c2822a2cbd74216d98024f9f",
+      "title": "🌾日本酒 新着❄ 新潟県南魚沼市 八海醸造様より 「純米大吟醸 八海山 しぼりたて原酒 越後で候」 が入荷しました 通称は赤越後。出来立てのフレッシュな純米大吟醸 生酒の爽やかさや香りなど、定番の…",
+      "url": "https://x.com/sakenomarumi/status/2133034391610040791?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-16T12:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-19T15:04:03.854143+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "47674395ca77d4370c9a4b971b6682ba",
+      "title": "🌾日本酒 新着❄ 長野県松本市 大信州酒造様より 「大信州 別囲い 純米吟醸 番外品 生」 が入荷しました こちらのお酒は純米吟醸と純米大吟醸のブレンド ブレンドするために選ばれたお酒を別に囲って…",
+      "url": "https://x.com/sakenomarumi/status/2133019282154107325?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-16T11:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-19T15:04:03.854143+09:00",
+      "lang": "ja"
+    },
     {
       "id": "185a6cb55922578aa8cacba90f15fb01",
       "title": "『アベンジャーズ：ドゥームズデイ』を観たばかりですか？iPhoneとiPadで「シークレット・ウォーズ」を読む方法をご紹介します",
@@ -10775,45 +10814,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "税制改正 投資",
-      "first_seen": "2026-12-16T13:57:47.234784+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "0dca3806edad9520272fc6e537e1ff86",
-      "title": "事業承継税制の特例措置や中小向け賃上げ税制を議論【令和9年度税制改正動向ニュース～与党税調の議論の行方～】",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBamUtZHVpOGU5eXBfVUVsOWdPM25XWDZmQWJ2NW44X29BZkxDODhONVdYbW9JZVVMMl9RZEhJQ2pzOERJc3l6TEN3YlloWFh6TTkxbGNn?oc=5",
-      "source": "税務研究会",
-      "published": "2026-12-11T10:00:00+09:00",
-      "summary": "事業承継税制の特例措置や中小向け賃上げ税制を議論【令和9年度税制改正動向ニュース～与党税調の議論の行方～】  税務研究会",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "税制改正 投資",
-      "first_seen": "2026-12-16T13:57:47.234784+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d2d3dc9bc646de9c001c4ccb43726b75",
-      "title": "「1株→4株」の分割で100株15万円台に。住友商事の株価は分割後どう動いた？2つの決算発表の日の値動きも(LIMO)",
-      "url": "https://news.yahoo.co.jp/articles/d5bc57a14f7be9122b4a8e14d75e4d3d302b2c13?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-16T13:00:00+09:00",
-      "summary": "株価の上昇が続いた2026年は、1株を複数に分けて買いやすくする株式分割が目立った年でした。◆【住友商事の年間チャート】株式分割前後の値動きを見る、分割後は5月の高値を超えられず日経平均株価は2025",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-16T13:57:47.234784+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "ef50546f82c4adaff2a0a124fb9be499",
-      "title": "サムスン直営店とECサイトで「Holidayキャンペーン」(ケータイ Watch)",
-      "url": "https://news.yahoo.co.jp/articles/cf9293c77156249e1d0fdf08f03318e464df84b6?source=rss",
-      "source": "Yahoo!ニュース IT",
-      "published": "2026-12-16T13:10:00+09:00",
-      "summary": "サムスン電子ジャパンは16日、公式ECサイト「Samsungオンラインショップ」と「Galaxy Harajuku」「Galaxy Studio Osaka」で「Holidayキャンペーン」を開始した",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Yahoo!ニュース IT",
       "first_seen": "2026-12-16T13:57:47.234784+09:00",
       "lang": "ja"
     }
