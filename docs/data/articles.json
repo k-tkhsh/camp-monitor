@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-19T08:04:25.688311+09:00",
-  "last_run_new_count": 28,
+  "last_updated": "2026-12-19T09:03:52.213052+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "bf3f7f587aae400c721c992d0a222fc7",
+      "title": "🌾日本酒 新着❄ 広島県竹原市 藤井酒造様より 「龍勢 初しぼり」 が入荷しました 龍勢のしぼりたては収穫したての\"八反錦\"使用。もちろん酵母無添加、蔵付き酵母の生酛造りで醸されてます 甘さを感じさせ…",
+      "url": "https://x.com/sakenomarumi/status/2133759180154507459?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-18T12:00:06+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-19T09:03:36.165033+09:00",
+      "lang": "ja"
+    },
     {
       "id": "1f2c8b2937968e22a52f5630eb0afa39",
       "title": "M7 MacBook Proにはおそらくタッチスクリーンは搭載されないでしょう",
@@ -10796,20 +10809,6 @@
       "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-16T09:57:35.886704+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "dc9d4a29c961effcbca2eb3fcafe4218",
-      "title": "2026 年のベスト AI 音楽ジェネレーター: ランク付け、テスト、比較",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaW1BVlR5QVh0SFVDYi12bkh3RWRKbGt3azg4NURoNWlwYmNLc1J3MkVmQmdEVkZ5Y0YtcWI5UkstN2hJenh3VFZmdnY1WGo0b19CazZqaXk?oc=5",
-      "source": "Fello AI",
-      "published": "2026-12-16T07:37:58+09:00",
-      "summary": "Best AI Music Generators 2026: Ranked, Tested & Compared  Fello AI",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Suno AI music",
-      "first_seen": "2026-12-16T09:57:35.886704+09:00",
-      "lang": "en",
-      "title_en": "Best AI Music Generators 2026: Ranked, Tested & Compared"
     }
   ]
 }
