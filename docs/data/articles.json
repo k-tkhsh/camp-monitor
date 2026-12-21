@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-21T16:08:40.084147+09:00",
-  "last_run_new_count": 23,
+  "last_updated": "2026-12-21T17:07:53.528845+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "2e354867659ad2638460dc434cfbc900",
+      "title": "🌾日本酒 新着❄ 北海道虻田郡倶知安町 二世古酒造様より 「二世古 活性酒 えぞの誉」 が入荷しました 始まりました、北海道の活性酒の時期が 日本酒は生きているんだ、と言わんばかりの活…",
+      "url": "https://x.com/sakenomarumi/status/2133396770432356846?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-17T12:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-21T17:07:37.267472+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "c7eae12ecdc7ff7851c4ff3b86a2edf7",
+      "title": "🌾日本酒 新着❄ 栃木県さくら市 せんきん様より 「仙禽 初槽 あらばしり」 が入荷しました モダンシリーズのしぼりたて 搾りの段階からあらばしり・なかどり・せめの3種類がリリースされてますが、マルミ…",
+      "url": "https://x.com/sakenomarumi/status/2133381674759344455?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-17T11:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-21T17:07:37.267472+09:00",
+      "lang": "ja"
+    },
     {
       "id": "d88b2b10847b65cb7c7b3b49310c798d",
       "title": "Apple、iPhone 2 モデルのステータスをヴィンテージから廃止に変更",
@@ -10793,32 +10819,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "金利 政策",
-      "first_seen": "2026-12-17T13:59:41.171398+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "11769891a500d8090993d17f6a8b7346",
-      "title": "こどもNISAの制度内容とメリットは？投資対象予定の商品もご紹介",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yY19VdEx0TElHOFR0Y2FMbUV0M2g3TmZaTnRXeWZtLTdLamtOUXBQbzNvdDFUYjQzbGxxTS1GUldpS2kwMmU1bFFycHRFYVE?oc=5",
-      "source": "三菱UFJ eスマート証券",
-      "published": "2026-12-14T11:07:32+09:00",
-      "summary": "こどもNISAの制度内容とメリットは？投資対象予定の商品もご紹介  三菱UFJ eスマート証券",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "税制改正 投資",
-      "first_seen": "2026-12-17T13:59:41.171398+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "64ffed8099236ecfe466e3ae6080adf4",
-      "title": "豪の住宅供給、税制改正で10万戸減少も",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0xb1Q3RXdUaTEzaWNxX3dSdDlrNzEwcHpQU28zOHUxWXMwSlJYN1pkdk10bjhrVFZZeVljV2ZjZU0xcjJtREE?oc=5",
-      "source": "NNAアジア",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "豪の住宅供給、税制改正で10万戸減少も  NNAアジア",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "税制改正 投資",
       "first_seen": "2026-12-17T13:59:41.171398+09:00",
       "lang": "ja"
     }
