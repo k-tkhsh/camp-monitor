@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-21T12:08:04.338573+09:00",
-  "last_run_new_count": 32,
+  "last_updated": "2026-12-21T13:07:46.682607+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "1b0a0e6adcc30d9f3c0ac8c00a0e9710",
+      "title": "🌾日本酒 新着❄ 千葉県印旛郡酒々井町 飯沼本家様より 「甲子 純米吟醸生原酒 初しぼり」 が入荷しました 甲子シリーズのしぼりたて、3種類目が入荷です!! 純米・純米大吟醸ときまして、純米吟醸の新酒…",
+      "url": "https://x.com/sakenomarumi/status/2134846338751963148?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-21T12:00:05+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-21T13:07:31.487968+09:00",
+      "lang": "ja"
+    },
     {
       "id": "35d24ec8f2d66c8cbe3c3b1cedc06c6e",
       "title": "iOS 27.3に導入される15の新機能",
@@ -10825,20 +10838,6 @@
       "first_seen": "2026-12-17T09:54:53.296735+09:00",
       "lang": "en",
       "title_en": "Best MacBook Deals in 2026: MacBook Neo, Air and Pro at Their Lowest Prices"
-    },
-    {
-      "id": "b34dbcfb59b3d2f2f8e2e4395c8e702f",
-      "title": "MacBook Pro のベストセール: Apple の M5 Max パワーユニットを 600 ドル節約",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWmE0TFVnR2xGV0xpaVR1ZXBfTnN2d3pJRkotbjdOZEUta05WZTdoNXBMenhqMDh2aGc0WERnUF8zMW5oeWdMWnJGWDVzRkd2SjNhdkpFcVJmcGpxUW1RYXQ0dUlSLUp3clJSUHJtOGc?oc=5",
-      "source": "Mashable",
-      "published": "2026-12-17T08:07:26+09:00",
-      "summary": "Best MacBook Pro deal: Save $600 on Apple’s M5 Max powerhouse  Mashable",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "MacBook Pro M",
-      "first_seen": "2026-12-17T09:54:53.296735+09:00",
-      "lang": "en",
-      "title_en": "Best MacBook Pro deal: Save $600 on Apple’s M5 Max powerhouse"
     }
   ]
 }
