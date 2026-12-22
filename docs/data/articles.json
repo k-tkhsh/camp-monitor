@@ -1,8 +1,364 @@
 {
-  "last_updated": "2026-12-22T16:02:15.064381+09:00",
-  "last_run_new_count": 18,
+  "last_updated": "2026-12-22T18:10:38.195765+09:00",
+  "last_run_new_count": 27,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "59f678710734524b921ec636e2ca165d",
+      "title": "MacBook Pro の PROLED 画面でめまいがする場合は、このアプリが役立つかもしれません",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM0RxY0J2UEl1T2toREZMY1VQU2pUYTRJbUE2WFNQdF9wLWRCOTRQUmNYeE1fZ2pIZWh4UUduZzBQVTdLWC1qNi1EcjFtbi1rX0pjaHNyN0Z4VWRxbWtYajBLVGFteFAtdVBSWEZ6ZW14OEtMRU9ZbFItaWpQT1Y3VlNUTWVQQ3Q1T21CRDBpdXV3NEpsREU5YUtzbHBNcFItMFM2UGpPS1c3d1hJ?oc=5",
+      "source": "AppleInsider",
+      "published": "2026-12-17T23:12:00+09:00",
+      "summary": "If MacBook Pro's PROLED screen makes you dizzy, this app might help  AppleInsider",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "MacBook Pro M",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "en",
+      "title_en": "If MacBook Pro's PROLED screen makes you dizzy, this app might help"
+    },
+    {
+      "id": "a331df2aced9b004d450326647ae72cc",
+      "title": "Apple、大量のiPhoneとMacソフトウェアアップデートで深刻なネットワーク欠陥にパッチを当てる",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTVR3a3JBc0N0aXh2SG8wcXZGZjdKMnRRT00wNDVlZlIzeWZVbUVERzE5MGdrMXpMZW5ocHhRX2hoMEdxeGFIaUdwMmlfY3dLSzB5dmdIMWRDVnp6aXJ5RHZjazJoSnFHdEZ5N0tSck5VTDFEUkJUNzB1ZVFBMzVjTmhFNXJETHdzeFFkczNsWExrbldYMUNYeEdxeXk5NUxLbkpJYndaSU8yZVJ5bU5yTEgzdlZoR3B3TzhOQzdR?oc=5",
+      "source": "Macworld",
+      "published": "2026-12-22T04:53:06+09:00",
+      "summary": "Apple patches serious network flaw with slew of iPhone, Mac software updates  Macworld",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "iOS update",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "en",
+      "title_en": "Apple patches serious network flaw with slew of iPhone, Mac software updates"
+    },
+    {
+      "id": "9c2eb5e6b9b9f46c24ca21c71334361b",
+      "title": "それはクリスマスの奇跡：AppleのAirPods Pro 3が史上最低価格に戻った",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWUpHMkJXUmxqcVZEZGJZZzBIYVNZZFhkMjV2Rm9RRXQ4al9yRGs4NVV6NXo0Z1dhTkZfSDhIVmRNMVZ0dGVkNjd5N2F3TTliQ3pBYUlaVEYtVm5tWjRzX0U4c2M3WFROSGUzMk9DdEJ4UUU4WklLLW00Xzk0aXVYVzRwTU0yQi1rU3JZNmZucF9jUTNsLVE?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-20T01:25:00+09:00",
+      "summary": "It’s a Christmas miracle: Apple’s AirPods Pro 3 are back to their lowest price ever  New York Post",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "AirPods",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "en",
+      "title_en": "It’s a Christmas miracle: Apple’s AirPods Pro 3 are back to their lowest price ever"
+    },
+    {
+      "id": "e7b10244de0c4276a1980ba64e8a14bf",
+      "title": "一般競争入札等（終了）",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQamtUME9fZTFNM1h4UlRGbWVZS2J3Qmk3dk00YXh3S01qWWc3OWYxUUNBem9Fbk9BLXpwNjFlU2dxcXdhd2lXUXFQQTMzTGNvV1JfQWpla0czZ3FBV0tJUGhfVDlYZXVfaDNqbXBVRXZUVjdvektOVWliYmxHOV9lWWNWcW5OS3RxOC1YN0N5SjdUcUxieGF2ZV8wMVgyRUlrMmQ3S3ZTbnA1Sjhic2p6V0FYM3h3VktleFpJZWhIT01kZnoyNEY5TFdfa28?oc=5",
+      "source": "札幌市",
+      "published": "2026-12-16T13:54:21+09:00",
+      "summary": "",
+      "category": "sapporo",
+      "category_label": "🏗️ 札幌",
+      "keyword": "札幌市 再開発",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "f0110f819ddfab7fbcfb98432223d824",
+      "title": "旧青葉小学校・青葉児童会館の公募提案型売却について",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83X1BWYmx1UFR0QXZ1clRoRW1mZVFRaHJpSkpNcUs1MF94MDIwak5EQzQzZmkyRzB2NngxUnlKSE1DN3R1UklNOVpVRG9JbTlubmlOVGpucw?oc=5",
+      "source": "札幌市",
+      "published": "2026-12-22T09:40:18+09:00",
+      "summary": "",
+      "category": "sapporo",
+      "category_label": "🏗️ 札幌",
+      "keyword": "札幌 都市計画",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "af4bad84a6b9ad73a832b7ccd5a9ddbd",
+      "title": "［動画］2027年の金（ゴールド）相場の見通し",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fbkh0ZnJlejBJVnhNdHBCSnRDODNrT1QxOUdKTGgwc2JQOUdsaGNTbnlMTjBiX1NGYXdaWmx1dS0tRF9VSURIclZSWXBsOWNEb1YxaXpSQ1k1QQ?oc=5",
+      "source": "トウシル",
+      "published": "2026-12-22T16:57:00+09:00",
+      "summary": "［動画］2027年の金（ゴールド）相場の見通し  トウシル",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "NISA 新着",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "e7b570b3c2bf724a77a139440cf141a3",
+      "title": "中小向け租特、軒並み規模縮小…27年度与党税制改正大綱の全容",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XM095dWtXdTZGWXhoTnAzNEU1Q0pIdlZqcUwwRDduZTljNkh0NlB5SlNaa0h5RnJqbzJXazNqYzhrdw?oc=5",
+      "source": "ニュースイッチ by 日刊工業新聞社",
+      "published": "2026-12-22T06:03:00+09:00",
+      "summary": "中小向け租特、軒並み規模縮小…27年度与党税制改正大綱の全容  ニュースイッチ by 日刊工業新聞社",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "税制改正 投資",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "4ab180b66f7b2f6eb4da2034eca76a79",
+      "title": "2027年1月からiDeCo・NISA・税金が変わる。企業年金のない会社員がiDeCoを上限まで出すと節税額は年14万8800円に(LIMO)",
+      "url": "https://news.yahoo.co.jp/articles/36aa77bcc19fd94023566107c2a614abbb0ddf3d?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-22T17:22:00+09:00",
+      "summary": "年末が近づき、来年の家計や積立の計画を考え始める時期になりました。2027年1月には、iDeCoやNISA、税金のしくみが変わります。◆【グラフ】iDeCoの上限、会社員は月2万3000円→6万200",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "8bcbad73ee72b6935d25c7ca4f8dc61e",
+      "title": "【ヤフコメで話題】「NISAとiDeCoは併用が基本」「資産形成と人生の豊かさのバランス」 - 投資手段の使い分けと目的意識に注目(Yahoo!ニュース オリジナル THE PAGE)",
+      "url": "https://news.yahoo.co.jp/articles/5c5d85a122fac3c273794354b02e866474b63632?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-22T17:18:39+09:00",
+      "summary": "NISAとiDeCoの使い分けや併用について、Yahoo!ニュースのコメント欄で話題になっています。コメントでは、NISAは現役時代の資産形成やキャッシュフローの最大化、iDeCoは老後資金の確保とい",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "02d357367c9062842d95914183d8cbab",
+      "title": "日経平均「4日ぶり反落」のなか10%超急伸…米製薬大手との創薬契約拡大を発表した〈注目銘柄〉の正体【12月22日の国内株式市場概況】(THE GOLD ONLINE（ゴールドオンライン）)",
+      "url": "https://news.yahoo.co.jp/articles/01586b9453848f2b487302d2862f924e302cf2de?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-22T17:12:16+09:00",
+      "summary": "2026年12月22日（火）の日経平均株価をはじめ、日経平均寄与度の上位と下位銘柄、業種別騰落ランキング、東証プライム市場に上場している個別株式の騰落率ランキングなどをお伝えします。【早見表】12月2",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "2d324c75996fa608d86a996e7b0945a8",
+      "title": "【NISAの口座数】半年で約227万口座増！最も口座数が多いのは「50歳代」年代別の利用状況と商品の選ばれ方「約6割が投資信託」(LIMO)",
+      "url": "https://news.yahoo.co.jp/articles/89b114e1ed0ddd4fd10268890db8d6047bf4deaa?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-22T17:05:00+09:00",
+      "summary": "新NISAがスタートしてから、資産形成への関心が高まるなか、実際にどのくらいの人がNISA口座を開設しているのでしょうか。金融庁が公表した2026年6月末時点の調査によると、NISA口座数は3048万",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "3bd44b77ab08b4d27e3ae5d235ec6ff5",
+      "title": "Suno Spin が iOS と Android で開始",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PdXQxUEhlaEJvV1UwWkFoQll4cWJuWVhMYjZhQmRmUy1GbUtCRTI5LWpMc1FobFZ5bU1QRUlzY3hSVXhad0sta0lQRC1IMFpKZFZodE9YQnducEJrS2JmVWcwLWdOWElqaFBxazVEeEs1am5wMlE?oc=5",
+      "source": "remio",
+      "published": "2026-12-18T18:02:10+09:00",
+      "summary": "Suno Spin Launches on iOS and Android  remio",
+      "category": "music_ai",
+      "category_label": "🎵 音楽AI",
+      "keyword": "Udio music generation",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "en",
+      "title_en": "Suno Spin Launches on iOS and Android"
+    },
+    {
+      "id": "4bf9fc80d088dfdf13e493a3de7c7cec",
+      "title": "本物の体験、熱狂的なファン、著作権戦争: 2027 年は音楽に何をもたらすでしょうか?",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeExWZ1lDdngtZWRCNTJSV3NTNXBRQUxDQ0ltc3AxU2pNWHM2UzdGcS1ONjVYYUc5ZVB0WVFYbzROVTJ0R3FjNTAyR3hLMXVoWGtxRDFiMnVZRWhQeUppb2pKT2lQSWs5QmxGUVFUdzJmVzNhWkVUbDRXcDc0cFI1aHdQT1d2XzdjbTZGaG96SQ?oc=5",
+      "source": "Aposto",
+      "published": "2026-12-21T23:14:27+09:00",
+      "summary": "Authentic experiences, superfans, copyright wars: what will 2027 bring for music?  Aposto",
+      "category": "music_ai",
+      "category_label": "🎵 音楽AI",
+      "keyword": "AI music copyright",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "en",
+      "title_en": "Authentic experiences, superfans, copyright wars: what will 2027 bring for music?"
+    },
+    {
+      "id": "c7543e49aa321bc5a207e9cd5279c48f",
+      "title": "画像・写真 | 不二家、人気シュークリーム『金と銀』限定復活へ 要望に応える 2枚目",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQ0tVck45TlFXakVhX05ZXzBWT2J4Ml94UFdSNUdrX1MzU3BISnc2T2RuV0E4YkVZQTMwd0tzR1FZcUNfX3F5eERsaG9fTHNCWHEycGQ3MTg0QQ?oc=5",
+      "source": "オリコンニュース",
+      "published": "2026-12-22T14:16:00+09:00",
+      "summary": "画像・写真 | 不二家、人気シュークリーム『金と銀』限定復活へ 要望に応える 2枚目  オリコンニュース",
+      "category": "housing",
+      "category_label": "🏠 住宅・補助金",
+      "keyword": "北海道 住宅補助金",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "e94ddab02fae335a09c6cd2634144b61",
+      "title": "住宅ローン金利 さらに上昇へ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dFY1YWRJckdGQU5YajlHQW5jSUpXOWtWcGxyNV80SW1PcExVZlpRMDlYOHhNQ3VDMzAtZU1kOWdXSUd3cDBpaElTWkxZQ2NnMTkxdlNIOC00WDl6WGZF?oc=5",
+      "source": "NHKニュース",
+      "published": "2026-12-22T13:34:06+09:00",
+      "summary": "住宅ローン金利 さらに上昇へ  NHKニュース",
+      "category": "housing",
+      "category_label": "🏠 住宅・補助金",
+      "keyword": "住宅ローン 金利",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "ad15537e8886dc0171e45699bf4caf50",
+      "title": "政権のやり方",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E6%94%BF%E6%A8%A9%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-22T18:08:49+09:00",
+      "summary": "ニュース・ツイート 816件 ／ 関連: 強く抗議します、強行採決",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "0d15896f5f1c7ed9ff8a101289635828",
+      "title": "アニメ化してほしいマンガランキング",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%83%8B%E3%83%A1%E5%8C%96%E3%81%97%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-22T18:08:49+09:00",
+      "summary": "エンタメ・ツイート 122件 ／ 関連: 会社と私生活、高音さんと嵐ちゃん、アニメ化してほしい、ケツバトラー",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "abf21085986c13175394ac0719d9364e",
+      "title": "イケナイ太陽",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A4%E3%82%B1%E3%83%8A%E3%82%A4%E5%A4%AA%E9%99%BD&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-22T18:08:49+09:00",
+      "summary": "ツイート 140件",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "b132c216532e434398f7238fcacf99d8",
+      "title": "3通",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=3%E9%80%9A&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-22T18:08:49+09:00",
+      "summary": "ニュース・ツイート 565件・否定的な投稿 97% ／ 関連: 3通で想像つきますか、3通で、メール3通、田島麻衣子、3通で想像",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "炎上",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "540b0bbb299950ad420bb8778e094c69",
+      "title": "矢場とん",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E7%9F%A2%E5%A0%B4%E3%81%A8%E3%82%93&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-22T18:08:49+09:00",
+      "summary": "エンタメ・ツイート 169件 ／ 関連: World",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "821e81ea3409b74bdca38a71d8f187a9",
+      "title": "マット・ウォルナー",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9E%E3%83%83%E3%83%88%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%AB%E3%83%8A%E3%83%BC&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-22T18:08:49+09:00",
+      "summary": "スポーツ・ツイート 153件 ／ 関連: ウォルナー、メジャー通算、マットウォルナー、阪神タイガース",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "32b64c6687fef0e5ff0f6fc5916717d3",
+      "title": "メンタルクリニック受診を報告、称賛の声が続出",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-d85821910effe0e30d106322?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-22T18:01:38+09:00",
+      "summary": "あるユーザーがメンタルクリニックへの受診を報告し、「メンクリいけたー えらい、ほめて」と投稿した。これに対し、フォロワーらは「えらい」「偉い」「頑張った」など称賛のコメントを多数寄せ、同様に受診した経験や励ましの声も相次いで共有された。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "4e46822c3ed6d87fd1c46f84bd7166ad",
+      "title": "湘北高校と奇蹟の世代の対決予想がSNSで熱狂、ファンは圧勝予想が多数",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-d9b95aa985b28725906e94b5?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-22T17:51:22+09:00",
+      "summary": "とあるユーザーが『湘北高校 vs. 奇蹟の世代』という架空の対決を投稿し、SNS上で議論が拡散した。多くのコメントは奇蹟の世代が圧勝すると予想し、緑間や赤司の実力を称賛する声が目立つ。一方で、スラムダンク側が勝つ可能性やAI演出への批判、軽口や罵倒も混在したが、全体としてはどちらが強いかという興味本位の議論が主流だった。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "7cce2e0ced4eac9c2f45be2cf08df980",
+      "title": "KO1NOTE公式ファンクラブ更新告知、ファンから熱烈称賛の声が続出",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-a0fab900ffbbf6f8646e790f?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-22T17:51:17+09:00",
+      "summary": "とあるユーザーが公式ファンクラブの更新として KO1NOTE のリンクを公開した。投稿には「KO1LY 안녕!」と挨拶が添えられ、ハッシュタグで作品やクリエイターを示した。これを受けてファンはシンヘンの文章への称賛や、黒子犬の可愛さに感動するコメントを多数寄せ、感謝や愛情を表明した。特に「KO1NOTEを読んで涙が出た」「シンヘンの言葉が心に響く」など、温かい反応が目立った。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "7f101379523cd5cf2ac3db7b936277ab",
+      "title": "博衣こより、1stライブ“Dream Spark”開催　ファンが“全力で楽しむ”熱狂",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/bb5b2bdf2d164b9cbf242280951c5270-1797929400?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-22T17:50:00+09:00",
+      "summary": "博衣こよりの1stライブ“Dream Spark”が東京ガーデンシアターで開催され、ファンが「全力で楽しむ」や「がんばれ」などの声を上げて盛り上がっている様子がSNSに多数投稿された。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "bb5e82472b5d3d76cdfbd0fdd0e33c8c",
+      "title": "「大蛇丸」リーダー回復に依存したサスケ編成に不安の声が一部で見られる",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/baaf103275bd4ef2b627fc9f4f32e2f4-1797929400?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-22T17:50:00+09:00",
+      "summary": "新作のパズドラ×NARUTOコラボで、大蛇丸リーダーの回復に頼るサスケ編成が登場したが、回復手段が不足しロック解除がないため、超高度コンテンツでの使い勝手に対して一部のプレイヤーから不安の声が上がっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "81cfdeb19ea13f0140c91cfb1bc83400",
+      "title": "『週刊ファミ通』の『スーパーダンガンロンパ2×2』特集号が登場！描き下ろしデザインのアクリルパネル付き限定版がエビテンで予約受付中！",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHdllabnhFLTNhZFRmZVVOUTlHTHZ4bl9GUU03N2VseUVQeWRiUWlTMWpIbEtZdWhPR2JmNW44eXdVXzNiODU5NlE2VXlTYkZs?oc=5",
+      "source": "電撃ホビーウェブ",
+      "published": "2026-12-22T17:00:00+09:00",
+      "summary": "『週刊ファミ通』の『スーパーダンガンロンパ2×2』特集号が登場！描き下ろしデザインのアクリルパネル付き限定版がエビテンで予約受付中！  電撃ホビーウェブ",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "電撃ホビーウェブ",
+      "first_seen": "2026-12-22T18:09:43.312428+09:00",
+      "lang": "ja"
+    },
     {
       "id": "9d8e139205bc5a109fd3d92771187d65",
       "title": "一部の iPhone 所有者は 95 ドルを支払う必要がある可能性があります: 支払いを請求するまでの時間は残りわずかです",
@@ -47,10 +403,15 @@
         {
           "source": "ライブドアニュース",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qcS00ZE1OcEtHbzJjM1JyWnhYSXB1Y2Jjc1BzSnRCbmJwTUxNbjhYRkV3U2FQOTZFZ2xOUnl3YTk4d20xTWY1SzlNYjRxWW5WcFI1N0JMX3pidHZaMHc?oc=5"
+        },
+        {
+          "source": "日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1dQc2ZRSkwyM0hNYWtYQ2xMYUduR1ZCbUJGQ05DWnMtbVRPdkktSEpQWS1QaFFDRC01R2t0dlp1OWx4YTR3RVc0REVFRXVyRTM4MGpxVWNRWFNteERxc0tOX0pna3p2TWM4Tng0Vy1XbG1QbG1lSzJZUzhRaWFGTFczbHZjY2s?oc=5"
         }
       ],
       "merged_ids": [
-        "0a691a023717e236f78ba5282507bd8e"
+        "0a691a023717e236f78ba5282507bd8e",
+        "2117a0287f65c8d7b8124b75fd8a810c"
       ]
     },
     {
@@ -1254,7 +1615,16 @@
       "category_label": "🏠 住宅・補助金",
       "keyword": "省エネ住宅 補助金",
       "first_seen": "2026-12-22T10:09:18.180648+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "リヴプラス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aSFBqRVpFV3ZXeFQwemFfSTRWaUIyYVpHWlNsSkxPWmYtSngxV3M3aW9ObGx1LWFSUjBwazlZamxtMWphVzJnbkFVVkpyV2VCS1E?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "5df467d58b60ce035a534a941cf3cfee"
+      ]
     },
     {
       "id": "0380949967eb9944c458d3c486cc0b73",
@@ -3692,32 +4062,6 @@
       "lang": "ja"
     },
     {
-      "id": "bb3719a44f94115d1027e9761ee3cfc8",
-      "title": "【“私的訓練”自衛隊員死亡】「特別速報｣｢無数のアザ等｣など 小泉防衛相への報告メール3通の内容判明",
-      "url": "https://www.youtube.com/watch?v=GmkwL-ls0is",
-      "source": "はてなブックマーク",
-      "published": "2026-12-21T18:29:46+09:00",
-      "summary": "いわゆる「私的訓練」で陸上自衛隊員が死亡した事件をめぐり、3回にわたる小泉防衛相側へのメールでの報告の内容が関係者への取材でわかりました。防衛省から中継です。 (2026年12月21日放送「news every.」より) この動画の記事を読む＞ https://news.ntv.co.jp/category/politics/99a53890aba6419fb9a9e3fa50d3999d ◇..",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-21T22:08:19.327416+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "a5b80f1f2a1b645dea4199aa0c469c0a",
-      "title": "小泉防衛相へ重大性伝えるメール　3尉死亡の3日後に「特別速報」",
-      "url": "https://www.47news.jp/15412241.html",
-      "source": "はてなブックマーク",
-      "published": "2026-12-21T17:55:59+09:00",
-      "summary": "陸上自衛隊の3等陸尉が私的「訓練」参加後に死亡した事件で、小泉進次郎防衛相への3回にわたる報告メールが21日判明した。死亡3日後の9月27日に送られた2回目のメールで、全身に無数のあざがあるとの司法解剖結果に加え、警察が「人為的な行為」と判断し捜査しているとの記述があった。陸上幕僚監部は事案の重大性を伝え...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-21T22:08:19.327416+09:00",
-      "lang": "ja"
-    },
-    {
       "id": "c0e6425810e2d14403399a841f0dd54b",
       "title": "【フィギュア】ＩＳＵがＡＩＮ勢の入国制限に見解 来季拒否の場合は「開催地資格はく奪」も ロシア勢は賛同の声（東スポWEB）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaWFWUk9TR3NHM09mcWxXeERqbjhJY0p4bEZWTU9vdkNwOHlXSWZTMGhmd1RGMFJkVE9BQXRJZTlDUnBMenFBY2ZLdl9nLVNoU0tMdFFfMXdfZk02c1JjaUU3cUtaV2JEQnhrRFpaZXB2cFpQczFKSnNBSURHNmc?oc=5",
@@ -3799,7 +4143,8 @@
         "917e854ea17fcd5c7c5549e801b963eb",
         "7251fcbe6ca82af9dfd6ae09d9c870d4",
         "49b51c97210a62a79ca9a369349e3758",
-        "a25513e77fa939b1bfefc9f9c70e5bff"
+        "a25513e77fa939b1bfefc9f9c70e5bff",
+        "1591feb5db5b48146e0cb3ca124d6a39"
       ]
     },
     {
@@ -3838,123 +4183,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "b072855a8cf65f81e346cab302adad01",
-      "title": "ガラクタロード",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%AC%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%AD%E3%83%BC%E3%83%89&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-21T20:06:33+09:00",
-      "summary": "ツイート 425件 ／ 関連: 花海佑芽、清夏、佑芽、アイドル衣装、ことね",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "b40a2414d61b61ebb769e4f0c8b2487b",
-      "title": "年間ランキング",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E5%B9%B4%E9%96%93%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-21T20:06:33+09:00",
-      "summary": "エンタメ・ツイート 665件 ／ 関連: ザッツ!超常、ガチ夢中!、CDTV、陰ニモ日向ニモ、ガチ夢中",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "6ec7708b4f70dac2d89dad3cbd3eedae",
-      "title": "報告メール",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E5%A0%B1%E5%91%8A%E3%83%A1%E3%83%BC%E3%83%AB&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-21T20:06:33+09:00",
-      "summary": "ニュース・ツイート 179件・否定的な投稿 99% ／ 関連: 全身に無数のあざ、内容判明、内部報告メール、日テレの、小泉進次郎",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "炎上",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "00139e6ed3681701e0b3c48325d8e5ec",
-      "title": "野田圭一さん",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E9%87%8E%E7%94%B0%E5%9C%AD%E4%B8%80%E3%81%95%E3%82%93&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-21T20:06:33+09:00",
-      "summary": "アニメ・ゲーム・ツイート 1,186件 ／ 関連: ご冥福をお祈り申し上げます、アパッチ野球軍、野田圭一、剣鉄也、グレートマジンガー",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "22f6d92f3a7fabc147c80cdcdf9ea428",
-      "title": "ENJOYN",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=ENJOYN&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-21T20:06:33+09:00",
-      "summary": "ツイート 244件 ／ 関連: 早期予約特典",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "4ce2a4ff8a86c5928d8c78a0763afe5e",
-      "title": "Waltz for Lily",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=Waltz+for+Lily&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-21T20:06:33+09:00",
-      "summary": "エンタメ・ツイート 552件 ／ 関連: キンプリちゃん、King & Prince",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "14d3c61125da7a50a2182b6c40f9ba73",
-      "title": "三井住友信託銀",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E4%BF%A1%E8%A8%97%E9%8A%80&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-21T20:06:33+09:00",
-      "summary": "ニュース・ツイート 302件 ／ 関連: 三井住友信託、暗証番号、キャッシュカード、流出可能性",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "a63e9c6c141134dfbfc9f4589b501b49",
-      "title": "グッバイライブ1周年、ファンが感動のLove♡投稿で思い出を語る",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-7f3da3ced642436b6eb0053e?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-21T20:01:39+09:00",
-      "summary": "あるユーザーが「Love♡」と投稿し、1年前に行われたグッバイライブからの1年を振り返ったことが拡散した。ファンは「泣いちゃう」「最高の囲みチェキ」などと感動を示し、思い出や再会への期待、再結成への歓迎の声が多数寄せられた。当時のライブはZepp横浜で開催され、ファンは写真や動画をシェアしながら「ずっとlove♡だよ」「25に会いたい」などのコメントで熱い思いを寄せた。また、再結成を望む声や「また",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
-      "first_seen": "2026-12-21T20:07:42.841133+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "a6dd6d623a21f6746fdf10735ae90b82",
-      "title": "バイオハザード公式がクリスマスに熱い抱擁で寂しさを吹き飛ばす",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-d552a6c2570dd0e05884b32e?rkf=1&ifr=tl_matometl",
-      "source": "Yahoo!リアルタイム検索 話題まとめ",
-      "published": "2026-12-21T20:01:32+09:00",
-      "summary": "【公式】バイオハザードが2026年12月21日に投稿し、クリスマスが寂しい人へ向けて『バイオハザードシリーズの仲間たちが熱い抱擁で迎える』と呼びかけた。これに対し、ユーザーは「羽交い締め」や「抱きしめすぎ」など冗談交じりのコメントを多数寄せ、シェバやスキャグデッド、カルロスらキャラへの言及や、抱擁が実際は拘束に見えるといったツッコミが飛び交った。一方で「抱擁で寂しさが和らぐ」といった肯定的な声もあ",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "話題まとめ",
       "first_seen": "2026-12-21T20:07:42.841133+09:00",
       "lang": "ja"
     },
@@ -10680,256 +10908,6 @@
       "category_label": "🏠 住宅・補助金",
       "keyword": "住宅ローン 金利",
       "first_seen": "2026-12-18T12:02:04.909868+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "a2b85d0456f49a51ab2569681b7b78ca",
-      "title": "太陽光発電等導入補助金（新築戸建住宅向け）",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jb1h1UVMtVDdmZUpRQWFvbE9JYVRTV1lkN3JRcFJqR1VWUDRuTFN5ZzZ5NGtyNnpnbUpyRTNBaWJLbU9KU0xkbUE1Nld2ekNrT1k1MTZyekh1N19fTEFmcEpCc0tXaHRud3RsVnVkU2gtQQ?oc=5",
-      "source": "仙台市公式ホームページ",
-      "published": "2026-12-16T17:00:00+09:00",
-      "summary": "太陽光発電等導入補助金（新築戸建住宅向け）  仙台市公式ホームページ",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "省エネ住宅 補助金",
-      "first_seen": "2026-12-18T12:02:04.909868+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "663f1f4513c6d770a0129b7a4757b14b",
-      "title": "「ディーラー跡地」や「整備工場」にそのまま住める？　夢のガレージハウス化に立ちはだかる“4つの壁”(WEB CARTOP)",
-      "url": "https://news.yahoo.co.jp/articles/3a268b81392428408812cc3e970f9f37e3b669f5?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-18T11:51:11+09:00",
-      "summary": "ディーラーや整備工場の跡地を買って自宅兼用のガレージハウスへ転用することは、法的には不可能ではありません。ただし、土地の用途地域や建物の採光、土壌汚染や石綿の調査、住宅ローンと税金という4つの壁があり",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-18T12:02:04.909868+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "046458536f3a8132ba38cdd2e56f8212",
-      "title": "ブラザーズマントを纏ったウルトラマンを繊細な造形で立体化！圧倒的なサイズと造形密度でキャラクターを立体化するバンプレストの「Grandista」シリーズに、「ウルトラマン」シリーズが登場！",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NQy01RWROUVk5bUExVGpJTUkzWmZ2LURrSGNnOXMzODI4QU84Wl9tcXBOUzFYVWRsQW1tNk05LXlybXFnclcxUnBnTDBKUm1f?oc=5",
-      "source": "電撃ホビーウェブ",
-      "published": "2026-12-12T08:00:00+09:00",
-      "summary": "ブラザーズマントを纏ったウルトラマンを繊細な造形で立体化！圧倒的なサイズと造形密度でキャラクターを立体化するバンプレストの「Grandista」シリーズに、「ウルトラマン」シリーズが登場！  電撃ホビーウェブ",
-      "category": "c26",
-      "category_label": "📰 電撃ホビーウェブ",
-      "keyword": "電撃ホビーウェブ",
-      "first_seen": "2026-12-18T12:02:04.909868+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "bfbabb81c69d84b3c60002af62454323",
-      "title": "『学園アイドルマスター』のバンダイウエハース第5弾が登場！キャラメルクリーム味ウエハースのイメージした衣装を着たアイドルたちの新規描き下ろしカードを収録！",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WN2JUY0dKazNhbUI0bm1MQzFsUDlwYjFVMVdoQmdjSjlQa1dhb1BwX1NTVGZ5dE5TY2k2NnVBclZlZ1Bya1NOMlNpVmtWLV8w?oc=5",
-      "source": "電撃ホビーウェブ",
-      "published": "2026-12-18T09:32:41+09:00",
-      "summary": "『学園アイドルマスター』のバンダイウエハース第5弾が登場！キャラメルクリーム味ウエハースのイメージした衣装を着たアイドルたちの新規描き下ろしカードを収録！  電撃ホビーウェブ",
-      "category": "c26",
-      "category_label": "📰 電撃ホビーウェブ",
-      "keyword": "電撃ホビーウェブ",
-      "first_seen": "2026-12-18T12:02:04.909868+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "910abefabf83d339c3fc48d804af66f6",
-      "title": "🌾日本酒 新着❄ 高知県高岡郡佐川町 司牡丹酒造様より 「司牡丹 船中八策 しぼりたて」 が入荷しました 普段は赤や黒のいかにも超辛口な色をしていますが、ピンクでキュート(？)な色したのがしぼり…",
-      "url": "https://x.com/sakenomarumi/status/2133728967282540730?utm_source=yjrealtime&utm_medium=search",
-      "source": "酒のマルミ（X）",
-      "published": "2026-12-18T10:00:03+09:00",
-      "summary": "",
-      "category": "sake",
-      "category_label": "🍶 日本酒",
-      "keyword": "酒のマルミ",
-      "first_seen": "2026-12-18T11:01:40.491686+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "d2901033c09572203a706da4622ee5f5",
-      "title": "Apple、iOS 27.3 iPhoneのメジャーアップデートをリリース：ダウンロード方法とすべての主要機能",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb2NDZWd4SVp0Y3FJalFvTUdwa1FaR3JDUmR6ek1lWTIxVEk4c1RweVR2NWtpaXVmZVVTZW1PY21Hd2tKRllyd2t1YWdHVHM5M09VSC1YcFgzZ3hXQ3c5aGJBTkJqT2tob1ZpdmpkdEhoS3pUUkdZelkyRVdIdzRpbFVtOGNjWWRoYkptQ3p4X3BUa2ZRUGxSaE5LMEc0Wmc3NUZ1cmdnNXZua1ctanBXMGliRmZSb2JTVS1LMEZ3M1dHYjF4UEhLVFBpdlo?oc=5",
-      "source": "Forbes",
-      "published": "2026-12-15T05:13:41+09:00",
-      "summary": "Apple Releases Major iOS 27.3 iPhone Update: How To Download And All Key Features  Forbes",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "en",
-      "title_en": "Apple Releases Major iOS 27.3 iPhone Update: How To Download And All Key Features",
-      "related": [
-        {
-          "source": "Yahoo Tech",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkNmX09SZXEtcW52eGxVd0FRZWYzd2xwdmlOSXZVWEljdFh6VVk3eDlieV82M05FVDY3VXJkRlNlVmRMRVAzT2d2TF9oSFdueG5UZ3RVZ1hyaHJueDVERXk0dkVBUk9Ucko3UGdFSFpLV1I4Z0RXT2NQczBQLV9POERUQmFfRVlIZjktQzhHZUN0MTdHUUUzSHV6ME8?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "8b42cabe46ad2654af1f82c126b0e9ad"
-      ]
-    },
-    {
-      "id": "1304776e110c5b02b4e2db6307aef7c3",
-      "title": "AppleのiOS 27.3アップデートでSiri AIが拡張",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JVVQ0SE43RUFPZ2lyU281Q0dpUWpmSURtVGFyMnBTb0EzNzRWWGNQUzZCWi1xQlNNRXc2UnhDN1l0eWJrWXlZNEY2TTlUSWxFZGU2Rng0Q1AyenZobnk5RW90bDJ2MmYzcmUzMHFGYVJ2ZGZEc0Mtblp2ckw?oc=5",
-      "source": "The Verge",
-      "published": "2026-12-15T03:32:19+09:00",
-      "summary": "Apple’s iOS 27.3 update expands Siri AI  The Verge",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "en",
-      "title_en": "Apple’s iOS 27.3 update expands Siri AI"
-    },
-    {
-      "id": "a2d3b0ddd9c1e5ae64b604d4ef3a1704",
-      "title": "iOS 27.3 がリリースされ、Siri AI アップデート、ヘルスケア アプリのオーバーホールなどが追加されました",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3ltVFVYZ01UUHhVNFJ1Z2RyeE8wRUVQd3AzOHllNExORWN4SDN4OTVObkNoUklUaExEbTJrdHdqcjAwRXloYW1Cblg0YXc3YkFINTVYQXZkZm1GVkJnX2VQd056X3U4TDVXczRfLThjNG9lb1QxaG44cHBBUlgyTUp2aC05Mnp4RUtGeGsyUnRheVJEMk1EWEcyVklTSlZ6elpaSWYyaWxnUHc4dW81Wk05WHRNRFFp?oc=5",
-      "source": "Macworld",
-      "published": "2026-12-14T17:00:00+09:00",
-      "summary": "iOS 27.3 is out now with Siri AI updates, Health app overhaul, and more  Macworld",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "en",
-      "title_en": "iOS 27.3 is out now with Siri AI updates, Health app overhaul, and more"
-    },
-    {
-      "id": "1784e9339e95f1cb635311a12da3a91e",
-      "title": "iOS 27.3が登場しました。アップデートが必須である 5 つの理由",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUZ6Q05xRDl3VHF0Z2hYMFpkeU80N1lfajJTVTVxcG1yR0ZXUkFybnMwenI1TzRpZ0hIa3dMOHRhYzJKRU5PWDlzMEg1T3VQUVhib2VEeTM4NlEtWVJBRkJmOU03UkczYmRkalZKdkNHUUtoUlBMSTdodG1PckFRQ0VPLU9Kdmxi?oc=5",
-      "source": "PCMag",
-      "published": "2026-12-15T04:16:34+09:00",
-      "summary": "iOS 27.3 Is Here. 5 Reasons It's a Must-Download Update  PCMag",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "en",
-      "title_en": "iOS 27.3 Is Here. 5 Reasons It's a Must-Download Update",
-      "related": [
-        {
-          "source": "PCMag Middle East",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlFwc0tacFRWUXRYVlZiZ0lrenVLcmJtdWQySHBRS19pM3dYNWk3QVVfT1hCTV9CdUxkbFJuY3RXOTdkLXBiNnVpcmJqd3ZDLVM1ZkpwR2lsWGFORFFpbzVqVHd0YnNYbkYzejdja1VoMU1nS25yNHFqTE0wUmNBRzNMUzdNWHpoWUNuZzBPdzhTUQ?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "29a991d7bde178130a4f9250a648f01c"
-      ]
-    },
-    {
-      "id": "b5ce5485486a211f0c8a0a6465ca7088",
-      "title": "9to5Mac Daily: 2026 年 12 月 17 日 – Vision Pro の次は何ですか?",
-      "url": "https://9to5mac.com/2026/12/17/daily-december-17-2026/",
-      "source": "9to5Mac",
-      "published": "2026-12-18T08:25:09+09:00",
-      "summary": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overca",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "en",
-      "title_en": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?"
-    },
-    {
-      "id": "5662e3475f716efce5f125cc33afd2fa",
-      "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-18T08:00:13+09:00",
-      "summary": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報  Yahoo!ファイナンス",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "インデックス投資 最新",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "f146c8b9f2c5cb1e0d74749cc34a5340",
-      "title": "eMAXIS Slim新興国株式インデックス【0331C177】：基準価格・投資信託情報",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTnR0dDR3RVBmeG9TTE9aaFZ5TG9TeW9mcVIwTDBISzN0cjY4T1JiaEwtRm9kdmJCWnAtUDNIMlZmY2xyTGF1S3doNV9hVTNYOXVMaQ?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-18T09:08:35+09:00",
-      "summary": "eMAXIS Slim新興国株式インデックス【0331C177】：基準価格・投資信託情報  Yahoo!ファイナンス",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "インデックス投資 最新",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "3390d8f614fcc2cefd534da64881e316",
-      "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 12月13日版",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RYjF1eUNtUmdHNVMyYTh2eHcxRFl2VXg2UWdObEtZM2Z6Uy13TmNiVTFrUTdERXI2cXdDSHhwbDZoc3djTFlOb05md09qS1JxMnJSRnJqdDExYjJwMXk3cQ?oc=5",
-      "source": "株探",
-      "published": "2026-12-13T12:39:00+09:00",
-      "summary": "",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "日経平均 週間",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "de079c0a96d6f3441f47ff9ffd9f12a9",
-      "title": "日経平均価格、続伸で始まる 米半導体株高で1週間ぶり6万円台",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaTGVWQS1JaWxsMTlPTURHUlhjcjBsczhtRXNKb2JrNUtpT1RVaWgtME1tb01MclBsUWlEYU9yck80RmgwWWVxUVA2UHRfajBwdzJMMjZCSjRuZkljRVQtVmg2R0NCaEZjY1h5bA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-18T09:07:40+09:00",
-      "summary": "日経平均価格、続伸で始まる 米半導体株高で1週間ぶり6万円台  日本経済新聞",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "日経平均 週間",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "2d3fc8605cc55e6ceff36b7a81ec14ea",
-      "title": "日経平均 6万円台回復 約1週間ぶり",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Sem03ZHlCSjkwN2Z0cWgxS0ctY2x0c1FaSjhKbkxsS2Zacnc4aVRfVEgzanlnbTdjZTBST3JjWDJMQW1uR0lIbjMxTGQtbWlwQUZCWmtUcTdJRGVpZWJHcTZ1QU4zV3c5?oc=5",
-      "source": "HOME広島ホームテレビ",
-      "published": "2026-12-18T09:25:00+09:00",
-      "summary": "日経平均 6万円台回復 約1週間ぶり  HOME広島ホームテレビ",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "日経平均 週間",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
-      "lang": "ja",
-      "related": [
-        {
-          "source": "Yahoo!ニュース 経済",
-          "url": "https://news.yahoo.co.jp/articles/de863fe8f8396a9f4072b22fbfb1443be3ddefb1?source=rss"
-        },
-        {
-          "source": "テレ朝NEWS",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rODlYN1pTR21sNXJTQ3lDQ2t0ZGtxVnRZMmlaRXhETlpUSnNhUDlVTkV4NVYwYWJtMGNDNUE0LTdqR3paX2MtT2h4VHBDZzdwVTdRWDRTWXp3eGpaSXk2X0NCbUlCMjlMcGNmRE9JVUdsUQ?oc=5"
-        },
-        {
-          "source": "NCC長崎文化放送",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wZUdPR2FXQ2xfYjA3djFkdEFzZGlKcGRWMXdnelRHdGZBR3FxcnBzSnRnWEZSaUtnaFR1Z3ZyZjFYemIycjB6ci10Smd3Q2VQZXozb1dKWWo?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "11086ab16eb203143a2b57d2b2faea80",
-        "6abf3c63a61e40e2c7378deee8d3dca6",
-        "119cfdbcac46368c0c9af3a9b3bcdc25"
-      ]
-    },
-    {
-      "id": "c94473345714f3c50512785fe0287816",
-      "title": "日経平均、6万円台回復＝1週間ぶり―東京株式（時事通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLZnFOSlRndzZmM3FtV0F0bC02eHVMTHpGLWZzUXl6RDBHSm1SSU0xYUU2QnpzV0lSLXB1eTZvZndNZjhDME81YzhHWGNoTmlCSGR2RHVsczRtcHFQaWxMWkNVbFBXaHpEZVFNZmdYbEVxY240VFFQbUJXVEpudWs?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-18T09:30:29+09:00",
-      "summary": "日経平均、6万円台回復＝1週間ぶり―東京株式（時事通信）  Yahoo!ニュース",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "日経平均 週間",
-      "first_seen": "2026-12-18T10:01:01.880305+09:00",
       "lang": "ja"
     }
   ]
