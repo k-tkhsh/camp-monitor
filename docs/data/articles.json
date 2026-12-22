@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-22T12:10:05.831660+09:00",
-  "last_run_new_count": 31,
+  "last_updated": "2026-12-22T13:09:24.615179+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "b33d79148dda8e84a88180bd37c43167",
+      "title": "🌾日本酒 新着❄ 兵庫県神戸市 小山本家酒造様より 「空蔵 純米大吟醸 原酒 新酒しぼりたて」 が入荷しました 今年は空蔵で別の新酒も入荷しましたが、毎年入荷してるのはコチラ。兵庫県産の\"山田錦\"…",
+      "url": "https://x.com/sakenomarumi/status/2135208719277502812?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-22T12:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-22T13:09:10.895285+09:00",
+      "lang": "ja"
+    },
     {
       "id": "820aa36c045a6950a363a194beacd2b2",
       "title": "Apple の Siri 2 億 5,000 万ドルの和解期限は今日",
@@ -10889,19 +10902,6 @@
       "first_seen": "2026-12-18T08:01:00.109639+09:00",
       "lang": "en",
       "title_en": "iFixit tears down the new iPad mini, finds welcome repairability improvements"
-    },
-    {
-      "id": "43747c664595e86274d8a93ac1e30975",
-      "title": "北海道の冬キャンプ場【道北エリア】6選 電源・給湯設備・温泉情報も＜2026-27最新版＞：あさってキャンプ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uTmdWOTJYU0tHczM4cTlEMldDUXJnN0NCLXhXTTd1enZWblVPSlVTdnNXamc5ZGRZaTktOE9qLVhIcUQ2c3JCN0ppeXVLTlFOcmtfNWJRTUk0dw?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-12-18T05:30:26+09:00",
-      "summary": "北海道の冬キャンプ場【道北エリア】6選 電源・給湯設備・温泉情報も＜2026-27最新版＞：あさってキャンプ  北海道新聞デジタル",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 キャンプ場 オープン",
-      "first_seen": "2026-12-18T08:01:00.109639+09:00",
-      "lang": "ja"
     }
   ]
 }
