@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-23T16:12:03.167885+09:00",
-  "last_run_new_count": 29,
+  "last_updated": "2026-12-23T17:11:22.007834+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "2be60d9a5c29b1f75566355903664f41",
+      "title": "🌾日本酒 新着❄ 山形県鶴岡市 加藤嘉八郎酒造様より 「大山 特別純米 しぼりたて」 が入荷しました ビビットなピンク色が目を引くこちらは特別純米の新米新酒 裏ラベルには『今年もおいしく出来まし…",
+      "url": "https://x.com/sakenomarumi/status/2135571093326835907?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-23T12:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-23T17:11:08.251475+09:00",
+      "lang": "ja"
+    },
     {
       "id": "b139f6bd2c93245c8fcb07d2daa2e7de",
       "title": "M3 MacBook Pro の主な新機能!",
@@ -10891,20 +10904,6 @@
       "first_seen": "2026-12-19T04:03:19.909564+09:00",
       "lang": "en",
       "title_en": "Suno user sues the music industry over AI-music labels and bans"
-    },
-    {
-      "id": "f8cb251c6466ccb71ad066ef8af3aae0",
-      "title": "ソニー、ワーナー、ユニバーサルがインドにおけるOpenAI著作権裁定に異議を唱える",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMm1zY0d3akpBZjMtZENmMHlBNVZtVnVIU2d6R05pdlk0Zkw5RE13QmhKNTBHdFY1YVFVSi1ad0cxd3ltZHBvNzRMTE5yeFJST1JzMW5kRTB2WGVJMUQ1cHNCLU9rMndaSDZMLUZZZTJKaTdqTjNualc4Q2Q1OTNvTEVxSHlmamk0S29jeEtEMTlNbG9PQ1llZA?oc=5",
-      "source": "Law Commentary",
-      "published": "2026-12-19T02:15:00+09:00",
-      "summary": "Sony, Warner and Universal Challenge OpenAI Copyright Ruling in India  Law Commentary",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "AI music copyright",
-      "first_seen": "2026-12-19T04:03:19.909564+09:00",
-      "lang": "en",
-      "title_en": "Sony, Warner and Universal Challenge OpenAI Copyright Ruling in India"
     }
   ]
 }
