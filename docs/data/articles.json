@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-23T14:11:54.900216+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-23T15:11:18.435820+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "324aeae4fad2febcc95f460f22d7a281",
+      "title": "🌾日本酒 新着❄ 山形県鶴岡市 加藤嘉八郎酒造様より 「大山 本醸造 しぼりたて」 が入荷しました ラベルの大山の文字が金色に輝く、ピカピカな本醸造のしぼりたて もともとの香りやスッキリさを引き…",
+      "url": "https://x.com/sakenomarumi/status/2135601296560537632?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-23T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-23T15:11:01.413094+09:00",
+      "lang": "ja"
+    },
     {
       "id": "af799fb932b651ccab91869ef7b5b932",
       "title": "この無料の Mac アプリでは、Dock や Windows から雪を飛ばすことができます",
@@ -10896,19 +10909,6 @@
       "category": "sapporo",
       "category_label": "🏗️ 札幌",
       "keyword": "大通 再開発",
-      "first_seen": "2026-12-19T02:02:57.279560+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "6a7dd10b0e3bbfb05d204331dc073fbb",
-      "title": "Nintendo Switch 2 ・Nintendo Switchソフト『Fit Boxing 刀剣乱舞 -出陣！えくささいず本丸-』ダウンロード版予約開始のお知らせ",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnA4aGxUek5ONkQtY29kUVg1NVpqRnN4cEF3dDBMaTRLNElDeVJ6SzFENmdYd1kxaFZ5RXVQbTAtUDFaY1pQdmoxR2oybF9sUlZvakNLRFVzNEZhWGJMZ1ctdTItMWVVR2pRdXpFci05UlJPWjBzRGN4dXk3RzRPcE5LNzdvQmVW?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-12-18T06:30:15+09:00",
-      "summary": "Nintendo Switch 2 ・Nintendo Switchソフト『Fit Boxing 刀剣乱舞 -出陣！えくささいず本丸-』ダウンロード版予約開始のお知らせ  北海道新聞デジタル",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 キャンプ場 予約 開始",
       "first_seen": "2026-12-19T02:02:57.279560+09:00",
       "lang": "ja"
     }
