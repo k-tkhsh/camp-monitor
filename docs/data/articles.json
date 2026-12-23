@@ -1,11 +1,24 @@
 {
-  "last_updated": "2026-12-23T08:11:54.892839+09:00",
-  "last_run_new_count": 38,
+  "last_updated": "2026-12-23T09:11:09.222517+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
     {
+      "id": "2f1a66943c59c64aca7c61652bb03cc9",
+      "title": "🌾日本酒 新着🌾 広島県竹原市 藤井酒造様より 「龍勢 干支ラベル 2027 未」 が入荷しました ラベルのデザインは竹原市出身の舞書家Chad. 様 羊さんも安寧や平和の象徴らしい穏やかな優しい顔を…",
+      "url": "https://x.com/sakenomarumi/status/2133789362517090738?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-18T14:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-23T09:10:41.367744+09:00",
+      "lang": "ja"
+    },
+    {
       "id": "ae4b77c17e886b4e4a7c9107dbe1f9c1",
-      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "title": "Apple、標的型攻撃の疑いのあるiPhoneの欠陥を含むiPhoneの欠陥にパッチを適用",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVFDUzVaZmZlT3lHZWtEczdhdlNNckxpU2pKTXJyNXUyN3RWNjJ6RFhvczdUblB4SnJ4RUZKTERiUjRielgtQUQyVHVqSVRzd0h0ZXljRUNvbEFHY255TXVCbHBCRUkwUTlHb0xDbFZ4Z3pzenVSUzM3RWJPZDVON3VodVRuTDc1SFRLRmp0dw?oc=5",
       "source": "CyberScoop",
       "published": "2026-12-23T02:11:07+09:00",
@@ -14,11 +27,12 @@
       "category_label": "🍎 Apple",
       "keyword": "Apple iPhone",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Apple patches iPhone flaws, including one suspected in targeted attacks"
     },
     {
       "id": "99710c29242caa8fe95419da7f5b615e",
-      "title": "Anyone can buy your home address right now – here’s how to fix that",
+      "title": "誰でも今すぐ自宅の住所を購入できます – これを修正する方法は次のとおりです",
       "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
       "source": "9to5Mac",
       "published": "2026-12-23T08:00:00+09:00",
@@ -27,11 +41,12 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Anyone can buy your home address right now – here’s how to fix that"
     },
     {
       "id": "30eaed70c041790608cbe33788ecec62",
-      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "title": "この隠れた Apple Photos 機能により、iCloud ストレージを使用せずに休日の写真を共有できます",
       "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
       "source": "9to5Mac",
       "published": "2026-12-23T07:26:02+09:00",
@@ -40,11 +55,12 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage"
     },
     {
       "id": "b0ad16412c16ece20f1d1061c6623d93",
-      "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+      "title": "Apple、iOS 27.3で強化された安全性警告をカナダにも拡大",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
       "source": "9to5Mac",
       "published": "2026-12-23T07:00:35+09:00",
@@ -53,11 +69,12 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3"
     },
     {
       "id": "12ee22941a91a249c918126ceb63f09e",
-      "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+      "title": "Apple Arcade ゲームのアップデートで iPhone Duo がさらに進化",
       "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
       "source": "9to5Mac",
       "published": "2026-12-23T06:48:30+09:00",
@@ -66,11 +83,12 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "iPhone Duo keeps getting better with these Apple Arcade game updates"
     },
     {
       "id": "a2974fe7b3600b5abdb68bde0d72200a",
-      "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+      "title": "iOS 27.3.1は「非常に洗練された攻撃」に関連するiPhoneの欠陥を修正",
       "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
       "source": "9to5Mac",
       "published": "2026-12-23T06:43:27+09:00",
@@ -79,11 +97,12 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’"
     },
     {
       "id": "6c1594adb555d911594530965b64ae21",
-      "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
+      "title": "Apple News+ 購読者は macOS 27.3 で新しい特典を獲得しました",
       "url": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
       "source": "9to5Mac",
       "published": "2026-12-23T06:39:27+09:00",
@@ -92,11 +111,12 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Apple News+ subscribers just got a new perk with macOS 27.3"
     },
     {
       "id": "b74f83f5c4bb20c57369d061d58da501",
-      "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
+      "title": "HomePod の Siri AI には、いくつかのスマート ホーム アクセサリ用のキャッチが付属しています",
       "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
       "source": "9to5Mac",
       "published": "2026-12-23T06:21:35+09:00",
@@ -105,7 +125,8 @@
       "category_label": "🍎 Apple",
       "keyword": "9to5Mac",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Siri AI on HomePod comes with a catch for some smart home accessories"
     },
     {
       "id": "a8cc4a92a43dfdc3aa854777672dc8e3",
@@ -213,7 +234,7 @@
     },
     {
       "id": "c9fee2ec80e255c252d5744fb91712f1",
-      "title": "Protecting Cultural Creations From “The Largest Theft of Labor in Human History”",
+      "title": "「人類史上最大の労働窃盗」から文化的創造物を守る",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNURDR01PMXdRbXdJM3NubzlXaDYwUjRTVGdvaVZlSDc5MXRRWlh2LWYtYnZQYmFTclktTkxOcTJsSmxsMFBZckF2WmxBOEJ4cG9TUmZ4cFlub25zSklFUHBiWEprTks0T3ktR1RPZVNUNEtPNkk2UjRB?oc=5",
       "source": "Issues in Science and Technology",
       "published": "2026-12-23T03:20:45+09:00",
@@ -222,11 +243,12 @@
       "category_label": "🎵 音楽AI",
       "keyword": "AI music copyright",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Protecting Cultural Creations From “The Largest Theft of Labor in Human History”"
     },
     {
       "id": "90e95628c6b9580d10f29a16b01eda3e",
-      "title": "Choi Hyuck-jin Proposes 'Meomureu Act' for AI Copyright",
+      "title": "チェ・ヒョクジン、AI著作権法「メオムレウ法」を提案",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWl9EaU55QnJKbmJrUTZ2b2hydm9VXzBaVm9keFpCbC1RTVdHRkcxb253VXVES0JtNnM2S2w5V3JRa096djhBTWRISTg5UkhLaW1fMlFmRjZlNVpTU0llNlpkZ3Ywelk3RzFoY1ZkdHl5MzZhRF95WWhVQnNVdHVPVkUySkllMUlT?oc=5",
       "source": "조선일보",
       "published": "2026-12-23T06:05:50+09:00",
@@ -235,7 +257,8 @@
       "category_label": "🎵 音楽AI",
       "keyword": "AI music copyright",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Choi Hyuck-jin Proposes 'Meomureu Act' for AI Copyright"
     },
     {
       "id": "4e4244b16a49ca73e24fc5a2ae56efe4",
@@ -10895,19 +10918,6 @@
       "category": "music_ai",
       "category_label": "🎵 音楽AI",
       "keyword": "PR TIMES",
-      "first_seen": "2026-12-18T22:02:50.856117+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "ac895257b1c37a66c07dd37953555672",
-      "title": "住宅ローン 変動と固定の変更容易に(ABEMA TIMES)",
-      "url": "https://news.yahoo.co.jp/articles/4a6512a68ee1debbed01c8434f1d5c5b96859324?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-18T20:36:16+09:00",
-      "summary": "金利上昇を受け、井林国土交通大臣が、住宅ローンの負担軽減制度を始めると明らかにしました。【映像】住宅ローン 変動と固定の変更容易に この支援制度は長期固定型の「フラット35」の金利引き下げの支援を拡充",
-      "category": "housing",
-      "category_label": "🏠 住宅・補助金",
-      "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-18T22:02:50.856117+09:00",
       "lang": "ja"
     }
