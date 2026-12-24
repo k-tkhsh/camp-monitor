@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-24T12:13:54.395226+09:00",
-  "last_run_new_count": 30,
+  "last_updated": "2026-12-24T13:13:25.615030+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "8b9c950b4e540e5fb399e740a2face43",
+      "title": "🌾日本酒 新着❄ 佐賀県嬉野市 五町田酒造様より 「東一 山田錦 特別純米酒 生酒」 が入荷しました 東一、まずは特別純米のしぼりたてにあたる生酒 まさに定番商品のできたての生という、ラベルの見た目…",
+      "url": "https://x.com/sakenomarumi/status/2135933483604120001?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-24T12:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-24T13:13:04.805027+09:00",
+      "lang": "ja"
+    },
     {
       "id": "9cc4c23cd0ec6a3023f389bd5d55fdfa",
       "title": "Apple Watch のホリデーセールは 179 ドルから",
@@ -10877,19 +10890,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-20T10:05:24.048366+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "df02dedd9a491a96faf7d1a6f5e9b05e",
-      "title": "1",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1TEJoWVg2VUJXbmVSTnVoTmJHMWJFOS1DVnRoWl8wNGlwV0M2VFhCUVo0MjJIcDM1M0pFZkdPNjVEUS1XeDdoZ3dGM1JTUjVyX2dB?oc=5",
-      "source": "電撃ホビーウェブ",
-      "published": "2026-12-20T03:31:34+09:00",
-      "summary": "1  電撃ホビーウェブ",
-      "category": "c26",
-      "category_label": "📰 電撃ホビーウェブ",
-      "keyword": "電撃ホビーウェブ",
       "first_seen": "2026-12-20T10:05:24.048366+09:00",
       "lang": "ja"
     }
