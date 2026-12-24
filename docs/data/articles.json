@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-24T16:14:27.376476+09:00",
-  "last_run_new_count": 28,
+  "last_updated": "2026-12-24T17:13:48.873264+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "736aa98aa4b6cbf382fea949820c2f63",
+      "title": "OHTORI GIN CLASSIC 700ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195419574",
+      "source": "地酒仙丸",
+      "published": "2026-12-24T16:15:15+09:00",
+      "summary": "お寺の下で、生まれたお酒。\n厳選された15種類のボタニカルを組合せ“小樽産ホタテ貝殻を練りこんだコンクリートタンク”で酸化熟成。調和の取れた、まろやかな味わい。\n\n炭酸割りで爽やかな香りを楽しんむ1杯にも、水を少量づつ加え、香りの変化をゆっくり楽しむ1杯でも...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-24T17:13:35.688196+09:00",
+      "lang": "ja"
+    },
     {
       "id": "e1722aaa721a51ce1f4384bc0398a43b",
       "title": "札幌「都心アクセス道路」工事本格化 事業費1800億円 完成時期見通せず",
@@ -10876,19 +10889,6 @@
         "1a3061d36f07cf6e49112cb352ceb5fc",
         "c0a8c23b61b175971936e19339d70997"
       ]
-    },
-    {
-      "id": "6487381ebed360e7bef0cd2f5e64435a",
-      "title": "Team P-FACTS、GREEN×EXPO 2027「メグルノキ」の建築計画を発表 | 公式ユニフォームを自然に還す堆肥化装置のイメージを初公開",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KVWJTb1BGbFdQY0NNUjA1a2k1bjFmUHpQdVF0VVJqc3pxdzZ2UWF0VlNYT2NjZEhtSVY1Y09VTG5MRWZYUE5RQnlNV016Q0NINHRDNEFzM0gtTXZGaUNSOXNSVEhMUUZORktv?oc=5",
-      "source": "時事ドットコム",
-      "published": "2026-12-14T12:16:00+09:00",
-      "summary": "Team P-FACTS、GREEN×EXPO 2027「メグルノキ」の建築計画を発表 | 公式ユニフォームを自然に還す堆肥化装置のイメージを初公開  時事ドットコム",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "北海道 建築計画",
-      "first_seen": "2026-12-20T16:05:46.880920+09:00",
-      "lang": "ja"
     }
   ]
 }
