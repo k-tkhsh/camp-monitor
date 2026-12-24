@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-24T14:13:59.074334+09:00",
-  "last_run_new_count": 24,
+  "last_updated": "2026-12-24T15:13:42.299879+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "345a7cee270e294b3373277b06b89a79",
+      "title": "🌾日本酒 新着❄ 佐賀県嬉野市 五町田酒造様より 「東一 山田錦 純米吟醸 生酒」 が入荷しました 次なる東一の生酒は純米吟醸。こちらも新酒です この黄色、稲穂を表現したハーベストイエローだそうな…",
+      "url": "https://x.com/sakenomarumi/status/2135963685206245426?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-24T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-24T15:13:29.161295+09:00",
+      "lang": "ja"
+    },
     {
       "id": "04f15036f7d6e19192dd0d23ef9c5a39",
       "title": "Apple iPhone の決済期限月曜日: 今すぐ最大 95 ドルを請求",
@@ -10876,20 +10889,6 @@
       "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-20T14:06:00.793113+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "a035ce67711599efc63748a74fb8a35d",
-      "title": "侵害の音？",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTJHaFh2ZGRoclQ2Q3JCVXVOUGE2dEljYmtuUXY4Ql9uRnN4V2xDNkl0MUNxU2JuVWV4Rm1NdmhyOGNLQ3JJcDNsUVM3VVk5RUVaclprR09TdVZWNmIzanpfcEFPcWdrejJrQzV1bWs4SDNEcEFOV3pvMnZBZVZYMmtLblNQb2M5QzdyZERB?oc=5",
-      "source": "Dentons",
-      "published": "2026-12-16T22:16:28+09:00",
-      "summary": "The sound of infringement?  Dentons",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "AI music copyright",
-      "first_seen": "2026-12-20T14:06:00.793113+09:00",
-      "lang": "en",
-      "title_en": "The sound of infringement?"
     }
   ]
 }
