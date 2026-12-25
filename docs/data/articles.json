@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-25T12:15:57.065556+09:00",
-  "last_run_new_count": 22,
+  "last_updated": "2026-12-25T13:15:19.490403+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "4b2da4faedc2d99a7a6a932e50c25819",
+      "title": "🌾日本酒 新着🌾 長野県松本市 大信州酒造様より 「大信州 生産者別仕込み 生 田美屋」 が入荷しました 生産者別仕込みシリーズに新たな酒米の生産者様が登場です 松本市島内の契約農家、田美屋(たび…",
+      "url": "https://x.com/sakenomarumi/status/2136265675547328649?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-25T10:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-25T13:15:03.333198+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "2b85635c1917ec5044e0dfdc43e471dd",
+      "title": "🌾日本酒 新着❄ 福島県会津若松市 名倉山酒造様より 「名倉山 純米吟醸 Code-N しぼりたて生酒 新」 が入荷しました 純米吟醸のコードNシリーズ、しぼりたてに関するNは⋯⋯もちろんできたて…",
+      "url": "https://x.com/sakenomarumi/status/2134876518350565417?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-21T14:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-25T13:15:03.333198+09:00",
+      "lang": "ja"
+    },
     {
       "id": "d212d6cc5742e1b26c4d60ec2e1796c1",
       "title": "iOS 27.3.1 セキュリティ アップデート: どのデバイスに必要ですか?",
@@ -10860,34 +10886,6 @@
       "keyword": "酒のマルミ",
       "first_seen": "2026-12-21T17:07:37.267472+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "d88b2b10847b65cb7c7b3b49310c798d",
-      "title": "Apple、iPhone 2 モデルのステータスをヴィンテージから廃止に変更",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOekVxQVBMRVItVmRyR3I3VkVjOHI0SWsycVJ6Tm83VmFRWlpiWEpRTTZqcHBScjQ4NmhtMjd5ejRsVFVYV2JPM0lKc1NCQ2Y2Z3JsbVJmeGNfNDFDSWFqWWg5QU5pbGVVYUZxd0tYUVNrR3hscHltaVFtUUZFWWdKc2pVdm1IdFM4M2Z3WFNvMHJtUQ?oc=5",
-      "source": "PhoneArena",
-      "published": "2026-12-19T10:33:24+09:00",
-      "summary": "Apple changes the status of two iPhone models from vintage to obsolete  PhoneArena",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple iPhone",
-      "first_seen": "2026-12-21T16:07:47.785196+09:00",
-      "lang": "en",
-      "title_en": "Apple changes the status of two iPhone models from vintage to obsolete"
-    },
-    {
-      "id": "44aa1850c094d02df6928032ca420eb0",
-      "title": "2026 年の MacBook のベストセール: MacBook Neo、Air、Pro が最安値で",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82eG5Ua0dkWk1YX1ZxMUhWbFN3a2pReFo4bTZrdHozOFJHMjg1b2xtM1FxaFJVLUtJWVlOcTFNZl9fWWxrenBjdW5aVTdqZ1NnRldYOHgwaFlnUQ?oc=5",
-      "source": "CNET",
-      "published": "2026-12-18T23:11:00+09:00",
-      "summary": "Best MacBook Deals in 2026: MacBook Neo, Air and Pro at Their Lowest Prices  CNET",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "MacBook Pro M",
-      "first_seen": "2026-12-21T16:07:47.785196+09:00",
-      "lang": "en",
-      "title_en": "Best MacBook Deals in 2026: MacBook Neo, Air and Pro at Their Lowest Prices"
     }
   ]
 }
