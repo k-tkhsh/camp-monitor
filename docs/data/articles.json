@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-25T10:15:49.022765+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-25T11:15:16.160765+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "1b0a0e6adcc30d9f3c0ac8c00a0e9710",
+      "title": "🌾日本酒 新着❄ 千葉県印旛郡酒々井町 飯沼本家様より 「甲子 純米吟醸生原酒 初しぼり」 が入荷しました 甲子シリーズのしぼりたて、3種類目が入荷です!! 純米・純米大吟醸ときまして、純米吟醸の新酒…",
+      "url": "https://x.com/sakenomarumi/status/2134846338751963148?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-21T12:00:05+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-25T11:15:02.218639+09:00",
+      "lang": "ja"
+    },
     {
       "id": "fe7cf875258f2f4a2347407557cecaf6",
       "title": "Apple iOS 27.3.1 新しい iPhone ソフトウェア: アップグレードする必要がありますか?",
@@ -10878,19 +10891,6 @@
       "source": "ファッションプレス",
       "published": "2026-12-21T12:28:09+09:00",
       "summary": "名古屋・栄の新複合ビル「ゲートフロント久屋大通」アクタスの旗艦店や27年夏頃には飲食店も  ファッションプレス",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "大通 再開発",
-      "first_seen": "2026-12-21T14:07:10.616540+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "58e307bd39389f9fde55bab17b533a39",
-      "title": "久屋大通駅直結の複合ビル「ゲートフロント」竣工　商業は1月15日開業",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wVENWd3V5elJzcXlxSG1wRTJYUFFKZFJRS29qeWVmby1BaUZQbjczRGJucU91TG93cTllSUxIeEZaQzZqVldmcGFhRkJ6YWFEVzk2MUc5aE13NkJyRzJoLUlZQVpWcGRXWjM0YW5NQl9SYmd1eEJZaUR6Z2JwZ9IBgwFBVV95cUxOb2dFaEdQRUVtcnhUOUxVS041eFh0Z3dweHBMUFJpTUJZVENfcmJPX2Foc0xBUUVOTkhjZ2pTVHlqOFVUdFpnaWRZMzNCQktNc2s3T2pLUGRSOW5zS2FjdExuWl8ya1lRUV9IdHJQX0FER0lIU1VOU2FPcHUtYm1JRy05OA?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-12-21T12:28:00+09:00",
-      "summary": "久屋大通駅直結の複合ビル「ゲートフロント」竣工　商業は1月15日開業  ｄメニューニュース",
       "category": "sapporo",
       "category_label": "🏗️ 札幌",
       "keyword": "大通 再開発",
