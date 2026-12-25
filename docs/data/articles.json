@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-25T14:16:12.061124+09:00",
-  "last_run_new_count": 28,
+  "last_updated": "2026-12-25T15:15:40.491127+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "025bf521ad22d3145f6d2f86eb22ce25",
+      "title": "🌾日本酒 新着❄ 高知県土佐市 亀泉酒造様より 「亀泉 純米吟醸生原酒 CEL-24」 が入荷しました そろそろ？と皆様お待ちかねのお声がありました、亀泉様の高知酵母CEL-24を使用したしぼりたてが…",
+      "url": "https://x.com/sakenomarumi/status/2136295868844118474?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-25T12:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-25T15:15:26.477438+09:00",
+      "lang": "ja"
+    },
     {
       "id": "44aa1850c094d02df6928032ca420eb0",
       "title": "2026 年の MacBook のベストセール: MacBook Neo、Air、Pro が最安値で",
@@ -10850,20 +10863,6 @@
       "first_seen": "2026-12-21T18:07:58.317723+09:00",
       "lang": "en",
       "title_en": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses"
-    },
-    {
-      "id": "c103600061643e6b97fc7e1da17013e9",
-      "title": "AppleのVision Proは自社小売店スタッフにとって「死んだ製品のように感じられる」",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZxMUFid18yZGQ4RFZBcmNHUVR2TFU2eVVwbTQzRXdlRWQwUjlLYUxyWmZWMzFMQ1duSEJEZ1lUZDUtN2xUdzNPampsXzVudFU3MExiN3M5cHJ4QVNMNEtFTGdacEZ5SHlJMk55cFdUeXJZazAybXlBelg4NFBIOUJxMFZvMVZhczU4b0lXVC1MTkpBckFxa2Fkanh0c3h0NjRwRQ?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-12-17T10:25:21+09:00",
-      "summary": "Apple’s Vision Pro ‘feels like a dead product’ to its own retail staff  TechCrunch",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Vision Pro",
-      "first_seen": "2026-12-21T18:07:58.317723+09:00",
-      "lang": "en",
-      "title_en": "Apple’s Vision Pro ‘feels like a dead product’ to its own retail staff"
     }
   ]
 }
