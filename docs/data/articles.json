@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-26T12:18:15.318038+09:00",
-  "last_run_new_count": 34,
+  "last_updated": "2026-12-26T13:17:35.995993+09:00",
+  "last_run_new_count": 3,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "1335d64dc3db1cd6ea167da18e709ffc",
+      "title": "🌾日本酒 新着❄ 福島県二本松市 大七酒造様より 「大七 雪しぼり生原酒」 が入荷しました 生酛造りの本醸造酒、そしてしぼりたての生原酒。お米も超扁平精米 醸造アルコールはカッコ書きで米アルコールって…",
+      "url": "https://x.com/sakenomarumi/status/2136628067724636215?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-26T10:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-26T13:17:19.068291+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "721d392d7f780ad17be3cd1b61dd9831",
+      "title": "🌾日本酒 新着❄ 石川県白山市 吉田酒造店様より 「手取川 冬 純米辛口」 が入荷しました 手取川の純米辛口、同じ酒米と精米歩合で季節の違いを感じられる四季シリーズ。冬は新種生酒 雪に真っ赤な寒椿…",
+      "url": "https://x.com/sakenomarumi/status/2135238911047909765?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-22T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-26T13:17:19.068291+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "b33d79148dda8e84a88180bd37c43167",
+      "title": "🌾日本酒 新着❄ 兵庫県神戸市 小山本家酒造様より 「空蔵 純米大吟醸 原酒 新酒しぼりたて」 が入荷しました 今年は空蔵で別の新酒も入荷しましたが、毎年入荷してるのはコチラ。兵庫県産の\"山田錦\"…",
+      "url": "https://x.com/sakenomarumi/status/2135208719277502812?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-22T12:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-26T13:17:19.068291+09:00",
+      "lang": "ja"
+    },
     {
       "id": "e4a819de842064c4b880a5d0e39e4c13",
       "title": "人々がクリスマスをどのように過ごしたかについて App Store が明らかにしたこと",
@@ -10825,45 +10864,6 @@
       "category": "camp",
       "category_label": "🏕️ キャンプ",
       "keyword": "北海道 キャンプ場 予約 開始",
-      "first_seen": "2026-12-22T16:01:21.073811+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "864c839f247b3427b9dcb9bcc253f8ea",
-      "title": "東証反落、終値は6万1013円　米規制懸念で半導体株売り(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/6dea70d01d714cd27a2048ab636d5c93536116d3?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-22T15:39:21+09:00",
-      "summary": "22日の東京株式市場は、日経平均株価（225種）が反落した。米国議会で先端半導体の輸出規制法案が可決され、規制強化による影響を懸念して半導体関連銘柄に売り注文が出た。 終値は前日比425円16銭安の6",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-22T16:01:21.073811+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "ffe9b01e0a171bc7676ea91c91adf97e",
-      "title": "東証終値425円安(共同通信)",
-      "url": "https://news.yahoo.co.jp/articles/b1620a8f19bd829994f42c61ad3ba81423ebc76b?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-22T15:33:55+09:00",
-      "summary": "22日の東京株式市場の日経平均株価（225種）終値は、前日比425円16銭安の6万1013円60銭だった。",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-22T16:01:21.073811+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "82c1d003a594def195384e6fa73288ec",
-      "title": "お年玉などで投資体験、71.6％が前向き　投資を学ぶママ74人調査(マネーの達人)",
-      "url": "https://news.yahoo.co.jp/articles/1cfc554c7e1ff8f0f318822f47d67f3b8444adab?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-22T15:00:04+09:00",
-      "summary": "お正月が近づくと、子どもが受け取るお年玉をどうするか考える時期になります。2027年1月には「こどもNISA」が始まります。その開始を前に、女性向け株式投資スクールを運営する株式会社ハナミラが、投資を",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-22T16:01:21.073811+09:00",
       "lang": "ja"
     }
