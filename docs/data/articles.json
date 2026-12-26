@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-26T10:17:50.931782+09:00",
-  "last_run_new_count": 20,
+  "last_updated": "2026-12-26T11:17:14.473416+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "6bbcb7519fb764758b15806579bddef2",
+      "title": "🌾日本酒 新着❄ 秋田県由利本荘市 齋彌酒造店様より 「雪の茅舎 秘伝山廃 純米吟醸 生酒」 が入荷しました 雪の茅舎の定番酒3種、純米吟醸と山廃純米と来て秘伝山廃純米吟醸の新酒生酒が入荷です…",
+      "url": "https://x.com/sakenomarumi/status/2136326067581591759?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-26T11:16:57.048826+09:00",
+      "lang": "ja"
+    },
     {
       "id": "82d2b477fece70248198d6724d983134",
       "title": "Apple iPhone 18 Pro Max 分解: A20 Pro、X80、Apple N1",
@@ -10861,20 +10874,6 @@
       "keyword": "酒のマルミ",
       "first_seen": "2026-12-22T13:09:10.895285+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "820aa36c045a6950a363a194beacd2b2",
-      "title": "Apple の Siri 2 億 5,000 万ドルの和解期限は今日",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lOWFhRnRONHNyaHpWNDdFWWszWWRIRkVub1pieE9WR3R3UnJaeWJGTElMNnhJZWpYRXlSalZoOHFzS3R3TXZGNFJVbm9QSTh5VU50dUNwSXZ0NFVMYnl4S21qeUtpUDZfYlNDUUJOaHlzNFdDRTFV?oc=5",
-      "source": "9to5Mac",
-      "published": "2026-12-21T06:40:00+09:00",
-      "summary": "Apple’s $250 million Siri settlement deadline is today  9to5Mac",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple iPhone",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "en",
-      "title_en": "Apple’s $250 million Siri settlement deadline is today"
     }
   ]
 }
