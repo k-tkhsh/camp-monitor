@@ -1,8 +1,270 @@
 {
-  "last_updated": "2026-12-26T09:17:23.736576+09:00",
-  "last_run_new_count": 1,
+  "last_updated": "2026-12-26T10:17:50.931782+09:00",
+  "last_run_new_count": 20,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "82d2b477fece70248198d6724d983134",
+      "title": "Apple iPhone 18 Pro Max 分解: A20 Pro、X80、Apple N1",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zQkJ3ckFWQ096ajNyR0pNeUQ2dTB3SkFjTW96ZnFqc1RwaTM4TTFVZFhEOE9RcHJkYllkNHNjUXNYVkhmcTZyeE9ORnl6STJidHdGMGhLSm5GdEdCd29wdE1YUFhna2Jpd1B2cnlBbHFQN2pD?oc=5",
+      "source": "TechInsights",
+      "published": "2026-12-24T02:55:12+09:00",
+      "summary": "Apple iPhone 18 Pro Max Teardown: A20 Pro, X80 and Apple N1  TechInsights",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "Apple iPhone",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "en",
+      "title_en": "Apple iPhone 18 Pro Max Teardown: A20 Pro, X80 and Apple N1"
+    },
+    {
+      "id": "265c9fbf8955b7d30bfba5aa66381fff",
+      "title": "Apple Vision Pro で空間コンピューティングを公開: 未来を動かすセンサー",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWQ4aGppNE5nSC1kTnJjS2hOVjZocGtUNkhkdnAwT1RzeF83MDFVOHRmd0o1eHVpQXRoaW5tMmlfWTVKeVNsZVFSX2RoWlpkaEM3NXJqZUhRY0Rva1FMU3lUcTBaS3ZsNXhEQm9oMEczRExzdFd6MnFOalpaV1liU0tFRFFjZlJEaGxpbmJ2eW1iMmlJR0JrcVh1VzIyUWRneEQ0bg?oc=5",
+      "source": "TechInsights",
+      "published": "2026-12-24T02:55:12+09:00",
+      "summary": "Unveiling Spatial Computing in the Apple Vision Pro: The Sensors Powering the Future  TechInsights",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "Apple Vision Pro",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "en",
+      "title_en": "Unveiling Spatial Computing in the Apple Vision Pro: The Sensors Powering the Future"
+    },
+    {
+      "id": "2f80771bcc263e9b8ef33af07d090aa3",
+      "title": "「ちいかわベーカリー SAPPORO POP UP SHOP」が「大丸札幌店」3Fで、北海道初開催決定！！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xTHJSUUFWbkJPcm1WSjIxSC03VDZSY1JCbVdSUld0ZTVqclVwMGEyUUNENExYZVl5Q0VyU04zNUtVZXdKNTBDM0VPbzRGdHdwWTg4V1lnZTIyWkNUY0ZBQjBVcEpMWm1LRzlz?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-22T13:00:02+09:00",
+      "summary": "「ちいかわベーカリー SAPPORO POP UP SHOP」が「大丸札幌店」3Fで、北海道初開催決定！！  PR TIMES",
+      "category": "sapporo",
+      "category_label": "🏗️ 札幌",
+      "keyword": "札幌 商業施設 オープン",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "1f601cecc064983df3c85210a7bf6e03",
+      "title": "新NISA（ニーサ）とは？非課税投資制度をわかりやすく解説！",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpV2NHdkh2cExEdW9SNmJmeks5RnlCaGR5T3dhZ1FyaEFDZDRVVFRNa1pWcmg4Y3JWMGZxUVVqM1dqbHFiNGNqNHBULWVoSFRCRVJ5MUdGZ1A2NkU?oc=5",
+      "source": "株探",
+      "published": "2026-12-23T17:00:00+09:00",
+      "summary": "",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "NISA 新着",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "682356d1331af376b2e26748275cf963",
+      "title": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVVDFxWEc2WTk3Q25hbTdnUTdYQkNKQXVLT01vUEZza0lNZ29SSURnUy1Ya3JUWWR4akpxUGl4TXFvTFE?oc=5",
+      "source": "CoinPost",
+      "published": "2026-12-26T06:15:40+09:00",
+      "summary": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定  CoinPost",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "税制改正 投資",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "4e63a69089c249ebbc4aeed808832566",
+      "title": "MEGA電王展",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=MEGA%E9%9B%BB%E7%8E%8B%E5%B1%95&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-26T10:17:35+09:00",
+      "summary": "エンタメ・ツイート 219件 ／ 関連: 電王展、仮面ライダー電王、高岩成二、電王、関俊彦",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "283ecb3eda579b119ea2ee630338fdb1",
+      "title": "阪神競馬場",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E9%98%AA%E7%A5%9E%E7%AB%B6%E9%A6%AC%E5%A0%B4&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-26T10:17:35+09:00",
+      "summary": "ツイート 127件 ／ 関連: 中山競馬場、中山大障害、阪神カップ、中山競馬",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "52d5fdf0449694c90a80a358b729ab9b",
+      "title": "旅サラダ",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%85%E3%82%B5%E3%83%A9%E3%83%80&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-26T10:17:35+09:00",
+      "summary": "エンタメ・ツイート 1,532件 ／ 関連: 高橋克典、濵ちゃん、山之内すず、正義のミカタ、濵田崇裕",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "79c62db090fb67cff97638da8a5386bf",
+      "title": "終わらせたい",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E7%B5%82%E3%82%8F%E3%82%89%E3%81%9B%E3%81%9F%E3%81%84&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-26T10:17:35+09:00",
+      "summary": "ITビジネス・ツイート 158件",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "d61c544ee088fab98cbddbfa4ea1bc11",
+      "title": "前田公輝",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E5%89%8D%E7%94%B0%E5%85%AC%E8%BC%9D&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-26T10:17:35+09:00",
+      "summary": "エンタメ・ツイート 197件 ／ 関連: 林家たい平、水森かおり、ごくせん、亀梨和也",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "bbde987e728772dba18c51b8113580f0",
+      "title": "高岩さん",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E9%AB%98%E5%B2%A9%E3%81%95%E3%82%93&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-26T10:17:35+09:00",
+      "summary": "エンタメ・ツイート 127件",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "e300dfdc434b52de7b6af81625882c3a",
+      "title": "川﨑桜、めざましどようびで生出演　朝の放送がファン歓喜",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-05c78ba900ea8d1235addac8?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-26T10:09:01+09:00",
+      "summary": "乃木坂46の川﨑桜が、フジテレビ系『めざましどようび』に生出演し、朝6時頃から約17分間画面に登場したことがSNSで拡散された。ファンは「早起きして見れた」「可愛すぎる」などと喜びの声を寄せ、桜の透明感や笑顔を称賛した。また、早朝の放送への期待や次回出演への期待感も高まっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "4d419ee50243f34489674f7936a2bbfa",
+      "title": "「クックルン」でアーマードトルーパーが話題に　「パワードスーツ欲しい！」と盛り上がり",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/c2335c26cd334c5e8ea10e0d2cce2831-1798247100?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-26T10:05:00+09:00",
+      "summary": "クックルンでアーマードトルーパーが話題に上がり、視聴者が『パワードスーツ欲しい！』とツイート。『いまアーマードトルーパーっつったか？？？』と盛り上がっている様子が見える。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "2913f71f96c3f32349dd49d35138b67c",
+      "title": "年末の休日出勤が続く中、土曜出勤で頑張る人々の声がSNSで広がる",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/5dfc93fdc357499f89ba818225cc2ad6-1798247100?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-26T10:05:00+09:00",
+      "summary": "みんなが『土曜出勤』や『休日出勤』で年末の仕事をこなす様子が話題に。半日で終わらせようとしたり、大掃除やクリスマス後の寒さに言及しながら、頑張る姿が投稿されている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "7ab119c9f8c3b30da36b4da077eccfda",
+      "title": "DXライダーエグズランダムBOX03発売、即完売と転売価格上昇でファンの争奪戦が熱狂",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/6f8cdaec779142398346b7f4081a1342-1798246800?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-26T10:00:00+09:00",
+      "summary": "12月26日にDXライダーエグズランダムBOX03が発売され、店頭で1人3個までの購入制限が設けられ、即完売が続く中、転売価格が5500〜6000円に上昇し、ファン同士の争奪戦が盛り上がっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "eb903e2a7c39d9b78db6ec8ebf2164df",
+      "title": "岡崎体育が大阪城ホールでワンマンライブ開催を告知、ファンから熱狂的な反応が続出",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-ab444118f2af7cca2e7f7c35?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-26T09:58:33+09:00",
+      "summary": "岡崎体育が2026年12月26日に、大阪城ホールで3月22日に開催するワンマンライブの告知ツイートを投稿した。ファンは「人間で誇らしく行く」「洗濯機的な演出が楽しみ」などのコメントで盛り上がり、ライブへの期待感が高まっている様子が見られる。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "bfe78a891a7f0d0eebf37e490911b266",
+      "title": "◤◢◤◢◤◢◤◢◤◢◤◢◤◢ 第1話の 場面写真を追加公開！ ◤◢◤◢◤◢◤◢◤◢◤◢◤◢ 編集者・白石夢人(#山中柔太朗)をはじめ 夢人を取り巻くキャラクターたちの 場面写真を追加公開📷ˊ˗ 🖊夢人の電話の相手は…📱…",
+      "url": "https://x.com/shukanf_taizai/status/2136621011428642855?utm_source=yjrealtime&utm_medium=search",
+      "source": "Yahoo!リアルタイム検索 X投稿",
+      "published": "2026-12-26T09:32:00+09:00",
+      "summary": "いいね 1,519・リポスト 278・返信 0",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "謝罪",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "8cf896148928a2ff7d799c382a0d9f07",
+      "title": "41",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MRXI2WVJzWDFGeVo5MG1yY09jaG1FVk90LXNRZXdpNzZ1NXZvOHlJZ3dHamhTRjd6Wm5oWGo2M2ZpWlgtaHgyQ1VIR05QdkhJX200cVkwbmF3SHhkWHJ1Z1Bn?oc=5",
+      "source": "電撃ホビーウェブ",
+      "published": "2026-12-21T22:57:02+09:00",
+      "summary": "41  電撃ホビーウェブ",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "電撃ホビーウェブ",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "071c8de65b75e24c4f1ed18a40359356",
+      "title": "エスターバニー新ブランド「エスターバニーリトル」がソフビマスコットに！カプセルトイ「ESTHER BUNNY Little ソフビコレクション」が2027年1月8日（金）発売予定",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybVIyZlZ3cE5rNDlDOFlzTDY2eTI1UVg4b3A5MXBkTHdHU3kwbFJBek9mUGhQOXBacGtqdHNlMy02c2U5MTJUTy1IMWd3RFpI?oc=5",
+      "source": "電撃ホビーウェブ",
+      "published": "2026-12-22T13:40:00+09:00",
+      "summary": "エスターバニー新ブランド「エスターバニーリトル」がソフビマスコットに！カプセルトイ「ESTHER BUNNY Little ソフビコレクション」が2027年1月8日（金）発売予定  電撃ホビーウェブ",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "電撃ホビーウェブ",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "f1395735aea5782398a29c137d47ef18",
+      "title": "女子フィギュアで戦々恐々「魔物が暴れてる」「波乱のSP」 明暗くっきり…転倒相次ぎ「これが全日本か」の声（THE ANSWER）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaDFacGljTXg0c3prTXB4NFhwVks0aE9pN01vbTVBaklkcWlaYWVJeWo3WGswRGV5eGhxZE03UXhCdTUxTUNmWkdfSmZJMGk4NDh3T0xBZzJyZ2NwQnZJUGNsMlZjQXpiWDNuNHNCZEpaYUlVX3lKRDBIaGhsdVU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-25T17:41:01+09:00",
+      "summary": "女子フィギュアで戦々恐々「魔物が暴れてる」「波乱のSP」 明暗くっきり…転倒相次ぎ「これが全日本か」の声（THE ANSWER）  Yahoo!ニュース",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "フィギュア",
+      "first_seen": "2026-12-26T10:16:55.385281+09:00",
+      "lang": "ja"
+    },
     {
       "id": "61b0d6df8d95d066241ef2f04a2a418c",
       "title": "🌾日本酒 新着❄ 新潟県長岡市 河忠酒造様より 「想天坊 辛口純米 おりがらみ生」 が入荷しました 想天坊シリーズの中でも辛口なのが外伝。その新酒はおりがらみの生酒です おりが含まれる分、なめらかで…",
@@ -2142,7 +2404,16 @@
       "category_label": "🏠 住宅・補助金",
       "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-25T20:16:03.698572+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xWXJyb25LaXJpVEJKdDZoRDAzZlp3bXNBRTFSVjZrQ0pSRVdKRlhXVkxCeEpWS3ZZNDZXc0ZYa3ltX2pJYW1RVnNjSUcyY2haMGZOelF2ZXRyNnpXQ1RoOTV0MzRfeXhZSmd4V2tXZ0JXT0tnZVRGZVJzOEZ3U2M?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "495eb89ff0b1cc497987ed9a7673a4b0"
+      ]
     },
     {
       "id": "44f2ffb0a9e109030f3bb5f4b0760844",
@@ -3528,110 +3799,6 @@
       "lang": "ja"
     },
     {
-      "id": "a7061dc93c143fb1b76fb704fd677ab4",
-      "title": "で、暴行事件を起こした記者の実名公表と社長の謝罪会見、引責辞任はまだですか? 他社の不祥事では経営責任を厳しく追及し、陸自退職者が関わった勤務外の私的訓練問題を巡っては防衛大臣に進退を迫るくらい、いつも威勢のいい報道機関…",
-      "url": "https://x.com/nittaryo/status/2136298629677937120?utm_source=yjrealtime&utm_medium=search",
-      "source": "Yahoo!リアルタイム検索 X投稿",
-      "published": "2026-12-25T12:10:58+09:00",
-      "summary": "いいね 2,122・リポスト 526・返信 16",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "謝罪",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "2430cb4cf3f7371102a2f17cd302d12f",
-      "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
-      "source": "はてなブックマーク",
-      "published": "2026-12-25T13:41:36+09:00",
-      "summary": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、マイナンバーを含むおよそ30万人分の個人情報が漏えいした可能性があると明らかにしました。…",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "bf8bc9cee5a29157ee3724200866df97",
-      "title": "【独自】「私的訓練」寝かされ嘔吐する陸尉に栄養ドリンク薄め飲ませる　運び込まれた松本駐屯地の部屋での様子判明｜FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1178590",
-      "source": "はてなブックマーク",
-      "published": "2026-12-25T13:18:15+09:00",
-      "summary": "「私的な訓練」と称する集まりに参加した3等陸尉が暴行を受け、その後、死亡した事件で、3等陸尉が運び込まれた駐屯地内の部屋での様子の一端が分かりました。 3等陸尉は、栄養ドリンクを薄めて飲まされていたということです。 死亡した3等陸尉は「私的訓練」の後、逮捕された現役隊員4人のうちの2人、大谷陸斗（おおた...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "dd2baad86b0bda7455b43ebf59771d71",
-      "title": "AI 駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す🎄── サンタさん、そのおもちゃ本当に欲しかったものですか？ - ぐるなびをちょっと良くするエンジニアブログ",
-      "url": "https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-25T13:09:03+09:00",
-      "summary": "メリークリスマス🎄 Platform Service Dev Group の村田です。 アドベントカレンダー 25 日目、大トリを担当します。 AI エージェントがよくできたコードを一晩で書いてくれる今、アジャイルソフトウェア開発宣言を読み直してみました。 DDD（ドメイン駆動設計、Domain-Driven Design）やクリーンアーキテクチャの本質で...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "e264325cb3639c151386286bbf7292c9",
-      "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-25T12:59:08+09:00",
-      "summary": "セカンドリテイリングは12月25日、中古品の買取・販売を手掛ける「セカンドストリート」の公式サイトが不正アクセスを受け、通販サイトを利用した顧客のクレジットカード情報と個人情報5万4059件が外部に漏えいしたと発表した。 漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリテ...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "afa5c4eec408be80fe4018306c79a79a",
-      "title": "【速報】減税10兆円財源明示考えていないと財務相",
-      "url": "https://www.47news.jp/15432288.html",
-      "source": "はてなブックマーク",
-      "published": "2026-12-25T12:29:37+09:00",
-      "summary": "片山さつき財務相は25日の閣議後記者会見で、来年4月からの2年限定の消費税減税で必要となる10兆円の財源を明示しなかったことについて「最初から考えていない」と述べた。必要財源は単年度ごとに示すと説明した。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "a6e5cf7db7016925583bcf5a25d91a71",
-      "title": "電車内の「編み物」に賛否、乗客から「危険」の声…JR東日本の見解は？糸切りハサミは「刃物」 - 弁護士ドットコムニュース",
-      "url": "https://www.bengo4.com/c_18/n_21691/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-25T12:04:17+09:00",
-      "summary": "電車での移動時間を利用して、マフラーやセーターを編む。そんな楽しみ方に、周囲から冷ややかな視線が向けられることもあるようだ。 すき間時間に場所を選ばずに編む「モバ編み（モバイル編み物）」という言葉も生まれ、若い世代にも編み物ブームが広がっている。 一方で、電車内で先のとがった編み針を動かすことにつ...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "be54bd3ad75948aa00907766d874eb29",
-      "title": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
-      "source": "はてなブックマーク",
-      "published": "2026-12-25T11:34:27+09:00",
-      "summary": "※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは。デジタルトランスフォーメーション事業本部（以下、DX事業本部）の石井です。 最近、Elad Gil氏のAI 10X acceleration in 2027を読みました。AIを使う人同士でも、今後数年で仕事の進み方に大きな差が出るとElad Gil氏は予想...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-25T14:15:20.536952+09:00",
-      "lang": "ja"
-    },
-    {
       "id": "e31a3936191b3b5a234ac6c2d8777e2f",
       "title": "大好評につき『ゆるキャン△ SEASON２』志摩リン＆バイクとキャラクターが大集合のキャンプセットのプラモデル「ARTPLA」が再販！2027年再販分が12月24日より予約開始！",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50bThnY3pJM3lETER0NHhLX0JRalcxOWREU2gwTVVOT0s5cl94TlBTNXhGRVBDSjd6MWRYQmRGdldoZ1ZpUzFDcHd1aUtkOHVo?oc=5",
@@ -3863,58 +4030,6 @@
       "merged_ids": [
         "bdf9fd1bc9d46c9bf549d2d168099033"
       ]
-    },
-    {
-      "id": "d492662a5e42f83458537f0c87c08fbb",
-      "title": "フルハウス",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%95%E3%83%AB%E3%83%8F%E3%82%A6%E3%82%B9&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-25T12:14:52+09:00",
-      "summary": "ITビジネス・ツイート 392件 ／ 関連: アマプラ、3人の、2027年",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-25T12:15:00.065253+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "a05a2e2242b874fb03eafe3517018869",
-      "title": "仮面ライダーディノザ",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B6&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-25T12:14:52+09:00",
-      "summary": "ツイート 100件 ／ 関連: ディノザ、DX、ディボーンドライバー",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-25T12:15:00.065253+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "abd868bcad3168f60228fbc7ac943063",
-      "title": "曲順",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E6%9B%B2%E9%A0%86&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-25T12:14:52+09:00",
-      "summary": "ツイート 294件 ／ 関連: あと6日",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-25T12:15:00.065253+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "27a85add23a24fbaaab159639ddec6a9",
-      "title": "ミュージックステーション SUPER LIVE 2026",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+SUPER+LIVE+2026&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-25T12:14:52+09:00",
-      "summary": "エンタメ・ツイート 137件 ／ 関連: ミュージックステーション、タイムテーブル、確認不足、16:30、BE:FIRST",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-25T12:15:00.065253+09:00",
-      "lang": "ja"
     },
     {
       "id": "b1f604df0a6cfa684f2e14b39f9e5d34",
@@ -10760,137 +10875,6 @@
       "first_seen": "2026-12-22T12:09:09.374121+09:00",
       "lang": "en",
       "title_en": "Apple’s $250 million Siri settlement deadline is today"
-    },
-    {
-      "id": "3eb805b33dd76b1e2338765d2e4a0e18",
-      "title": "公式 Apple Watch Ultra バンドが最大 30% オフ: トレイル、アルパイン、オーシャン",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMndOZndadjV1OHZLeGE5SkVsY2NzdkpBY0lJb3M5TDY3dTRJQ1hsb1RlWlNWX1B6cUFMNHVJZFEwTVFFNjFvVWV4RmVBUTNjNFlINEFQVkM4d1I5WXNnRGlHUXFVdE5wSVpwWmk5cWZxal94eXJjWmpB?oc=5",
-      "source": "9to5Toys",
-      "published": "2026-12-22T03:22:00+09:00",
-      "summary": "Official Apple Watch Ultra bands up to 30% off: Trail, Alpine, and Ocean  9to5Toys",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "MacBook Pro M",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "en",
-      "title_en": "Official Apple Watch Ultra bands up to 30% off: Trail, Alpine, and Ocean"
-    },
-    {
-      "id": "eae9eb23a3cc53e8d3c923e442f8087b",
-      "title": "iOS 27.3.1は次のiPhoneアップデートとして間もなくリリースされる可能性がある",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTUwcjJBOVB6OVQ0X0VlRVhXRkFHQmk0cmJnVk9RUGhDeGlWN2Z6aTk3V3RxOWlRNXhtMnM0MDNxXzM4cW9SNWIycnZVTmMzd1FnbEJwaWRoRlczOF83ZTJva2lZb2dHc2tWWDNMNUV6QjJzN1A1V2FTb3Y5QUV0d3BTY3ZJVU5nRUE?oc=5",
-      "source": "9to5Mac",
-      "published": "2026-12-18T02:19:00+09:00",
-      "summary": "iOS 27.3.1 could launch soon as next iPhone update  9to5Mac",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "en",
-      "title_en": "iOS 27.3.1 could launch soon as next iPhone update"
-    },
-    {
-      "id": "45a2e3d1e6bccd5b927c4ecc5c79d5c0",
-      "title": "Apple iOS 27.3.1: 予期せぬiPhoneアップデートがすでに進行中",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWVJVckYtTWNmOWNSc1c3dWJuYk1jbVFfYm11Z2txeFctN0k3ZmRzY3dSNlNmUnp0Y281M1h5QzRuM3BvYl9JaUJTVF9iUmZSX19pTTJ5M2psVDhuV2piX1p6UC16bUJtSndLNFJhUDJsSnNfM0t5ZE1ZemdlTWNqQU9mdlRXTXBTTDc3SUtR?oc=5",
-      "source": "Yahoo Tech",
-      "published": "2026-12-18T07:18:46+09:00",
-      "summary": "Apple iOS 27.3.1: Unexpected iPhone Update Already Underway  Yahoo Tech",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "en",
-      "title_en": "Apple iOS 27.3.1: Unexpected iPhone Update Already Underway",
-      "related": [
-        {
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXN1aVJQd25GUE9OdFFlUnQwVl9XazhfYWo4Z2d2X3ZhVGdSWVY3SFM2WFdNbzc2ME04aWttZWlfVzd3S3NpNXRZejZCRmZxVUNwTGxaemw1SlZiQUF6VE9TUXFMNTBDZTZ4VVM0Q2lmU05NWDQzYnM0OEFBNDNwVTU0R3VjZUhYeGg2Ykxoc3FqZzFySGk5U1FFakw4QVBIeUpCRS0tUnowMmtKdVE?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "56d067e00f67cd04121d4f58ab2537d7"
-      ]
-    },
-    {
-      "id": "bc0a8bace7e3fcc5839bc37c3603156f",
-      "title": "Innovation BASE 北海道、札幌市の「大札新パートナーズ」に参画 AI:Promoを活用したSNS発信などを通じ、札幌都心部の再開発と企業誘致をPR",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80T2NiZ3k1MjBMVlZneER5dTNnblJjWDZlb0ppeDN2Y080a3F4RGNKYnJfUVVSbFRIRm50Z3BKUHFuVjhVOW9YTUlrenBFWWU4dGt5MEJhV0V5SFVieDVkN3hBNFZFQndMR3Rv?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-22T10:10:01+09:00",
-      "summary": "Innovation BASE 北海道、札幌市の「大札新パートナーズ」に参画 AI:Promoを活用したSNS発信などを通じ、札幌都心部の再開発と企業誘致をPR  PR TIMES",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌市 再開発",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "ja",
-      "related": [
-        {
-          "source": "イザ！",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hWEtsUG1IUEE2V3J0R3lOeGt1Y0VfeVMwUDFTUnNGcU5MUVRIVzBmNHBxQ2J0Y1hrR3h6bW12Z0doM2VGNU01c1NjNnBRVERqLUFWZmQxbDJCUkhCdl9SbnFIbF9sMGJ4VzBEVGttdnptOG4tX3diYzRB?oc=5"
-        },
-        {
-          "source": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LekNRQUlFck9pM2JjamFmelhXVV82SGNDMDM0dHJGSzRiWjFOY2FqSzA2ZFNuenpPaWE0dXo1bDcydElPQ3BkcURHVVgtUHFPZ3RsbHY3MGlnLVhhTTVlX3ZLS2F5UEZpOEQwLU5aWVg1QQ?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "60218a93df68d4fc3dadf1881281da9f",
-        "a8573b0f9d96ca67ac1478a55926958f",
-        "8d2b80f015a1c290bd6332dedf7746c5"
-      ]
-    },
-    {
-      "id": "69023c9cc98faaa80b247898dc2848ae",
-      "title": "しまむら／札幌市に「（仮称）アベイル・シャンブル屯田ファッションモール店（店舗面積2111m2）」新設",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TSUJKTzkxeFdfbU0xeGIxT0czT3cwYVNWSG54Rkh4Qk83dkZZZ3YzR0FCeWJUQ0E3ZHZkR1ZhWEZKQW1KdmlFYlFiUzJVT3ByMHBoV0Z3?oc=5",
-      "source": "流通ニュース",
-      "published": "2026-12-22T10:31:00+09:00",
-      "summary": "しまむら／札幌市に「（仮称）アベイル・シャンブル屯田ファッションモール店（店舗面積2111m2）」新設  流通ニュース",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌 商業施設 オープン",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "64a57dff6407de6b023946c14af74337",
-      "title": "おでかけするならココ！北海道の週末おすすめイベント3選【2026年12月26日～27日】",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93RzZfakQwZENaRC03MWlNbVNPZTREY28zM21LV0xKSnd6QnM1ekw5OVBwQ2R4c25WZXlRaVNCV2hXYWk5X1hfazVpRQ?oc=5",
-      "source": "domingo.ne.jp",
-      "published": "2026-12-22T11:55:16+09:00",
-      "summary": "おでかけするならココ！北海道の週末おすすめイベント3選【2026年12月26日～27日】  domingo.ne.jp",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 アウトドア イベント",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "6eadad6df2f656788036d39ccb5e0252",
-      "title": "【日銀が利上げ】政策金利を「1.5％程度」に。利上げで暮らしはどう変わる？《プラス面・マイナス面》（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVmhaNnlwV2hXM2R3elZNaU9jVWhsR0wyUS1ZRHJSNE8tTF8xZGwtQjh2RWI1SmNZZkdYeWp0bU1PRWJsNzlZSlNkRGdGZkh6Zy12NXBZN0RTTjJRd1BNTUVLUXZxZlpBMDZVZncxNDNwR2tzR2Q5NWhUSngza0k?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-18T13:02:00+09:00",
-      "summary": "【日銀が利上げ】政策金利を「1.5％程度」に。利上げで暮らしはどう変わる？《プラス面・マイナス面》（LIMO）  Yahoo!ニュース",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "金利 政策",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "30e32da57a783760d83223f21327b957",
-      "title": "日本銀行大阪支店長・藤田研二氏による公開特別講座「最近の内外金融情勢と関西経済」｜イベント・講演会｜DAIKEI Topics",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43dGlUeTBnaElMSHVteFVYdi1VNkZlaDk5RVJvcml1eUpZTXlad1FBTGdqVUZiNmhuY3lSWGRRZGt1NVU4YzRHbGFyMU5sTVFJeG05WmsxRGR1X2x5cVlVaDJwV3pqY19odnNV?oc=5",
-      "source": "大阪経済大学",
-      "published": "2026-12-19T13:33:58+09:00",
-      "summary": "日本銀行大阪支店長・藤田研二氏による公開特別講座「最近の内外金融情勢と関西経済」｜イベント・講演会｜DAIKEI Topics  大阪経済大学",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "金利 政策",
-      "first_seen": "2026-12-22T12:09:09.374121+09:00",
-      "lang": "ja"
     }
   ]
 }
