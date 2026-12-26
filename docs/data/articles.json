@@ -1,11 +1,50 @@
 {
-  "last_updated": "2026-12-26T14:18:27.606069+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-26T15:14:36.807462+09:00",
+  "last_run_new_count": 3,
   "total_articles": 800,
   "articles": [
     {
+      "id": "b50c0e614b169408bce523b99c2e4177",
+      "title": "🌾日本酒 新着❄ 新潟県南魚沼市 八海醸造様より 「唎酒Rishu UNITED ARROWS 2026BY」 が入荷しました 唎酒シリーズ、UAコラボのジューシー甘酢っぱな微発泡の日本酒 2026B…",
+      "url": "https://x.com/sakenomarumi/status/2136658259675349044?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-26T12:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-26T15:14:17.724194+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "4c43ec73699c1666620b95089298c1a7",
+      "title": "玉川　自然仕込純米酒（山廃）フクノハナ 無濾過生原酒 720ml",
+      "url": "https://senmaru.shop-pro.jp/?pid=195457257",
+      "source": "地酒仙丸",
+      "published": "2026-12-26T14:50:25+09:00",
+      "summary": "日本人よりも日本人らしい、そして日本酒をこよなく愛するイギリス人「フィリップ　ハーパー」氏が醸す日本酒「玉川」。ボディのある旨味の日本酒にはファンが沢山！！\n\n“福”に由来する縁起の良い酒米「フクノハナ」優しい口当たりと豊かな酒に仕上がることで知られてい...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-26T15:14:17.724194+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "d307d303ff29290fc303983df545c63f",
+      "title": "玉川　自然仕込純米酒（山廃）フクノハナ 無濾過生原酒 1.8Ｌ",
+      "url": "https://senmaru.shop-pro.jp/?pid=195457252",
+      "source": "地酒仙丸",
+      "published": "2026-12-26T14:49:45+09:00",
+      "summary": "日本人よりも日本人らしい、そして日本酒をこよなく愛するイギリス人「フィリップ　ハーパー」氏が醸す日本酒「玉川」。ボディのある旨味の日本酒にはファンが沢山！！\n\n“福”に由来する縁起の良い酒米「フクノハナ」優しい口当たりと豊かな酒に仕上がることで知られてい...",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "新着商品",
+      "first_seen": "2026-12-26T15:14:17.724194+09:00",
+      "lang": "ja"
+    },
+    {
       "id": "dfbe1602fd8b21a91d844ed94d4efc43",
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "title": "Apple、標的型攻撃で悪用された疑いのあるiPhoneのゼロデイ脆弱性にパッチを適用",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
       "source": "The Hacker News",
       "published": "2026-12-22T11:39:00+09:00",
@@ -14,11 +53,12 @@
       "category_label": "🍎 Apple",
       "keyword": "Apple iPhone",
       "first_seen": "2026-12-26T14:17:33.913481+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
     },
     {
       "id": "783cfbb7e2cf7467cca5f379d1b8c17f",
-      "title": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro?",
+      "title": "M6 MacBook Pro に相当する Windows ノートパソコンはどれですか?",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8ya0xVYWtVXzBXNUtzM0lrM29zSko0NGk4ZXFHZWotUVhQSmw2RjNVM1NselpiVlhjb1VXeDV3ZlplUlFpU3d6REwyZzh5dkZYNjQtT1ZDdlRqNmtRempBY0c2LWNEMVJLYWMyUmNmT0ZYYUMzc2VJX0dXQWs?oc=5",
       "source": "BGR",
       "published": "2026-12-26T08:47:00+09:00",
@@ -27,7 +67,8 @@
       "category_label": "🍎 Apple",
       "keyword": "MacBook Pro M",
       "first_seen": "2026-12-26T14:17:33.913481+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro?"
     },
     {
       "id": "fc89576b74d613bbc9e07f758a6577be",
@@ -122,7 +163,7 @@
     },
     {
       "id": "686d6ba316bbd90149f9dec5ae88d547",
-      "title": "Udio AI Music Generator Review: Tested and Compared in 2026",
+      "title": "Udio AI Music Generator レビュー: 2026 年にテストおよび比較",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzWEhaR3lZUXJBNTllOGJZSlJDeEo2QWpZQks4cF9EZm9ta0tmbUFRZ1J2MkN0VWVJb2NaZWxHLWZsQlFaR1daVmE2Wm9URU1fWEJwbnBFVDZ4V3FiZjFHTWFtcGtoQQ?oc=5",
       "source": "Techiexpert.com",
       "published": "2026-12-23T16:25:49+09:00",
@@ -131,7 +172,8 @@
       "category_label": "🎵 音楽AI",
       "keyword": "Udio music generation",
       "first_seen": "2026-12-26T14:17:33.913481+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Udio AI Music Generator Review: Tested and Compared in 2026"
     },
     {
       "id": "5f025980b9ab774cf8039c90ca825baa",
@@ -10793,45 +10835,6 @@
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "NISA 新着",
-      "first_seen": "2026-12-22T18:09:43.312428+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "e7b570b3c2bf724a77a139440cf141a3",
-      "title": "中小向け租特、軒並み規模縮小…27年度与党税制改正大綱の全容",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XM095dWtXdTZGWXhoTnAzNEU1Q0pIdlZqcUwwRDduZTljNkh0NlB5SlNaa0h5RnJqbzJXazNqYzhrdw?oc=5",
-      "source": "ニュースイッチ by 日刊工業新聞社",
-      "published": "2026-12-22T06:03:00+09:00",
-      "summary": "中小向け租特、軒並み規模縮小…27年度与党税制改正大綱の全容  ニュースイッチ by 日刊工業新聞社",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "税制改正 投資",
-      "first_seen": "2026-12-22T18:09:43.312428+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "4ab180b66f7b2f6eb4da2034eca76a79",
-      "title": "2027年1月からiDeCo・NISA・税金が変わる。企業年金のない会社員がiDeCoを上限まで出すと節税額は年14万8800円に(LIMO)",
-      "url": "https://news.yahoo.co.jp/articles/36aa77bcc19fd94023566107c2a614abbb0ddf3d?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-22T17:22:00+09:00",
-      "summary": "年末が近づき、来年の家計や積立の計画を考え始める時期になりました。2027年1月には、iDeCoやNISA、税金のしくみが変わります。◆【グラフ】iDeCoの上限、会社員は月2万3000円→6万200",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-22T18:09:43.312428+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "8bcbad73ee72b6935d25c7ca4f8dc61e",
-      "title": "【ヤフコメで話題】「NISAとiDeCoは併用が基本」「資産形成と人生の豊かさのバランス」 - 投資手段の使い分けと目的意識に注目(Yahoo!ニュース オリジナル THE PAGE)",
-      "url": "https://news.yahoo.co.jp/articles/5c5d85a122fac3c273794354b02e866474b63632?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-22T17:18:39+09:00",
-      "summary": "NISAとiDeCoの使い分けや併用について、Yahoo!ニュースのコメント欄で話題になっています。コメントでは、NISAは現役時代の資産形成やキャッシュフローの最大化、iDeCoは老後資金の確保とい",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
       "first_seen": "2026-12-22T18:09:43.312428+09:00",
       "lang": "ja"
     }
