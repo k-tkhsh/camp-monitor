@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-27T10:19:47.230724+09:00",
-  "last_run_new_count": 23,
+  "last_updated": "2026-12-27T11:19:11.237298+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "535064ee2977b79f04a9112f067ef301",
+      "title": "🌾日本酒 新着❄ 北海道虻田郡倶知安町 二世古酒造様より 「二世古 活性酒 えぞの誉 黒米入り」 が入荷しました 白が来たということは、黒いえぞの誉もすぐに来るのです 黒米使用で瓶の色的にも黒と…",
+      "url": "https://x.com/sakenomarumi/status/2137005554056958443?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-27T11:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-27T11:18:54.429275+09:00",
+      "lang": "ja"
+    },
     {
       "id": "d255c95f4c264aed30a9daeec7e32edd",
       "title": "Apple iPhone 18の発売日：新デザインレポートが2027年3月の発売に光を当てる",
@@ -10837,20 +10850,6 @@
       "first_seen": "2026-12-23T06:10:18.925624+09:00",
       "lang": "en",
       "title_en": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad"
-    },
-    {
-      "id": "cff3b27a5557e0c7b2eeabf51922fe71",
-      "title": "iOS 27.3により、Appleの写真アプリがAIについてより透明性を高めます。新機能をご紹介します。",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-      "source": "9to5Mac",
-      "published": "2026-12-23T04:15:11+09:00",
-      "summary": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency.\n\n\n\n more…",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-23T06:10:18.925624+09:00",
-      "lang": "en",
-      "title_en": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new"
     }
   ]
 }
