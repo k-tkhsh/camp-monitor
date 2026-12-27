@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-27T08:19:35.874948+09:00",
-  "last_run_new_count": 23,
+  "last_updated": "2026-12-27T09:18:56.953316+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "7dff6fc923f0f6ec511dfe664a5f3203",
+      "title": "🌾日本酒 新着❄ 神奈川県足柄郡山北町 川西屋酒造店様より 「隆 純米吟醸 美山錦 生酒 槽しぼり」 が入荷しました 酒米ごとの個性を引き出す隆シリーズから、長野県産の\"美山錦\"使用の生酒 公式サイ…",
+      "url": "https://x.com/sakenomarumi/status/2136688463059857841?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-26T14:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-27T09:18:42.673865+09:00",
+      "lang": "ja"
+    },
     {
       "id": "30209b5091b1840165cdf9500543de96",
       "title": "これらの Apple Watch Series 12 のセールにより、新しいスマートウォッチの購入額が安くなります",
@@ -10838,20 +10851,6 @@
       "first_seen": "2026-12-23T06:10:18.925624+09:00",
       "lang": "en",
       "title_en": "Udio and Sony Seek More Time for AI Music Data in Copyright Lawsuit"
-    },
-    {
-      "id": "eb90fefebc525b8924ff11e78cf3f5c0",
-      "title": "韓国の音楽著作権団体がAI登録凍結の解除に向けて活動",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZzhweDh3VUFTT2FaYUtxamRsVTdQUFFiRFh6WGxsZzY2WG1mdUloQnNfcEticm94NURWVEJobElBdTg0RTdqS0FMN2RsanUxeGgtcXVhcjlVcjBSZ0xuOFdvektUVjJiN0hwRTZ2R29fNDQzQi1YbHltTW02R2IyVjAyRTViWXdlemdVa1ZUOHpqSG9lSnkyYW5Yb2hvU2MyUTRwemFJQy1xMlllaVFHSU90ckdvZ3fSAVpBVV95cUxQM1EyNTQybFVjZnhLV0JRTU11WXRaU1lMY185ZGNqbzZzNGdxVkVWWWZUaFh1dXBXNjlfd1ZXaVNuU0ZPSUdhTHJaVkJWNjhpY0ZmMlVEUXNRSlE?oc=5",
-      "source": "MLex",
-      "published": "2026-12-16T13:22:26+09:00",
-      "summary": "South Korean music copyright society works to lift AI registration freeze  MLex",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "AI music copyright",
-      "first_seen": "2026-12-23T06:10:18.925624+09:00",
-      "lang": "en",
-      "title_en": "South Korean music copyright society works to lift AI registration freeze"
     }
   ]
 }
