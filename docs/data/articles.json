@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-27T12:19:54.491293+09:00",
-  "last_run_new_count": 23,
+  "last_updated": "2026-12-27T13:19:13.838745+09:00",
+  "last_run_new_count": 2,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "5439f96768a3bf28a9581602c09be766",
+      "title": "🌾日本酒 新着❄ 山形県鶴岡市 亀の井酒造様より 「純米大吟醸 くどき上手 禁じ手」 が入荷しました 11%精米!!くどき上手の真骨頂!! 今年は\"愛山\"の11%も発売されましたが、こちらは毎…",
+      "url": "https://x.com/sakenomarumi/status/2137035745361543539?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-27T13:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-27T13:18:57.067482+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "a1568199585633ac9ae03bd29f4fb929",
+      "title": "🌾日本酒 新着❄ 山形県鶴岡市 亀の井酒造様より 「しぼりたて 純米大吟醸 くどき上手 生酒 無濾過生原酒」 が入荷しました 今年は四合瓶が透明瓶のプリント瓶に!!色白が更に映える くどき上手…",
+      "url": "https://x.com/sakenomarumi/status/2137020656034394583?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-27T12:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-27T13:18:57.067482+09:00",
+      "lang": "ja"
+    },
     {
       "id": "dd39e9a9eb108ee8368053b3d09d33ed",
       "title": "iPhone Duo に Apple Pencil は必要ですか?",
@@ -10808,43 +10834,6 @@
       "keyword": "フィギュア",
       "first_seen": "2026-12-23T08:10:58.476586+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "b784e960b560a06a218862d38c4234c7",
-      "title": "Apple iPhone 18の発売日とデザインの最新情報：報道によると、カメラパネルが薄型に",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQVplVFR1TXBMYW9UVjI4ZS00NFVYamxZMkQtRXdQUGZHREgzbVlXa3R3aFo2S3Z1ZDFYcUFwa3Zlc0o4MnJvd3BRczZMaGJuSHAtNGRWdjZ0b3FpS0Ztb1RIbHc0VzFJRUxVZVI1X0lhWU1tanExdHVTUV9nSU1IUVRyUUtqZDY1OVBGMEZ5UGw4MER2Q2RIbXN5Q3duUEg4c0NyZWwxbmJMdXR1WFdhN3MyN0MxeXZZTjkzUk9pQXg5Q1JHdHFCQzB4T3M?oc=5",
-      "source": "Forbes",
-      "published": "2026-12-20T05:00:02+09:00",
-      "summary": "Apple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel  Forbes",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple iPhone",
-      "first_seen": "2026-12-23T06:10:18.925624+09:00",
-      "lang": "en",
-      "title_en": "Apple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel"
-    },
-    {
-      "id": "4082662f4bdeb94271f00a09307fae45",
-      "title": "今すぐiPhoneをアップデートしましょう：iOS 27.3.1が3つの大きな欠陥を修正",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWE1DVHNQejE5NThHZHdsX1N0Vm9XOTNkbnhvMld4dFFIWHAzdy0yRW15Sk1rejRZRE1NWkNCSHJ2aFBZa0VzSkhwT2hVZVlnNHpYMzBRbVY0QjlOeG9BMVNuVnJGcm5BakYzTExfWFgwNEVhRWVaWTN6bDNsWUx4WUs4SWo?oc=5",
-      "source": "PCMag",
-      "published": "2026-12-22T20:04:11+09:00",
-      "summary": "Update Your iPhone Now: iOS 27.3.1 Patches 3 Big Flaws  PCMag",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "iOS update",
-      "first_seen": "2026-12-23T06:10:18.925624+09:00",
-      "lang": "en",
-      "title_en": "Update Your iPhone Now: iOS 27.3.1 Patches 3 Big Flaws",
-      "related": [
-        {
-          "source": "PCMag Middle East",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczROMVhwT2NGRmxkN0c1RWdDVVJTdDc5aldFQnl1QkdGUkt4ZUI4UFQ2Vk5tQkhaQVhKNjZNU2E5WDJtdzZNank0MU1tNTh4M3p2YVhMVGxrR2t6NWpKczBrdmttdUJScTJCU0RVVGxHVEhITFJuWU5sbUJYZnJONTh2cUNXRjVvYjI0cndUUnk?oc=5"
-        }
-      ],
-      "merged_ids": [
-        "83b6d5682c4952cb331db38b82bc7195"
-      ]
     }
   ]
 }
