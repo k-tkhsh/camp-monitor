@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-29T08:22:55.133328+09:00",
-  "last_run_new_count": 21,
+  "last_updated": "2026-12-29T09:22:16.303760+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "ffceb7e6c6e72d885181ae503e54ae51",
+      "title": "今年の投稿はこれで最後 先週・今週の新入荷は年明けに 本年もご愛顧いただき、ありがとうございました 今年も多くのお客様やお酒と出逢えた楽しい1年でした 皆様のお酒選びや素敵なお酒時間の一助となれていましたら幸いです 年末…",
+      "url": "https://x.com/sakenomarumi/status/2137352845070393633?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-28T10:00:03+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-29T09:21:58.539757+09:00",
+      "lang": "ja"
+    },
     {
       "id": "30db7ec152d9878e1baf2de2fc7fb0e2",
       "title": "AirPods Pro 3: 買うべきですか?機能、価格、レビューなど",
@@ -10791,20 +10804,6 @@
       "first_seen": "2026-12-24T12:13:00.327678+09:00",
       "lang": "en",
       "title_en": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts"
-    },
-    {
-      "id": "19dd6cfb1eecb1afa3bc781874dfd7de",
-      "title": "書いて、歌って、ステムして: 2026 年に実際に歌いやすい歌詞を書く AI 音楽ジェネレーターはどれですか?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTmlkYl90SVJoWmRpdHJnVEE0N2xSb1hPUkRhMENfZHRLUnU3MUtRbWxDeXp3VzBFQW5zeXNiZzFtd1M5cEJobDB6elVLWUhvUVg3NzN4MWJ3UzBzZURHVk5XaFpjRUQtTy1qem9IRUgyOHh6aHdhcFo0SzV4aFZLeGQzWU4tME1hRVQ1V3hCTkdHYW5PU1NSei00S2kxVDRZS05SUF9MYkprNEs4ZGdXcm5TajZoNkkxOG82RENmYlE?oc=5",
-      "source": "The Source Magazine",
-      "published": "2026-12-18T17:00:00+09:00",
-      "summary": "Write It, Sing It, Stem It: Which AI Music Generator Actually Writes Singable Lyrics in 2026?  The Source Magazine",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Udio music generation",
-      "first_seen": "2026-12-24T12:13:00.327678+09:00",
-      "lang": "en",
-      "title_en": "Write It, Sing It, Stem It: Which AI Music Generator Actually Writes Singable Lyrics in 2026?"
     }
   ]
 }
