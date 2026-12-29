@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-29T10:23:00.258047+09:00",
-  "last_run_new_count": 33,
+  "last_updated": "2026-12-29T11:22:51.964566+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "8b9c950b4e540e5fb399e740a2face43",
+      "title": "🌾日本酒 新着❄ 佐賀県嬉野市 五町田酒造様より 「東一 山田錦 特別純米酒 生酒」 が入荷しました 東一、まずは特別純米のしぼりたてにあたる生酒 まさに定番商品のできたての生という、ラベルの見た目…",
+      "url": "https://x.com/sakenomarumi/status/2135933483604120001?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-24T12:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-29T11:22:36.006053+09:00",
+      "lang": "ja"
+    },
     {
       "id": "2674b22aceb449fef77d64260da6a132",
       "title": "カメラ付きAirPodsはAppleの「主力AIデバイス」になる可能性",
@@ -10786,19 +10799,6 @@
       "merged_ids": [
         "999ffd48c1c3f135670bc9ec537dd54c"
       ]
-    },
-    {
-      "id": "0e8d771fcaf9908384ba1347bba4b835",
-      "title": "北海道北見市／耐震改修促進計画案／３０年度までに住宅耐震化率９５％",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13Y2hFX1E1Z0lnenNvUHFhbTBOOUJoTzNRZXdnYm1HTXV0LS00T0s2LVFSa1MxSjdMYm1MT3hULTRxZ1RiVHVR?oc=5",
-      "source": "日刊建設工業新聞",
-      "published": "2026-12-24T06:23:11+09:00",
-      "summary": "北海道北見市／耐震改修促進計画案／３０年度までに住宅耐震化率９５％  日刊建設工業新聞",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "北海道 建築計画",
-      "first_seen": "2026-12-24T14:13:02.564762+09:00",
-      "lang": "ja"
     }
   ]
 }
