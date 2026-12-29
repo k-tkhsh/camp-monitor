@@ -1,8 +1,248 @@
 {
-  "last_updated": "2026-12-30T02:24:20.569728+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-30T04:24:34.024795+09:00",
+  "last_run_new_count": 18,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "bc3e07cd41742e9fbae1d15f583f70d3",
+      "title": "20周年記念iPhone 20に関する噂のすべて",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNU9DNmdRVTNWRld5VUdYc0l2MUE1ekpnajB5elhwZWVxZm91VFM5SzliZFhENktCRXd2d1J0dG0tUGdwaExvaGNHcjBjQUNmQkxBWkVVaGl3Yk5STEpmTk5iUUlWN2w5MlBfOVlRZmdsYmhMcTRfZURPUTVEMzRBU0V5Wm9ZTXVFMENWSldrWTBRdlVXUk0xQXhKdlZSZlE?oc=5",
+      "source": "AppleInsider",
+      "published": "2026-12-29T00:37:00+09:00",
+      "summary": "Everything rumored about the 20th anniversary iPhone 20  AppleInsider",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "Apple iPhone",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "en",
+      "title_en": "Everything rumored about the 20th anniversary iPhone 20"
+    },
+    {
+      "id": "097ed1dabfa052a4d01df25043cec4e5",
+      "title": "macOS 27 のせいで 7 年前の MacBook Pro が手放されましたが、まだ終わっていません",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KRWo4RjVmOVZwaGt3UjhFTlh1YzJfMmRVbDJGZEI1V1BnZ3F1QW5vOTBxVkFQQ2h4ZmFieGZWVXNDbkljb2o4WFM3MWszcXNVbDBBM1VJOGNXUFh1TUZMcm51WklBRWRJOWc?oc=5",
+      "source": "MakeUseOf",
+      "published": "2026-12-30T02:30:20+09:00",
+      "summary": "macOS 27 left my 7-year-old MacBook Pro behind but I'm nowhere near done with it  MakeUseOf",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "MacBook Pro M",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "en",
+      "title_en": "macOS 27 left my 7-year-old MacBook Pro behind but I'm nowhere near done with it"
+    },
+    {
+      "id": "f823ae8ad92de901c669a182cfc33530",
+      "title": "Apple、iPhoneユーザーに携帯電話をすぐにアップデートするよう警告",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzhOd3FwYTB1LWh0OGVfbnN2SC12MzgzanJjUjFyYV9jWVJ4Z2psbExvcW5jVzY3TmFnMWxndU9oOWNJckRBYkltVmYyZ2l6bV9EcV8wNk93SzZULVgwNE1fSFM1RVdvZVNqRmJ0NjJ3RnFTQ0VsUTAzUlJDQWFIVWMyYU5nREtvTFktVGlBUW9LUnZKZEVB?oc=5",
+      "source": "Yahoo Tech",
+      "published": "2026-12-24T07:00:24+09:00",
+      "summary": "Apple warns iPhone users to update their phones right away  Yahoo Tech",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "iOS update",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "en",
+      "title_en": "Apple warns iPhone users to update their phones right away"
+    },
+    {
+      "id": "34654a2c62773d5a87c45e96356d279f",
+      "title": "VR メガネ、新型 Xbox、116 インチ テレビ - 2027 年に注目すべき 5 つのガジェット",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tY2hNa2NveGFZX2tOVnNFSUtNRUJSS3dlVlZBWEVFMDI5eDlOemdjWk5TVWJqV0pvTkRLQXFsOFNFVGNRQnhIZzF3MFBWbW15NHBJN3lpTFJZME0?oc=5",
+      "source": "BBC",
+      "published": "2026-12-29T10:44:59+09:00",
+      "summary": "",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "Apple Vision Pro",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "en",
+      "title_en": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027"
+    },
+    {
+      "id": "50880e261297089de60ef040bfa4b4f0",
+      "title": "Apple TV の最新のキャンセルされた番組は、1 つを除いて理にかなっています",
+      "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
+      "source": "9to5Mac",
+      "published": "2026-12-30T03:39:50+09:00",
+      "summary": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception.",
+      "category": "apple",
+      "category_label": "🍎 Apple",
+      "keyword": "9to5Mac",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "en",
+      "title_en": "Apple TV’s latest canceled shows make sense, except for one"
+    },
+    {
+      "id": "3a7924e63e56c91636540aa30a2fd2cc",
+      "title": "11月に日銀が公表、1億円以上ある個人の預金口座は15万4200口座に。1000万円以上の口座は何口座に1口座ある？(LIMO)",
+      "url": "https://news.yahoo.co.jp/articles/1b3e817841b53fba31f80b3b180361949b4c4918?source=rss",
+      "source": "Yahoo!ニュース 経済",
+      "published": "2026-12-30T04:01:00+09:00",
+      "summary": "日本銀行が2026年11月12日に公表した「預金者別預金」によると、残高が1億円以上ある個人の預金口座は、9月末時点で15万4200口座でした。1年前より6200口座、割合にして4.2％増えています。",
+      "category": "investment",
+      "category_label": "💹 投資",
+      "keyword": "Yahoo!ニュース 経済",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "d1885c93fd7985c5505209603d25b8f7",
+      "title": "2026 年のベスト AI ミュージック ビデオ生成ツール 9",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWJtUktYWXVPazk0TzhHVjRIZVMySzNTdmVjY1F2bjFiaEliWERlUFVlR2ttdTF2ck5ZdE5SYzlFWWdTSWpjS3VERE9ZN18yUjFVTlpZNFdpaEhwZTNxMjVEWVZ5QUFBbm5GejFqdEN6Z1kwSzF5MHJBMmVWNU1RTmZPOWYzQ29G?oc=5",
+      "source": "BBN Times",
+      "published": "2026-12-25T02:44:30+09:00",
+      "summary": "9 Best AI Music Video Generator Tools in 2026  BBN Times",
+      "category": "music_ai",
+      "category_label": "🎵 音楽AI",
+      "keyword": "Udio music generation",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "en",
+      "title_en": "9 Best AI Music Video Generator Tools in 2026"
+    },
+    {
+      "id": "58ec703fc6bb6a699a12f482489c30dd",
+      "title": "高齢の女性と連絡がつかず 北海道新得町で住宅火災 逃げ遅れた可能性も",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wbnVOd25GTG5OSDdSakVDWGw0YWNyWGROSFNjZEt0b28zQ2ZieGVseENOWk1zd0hGTlJ6blRGSF9RR3FSbWVnc3JrVE85YnNuODVvNkpoMkxXV2xhTEZ4TUlxLUpoR3Fxc0YtZg?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-28T13:26:00+09:00",
+      "summary": "高齢の女性と連絡がつかず 北海道新得町で住宅火災 逃げ遅れた可能性も  ｄメニューニュース",
+      "category": "housing",
+      "category_label": "🏠 住宅・補助金",
+      "keyword": "北海道 住宅補助金",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "5b32488710a82ddaf86f10a8d0ece697",
+      "title": "アイドル楽曲大賞",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E6%A5%BD%E6%9B%B2%E5%A4%A7%E8%B3%9E&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-30T04:23:05+09:00",
+      "summary": "エンタメ・ツイート 146件 ／ 関連: ばってん少女隊、私立恵比寿中学、PTS、fishbowl、アイドル",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "a86215bf814ccbf996563e96394c4ed4",
+      "title": "第68回 輝く!日本レコード大賞",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E7%AC%AC68%E5%9B%9E+%E8%BC%9D%E3%81%8F%21%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-30T04:23:05+09:00",
+      "summary": "エンタメ・ツイート 100件 ／ 関連: 輝く!日本レコード大賞、TBS、Number_i",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "cbcb133d509b99463e22d9187ee37876",
+      "title": "ドレイモンド",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%89%E3%83%AC%E3%82%A4%E3%83%A2%E3%83%B3%E3%83%89&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-30T04:23:05+09:00",
+      "summary": "スポーツ・ツイート 179件 ／ 関連: AD",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "6be35fc181297884a1a0b9e2127f3a0d",
+      "title": "魚豊",
+      "url": "https://search.yahoo.co.jp/realtime/search?p=%E9%AD%9A%E8%B1%8A&rkf=1&ifr=tp_bz",
+      "source": "Yahoo!リアルタイム検索 急上昇ワード",
+      "published": "2026-12-30T04:23:05+09:00",
+      "summary": "ツイート 152件 ／ 関連: 一郎さん、山口一郎さん、山口一郎、3時間半、漫画家の",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "急上昇ワード",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "cc58e010067d623825bb97c09a984bea",
+      "title": "Twitterで語られる生活リズム崩壊、昼夜逆転に悩むユーザーが続出",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/e8fc3395ac434eb399f7bdf1e3cb13de-1798570800?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-30T04:00:00+09:00",
+      "summary": "年末年始の休みで深夜に目が覚めたり寝付けなかったりするツイートが続出し、昼夜逆転や生活リズムの乱れが話題に。ユーザーは「寝れない、どうしましょ」や「生活リズムが崩れてく」と嘆きつつ、対策を模索している様子が見られる。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "4c84ffeb4cf6d0259ee7282ca0fc1c34",
+      "title": "「不知火フレア」年末ソロ配信で建築とスパチャ読みが好評、ファンは「ありがとう」「良いお年を」などと歓喜",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/3d9e4fe04146414ebb0d4ca0963f8d6e-1798570800?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-30T04:00:00+09:00",
+      "summary": "不知火フレアが年末にソロ配信で建築系ゲームをプレイしながらスパチャ読みを披露。チルな雰囲気で「おつぬい」や新年の挨拶をし、視聴者と楽しく締めくくった様子が伝わる。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "65703aabbf1c970424e926ddce439bc2",
+      "title": "Plusプランの5時間制限撤廃を求める声が多数寄せられ、ChatGPTユーザーからの要望が拡大",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-380089b4f0d7ff123a6113b4?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-30T03:59:23+09:00",
+      "summary": "あるユーザーが来年の改善点を問いかけたところ、ChatGPTのPlusプランに対する不満が多数寄せられた。特に5時間利用制限の撤廃や、PlusとProの中間プランの導入、モバイル・WebアプリのUI軽量化を求める声が目立った。さらに、Codexへの接続不安定やデザイン・3Dモデル生成能力の向上、dotsの知能改善など、機能全般にわたる要望が多数投稿された。ユーザーは現在の制限や性能に不満を抱き、来",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "b7a88c4f512817bdae287ff06809b97a",
+      "title": "HYPE5復活出張イベント、最高の即興コントが炸裂し笑い疲れ必至でファン歓喜",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/644c42f8faaa4337ba6a027dda33489e-1798570500?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-30T03:55:00+09:00",
+      "summary": "MADTOWNで開催された出張HYPE5が登場し、即興コントを次々に披露した。全5回にわたるライブ配信が続き、最終回まで視聴者の笑いが止まらない盛り上がりを見せ、参加メンバーのアドリブが光り、街中のプレイヤーも巻き込んで大盛況だった。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "05ae0584d4f19d6eac752fcc339deec5",
+      "title": "けんきさん、アマル結婚式スピーチが大ウケ！みんな笑いが止まらない",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/7a0437fcf63a43898b72944e5e97df9f-1798570200?rkf=1&ifr=tl_matometl",
+      "source": "Yahoo!リアルタイム検索 話題まとめ",
+      "published": "2026-12-30T03:50:00+09:00",
+      "summary": "けんきさんがアマル結婚式で披露したスピーチが大ウケし、イブやイブラヒムと一緒に笑いを届けた。バーでのショート動画やスパチャ演出もファンの間で盛り上がっている。",
+      "category": "sns_trends",
+      "category_label": "🔥 SNS炎上・バズ",
+      "keyword": "話題まとめ",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
+    {
+      "id": "e5bd4bd159ac85969bb4b76414170966",
+      "title": "『ウルトラQ』より隕石怪獣「ガラモン」の新色ソフビモデルが渋谷に襲来！MEDICOM TOY TOKYOにメタリックグリーンの5期カラーモデルが登場！",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUWlRqamdZYWtzcERTVUZpM2EzWDdKTXNyTURkQWI5NmV0QW45VVNoYlh6UEtpNmYzNXJIRG1PRTZxaGZzazBOb2x5d2tJV01m?oc=5",
+      "source": "電撃ホビーウェブ",
+      "published": "2026-12-29T16:00:00+09:00",
+      "summary": "『ウルトラQ』より隕石怪獣「ガラモン」の新色ソフビモデルが渋谷に襲来！MEDICOM TOY TOKYOにメタリックグリーンの5期カラーモデルが登場！  電撃ホビーウェブ",
+      "category": "c26",
+      "category_label": "📰 電撃ホビーウェブ",
+      "keyword": "電撃ホビーウェブ",
+      "first_seen": "2026-12-30T04:23:38.078851+09:00",
+      "lang": "ja"
+    },
     {
       "id": "36081f5efdbcff470317be56271dfb47",
       "title": "Apple、「非常に高度な攻撃」を阻止するセキュリティアップデートを発行：今すぐアップデートを",
@@ -483,7 +723,16 @@
       "category_label": "🏗️ 札幌",
       "keyword": "札幌市 再開発",
       "first_seen": "2026-12-30T00:23:19.780317+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "北海道新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3R3ozSi11b19ndXlZdnFtMXdwMUVvbE5SeEpQdkgybUhrQVBpclYzYzRVVEtJdXlfdVdFNFB6cjRtdVExWVIzcUJOcUpranhSM21CWlBMcnIyQQ?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "01d44ed508e369af0d17ba8bf5fcd0e7"
+      ]
     },
     {
       "id": "a60315422fe8cbbf20bed2f543df4fee",
@@ -522,7 +771,16 @@
       "category_label": "💹 投資",
       "keyword": "インデックス投資 最新",
       "first_seen": "2026-12-30T00:23:19.780317+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "Yahoo! JAPAN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJd1NPcGM4WXlBMDFlMUUzSVAySUQxbHczVUxvMVdyTklZYWlqWGRiX09QYUJ6cldDeUFicGlhcTh1TzZsOElIRFE4VU0tVm9ST3RReg?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "84c4e7cba0534a520a2821bb17c65f86"
+      ]
     },
     {
       "id": "d34b170cfd9c7a26da88d81c130e552e",
@@ -3120,71 +3378,6 @@
       "lang": "ja"
     },
     {
-      "id": "097564eac048d882c0d76ac8419f3f96",
-      "title": "＜独自＞LGBTパレードで「天皇制解体」…広島県・市が後援取り消し　主催者は注意せず",
-      "url": "https://www.sankei.com/article/20261229-VUJSKXCVJFLDVFSFMEOIOQHAPY/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-29T07:10:36+09:00",
-      "summary": "ただいまメンテナンス中です メンテナンスのため、会員のログイン機能を一時停止しております。メンテナンス終了までメールマガジンの配信も停止します。 ユーザーの皆様にはご迷惑をおかけいたしますが、何卒ご理解のほどよろしくお願いいたします。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-29T10:22:05.824005+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "2c72788ce4039976ba25fb1b0ea241be",
-      "title": "デジタル庁、個人情報約6.1万件が漏えいか　マイナポータルとは別件",
-      "url": "https://japan.cnet.com/article/35257116/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-29T07:01:58+09:00",
-      "summary": "デジタル庁は12月28日、政府機関向けのファイル共有サービスから、職員や業務に関わった事業者らの個人情報約6万1000件が漏えいした可能性があると発表した。11月に公表していたファイル漏えいの可能性に関する続報で、同庁が12月25日に公表したマイナポータルの電子申請システムなどへの不正アクセスとは別件だ。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-29T10:22:05.824005+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "31bb8e025628d22b2262b9a006a48923",
-      "title": "マイナポータル、1月4日朝まで全機能停止　マイナ保険証は利用可能",
-      "url": "https://japan.cnet.com/article/35257110/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-29T06:19:44+09:00",
-      "summary": "デジタル庁は12月28日、年末年始のシステムメンテナンスでマイナポータルの全機能を停止すると発表した。停止期間は29日午前0時頃から2027年1月4日午前8時30分頃までの予定。登録済みのマイナ保険証は医療機関や薬局で引き続き利用できる。",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-29T10:22:05.824005+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "501d3b6ec6e71ba16733198f175b4ac3",
-      "title": "「一人で沖縄行ってきて！ お金全部出すから！」飛行機がダメなのに推しが沖縄でコラボイベントを開催…そんな友人の願いを聞き入れて単身突撃してきたイベレポが楽しい",
-      "url": "https://togetter.com/li/2791211",
-      "source": "はてなブックマーク",
-      "published": "2026-12-29T03:17:38+09:00",
-      "summary": "ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 ギャラリー表示 AZ @az_az1111_ 漫画を読んでくれてありがとうございます！人を金で沖縄に飛ばす女は、人に熱いプレゼントを...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-29T10:22:05.824005+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "0ab42c1313e8cc6fd323a5a417967708",
-      "title": "「深夜に出されたゴミは廃棄物処理法違反で刑事告訴します」町内会の回覧板で意味不明な警告が回ってきた→矛盾点だらけのゴミ出しルールにツッコミ",
-      "url": "https://togetter.com/li/2791201",
-      "source": "はてなブックマーク",
-      "published": "2026-12-29T03:12:10+09:00",
-      "summary": "鼻毛バーガー @hanage_burger55 町内会の回覧板で意味不明な奴が回って来たのだが、読解力無いだけですかね？ 8時までに出せ！と言われてるからみんな、それまでに出してるんだと思うんだけどな？🤔 釣り行く時は車出す時(4時前後)に出してるんだけどアウトなんか？ そもそも、前日に出したらアカンなんて今回初めて言っ...",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "ネットで話題",
-      "first_seen": "2026-12-29T10:22:05.824005+09:00",
-      "lang": "ja"
-    },
-    {
       "id": "03c7383cb45728de841eb86f3d72fdb1",
       "title": "アニメ『ぼっち・ざ・ろっく！』とEDWINがコラボしたパーカーがアルマビアンカから登場！オリジナルロゴがデザインされた3種がカドストにて予約受付中！",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrdlBPN0lEZ2w5SmIzZFdTZlNGZG14RUJDMXltQy1wa2JRSkIxU0dxWHRPYVlBWXdUbmZWeUtSekdxNS05Q2NnSEpNbVo0bnhT?oc=5",
@@ -3369,58 +3562,6 @@
       "category": "housing",
       "category_label": "🏠 住宅・補助金",
       "keyword": "省エネ住宅 補助金",
-      "first_seen": "2026-12-29T08:21:57.632093+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "bb45e56dfdc5632702a8a3c84933f56d",
-      "title": "ルイベ漬け",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%AB%E3%82%A4%E3%83%99%E6%BC%AC%E3%81%91&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-29T08:22:29+09:00",
-      "summary": "グルメ・ツイート 129件",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-29T08:21:57.632093+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "abda6b1656c1c756d6b2f2117f90da1f",
-      "title": "ふく(29)",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%B5%E3%81%8F%2829%29&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-29T08:22:29+09:00",
-      "summary": "グルメ・ツイート 103件 ／ 関連: 紀文食品、2連勤",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-29T08:21:57.632093+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "a4e911b461759436748075a765877780",
-      "title": "ふぉゆだれ",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%B5%E3%81%89%E3%82%86%E3%81%A0%E3%82%8C&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-29T08:22:29+09:00",
-      "summary": "ツイート 196件",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
-      "first_seen": "2026-12-29T08:21:57.632093+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "bfb7c393e7943a54ed630ff5cb4df01f",
-      "title": "休日ダイヤ",
-      "url": "https://search.yahoo.co.jp/realtime/search?p=%E4%BC%91%E6%97%A5%E3%83%80%E3%82%A4%E3%83%A4&rkf=1&ifr=tp_bz",
-      "source": "Yahoo!リアルタイム検索 急上昇ワード",
-      "published": "2026-12-29T08:22:29+09:00",
-      "summary": "ニュース・ツイート 359件 ／ 関連: 平日ダイヤ、東京BRT、BRT",
-      "category": "sns_trends",
-      "category_label": "🔥 SNS炎上・バズ",
-      "keyword": "急上昇ワード",
       "first_seen": "2026-12-29T08:21:57.632093+09:00",
       "lang": "ja"
     },
@@ -4195,7 +4336,17 @@
       "category_label": "💹 投資",
       "keyword": "インデックス投資 最新",
       "first_seen": "2026-12-28T20:21:14.202868+09:00",
-      "lang": "ja"
+      "lang": "ja",
+      "related": [
+        {
+          "source": "Yahoo! JAPAN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTnR0dDR3RVBmeG9TTE9aaFZ5TG9TeW9mcVIwTDBISzN0cjY4T1JiaEwtRm9kdmJCWnAtUDNIMlZmY2xyTGF1S3doNV9hVTNYOXVMaQ?oc=5"
+        }
+      ],
+      "merged_ids": [
+        "cc5b5c573ede293149243f90d9cb5e60",
+        "feb9c61027ca6948ccdc1d92a196faae"
+      ]
     },
     {
       "id": "5fbfaaf33e23bab835864b52db2a6f16",
@@ -10653,127 +10804,6 @@
       "keyword": "省エネ住宅 補助金",
       "first_seen": "2026-12-25T06:14:37.809784+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "84bc9c0d8511e10d743860dd8ff17902",
-      "title": "現時点での MacBook のベストセール: 2026 年 12 月バイヤーズガイド",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYlczMlFCdG1EaVJIcjlUcFZEMldNSjA5ZnZZZ0ZZZTU4MHowWFRmVWJxWENSZWpYa2pyeXpoR28tTV9qR09fUTlwRHA2TzMtMm9Rb3lJeFBlbjlHcDZJdlcyZTlvRzRoU0VENEJlcUhDNHFHcF9uSmQ0WFVkSTFmVTI1aw?oc=5",
-      "source": "9to5Mac",
-      "published": "2026-12-21T07:21:00+09:00",
-      "summary": "These are the best MacBook deals right now: December 2026 Buyer’s Guide  9to5Mac",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "MacBook Pro M",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "en",
-      "title_en": "These are the best MacBook deals right now: December 2026 Buyer’s Guide"
-    },
-    {
-      "id": "6f059848a8000cc59449f8b08f5c9041",
-      "title": "AppleはVision Proの販売を永久に中止する可能性があると報告書は述べている。",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xbFJDUXFnRVZmc2tWYlpDNXhiTkM4MXBEZ1JZLWpsaGJaX3d2ajRrYTdJeXVydERDSmJNWTRvRHMtLUpPbUxjdF9LemdzVUo1NzVkQ29lMFdJaXRZUzhuWm9PcV92MTR3M0wtZVZRbGxoaTItUUxj?oc=5",
-      "source": "Mashable",
-      "published": "2026-12-25T02:37:14+09:00",
-      "summary": "Apple may stop selling the Vision Pro for good, report says.  Mashable",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple Vision Pro",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "en",
-      "title_en": "Apple may stop selling the Vision Pro for good, report says."
-    },
-    {
-      "id": "573dd3887d3319e8753e393640c3a736",
-      "title": "Apple Watch、フィットネスに焦点を当てた新しい広告を掲載:「やめると快適です。」屈しないでください。",
-      "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
-      "source": "9to5Mac",
-      "published": "2026-12-25T03:08:37+09:00",
-      "summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ($309, reg. $399). The emphasis this time is on sticking with your fitness goals throughout",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "9to5Mac",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "en",
-      "title_en": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’"
-    },
-    {
-      "id": "98dca64fce76af4b4c167bdf6f355191",
-      "title": "おでかけするならココ！札幌の週末おすすめイベント3選【2026年12月26日～27日】",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5dFM0bkxVRGNpaWJUa1pFNUVCSEpoUlFJcXEwLWktOHBZWlBYMG1hZlZHalZoYm5CUU11VjlhbGdtNGtqOVpBQWNMZw?oc=5",
-      "source": "domingo.ne.jp",
-      "published": "2026-12-21T11:25:20+09:00",
-      "summary": "おでかけするならココ！札幌の週末おすすめイベント3選【2026年12月26日～27日】  domingo.ne.jp",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "札幌 商業施設 オープン",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "81d4589ab18fcbc31d98a14c84b6f162",
-      "title": "三菱地所がライブ事業を本格展開 新木場6千人・森之宮1.2万人",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iaEs1bllVNkpEcVB2RGNVSFJmYzR3dEJudnVjb2cwV0c0YXhNRjZQWjZlRFcwSU5lU1dXZjdBZmUxaWVrbG11WmtMTU53cVA0QXBEeDdtNFdvZTVQRHJtd25tVW9RcjhrTUcwTjZjS0ViZjljRkJXVTY3MnY?oc=5",
-      "source": "estie",
-      "published": "2026-12-23T06:24:07+09:00",
-      "summary": "三菱地所がライブ事業を本格展開 新木場6千人・森之宮1.2万人  estie",
-      "category": "sapporo",
-      "category_label": "🏗️ 札幌",
-      "keyword": "大通 再開発",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "11e4d60f8dfc20c7126c58ff871e71dc",
-      "title": "「ちょっと奮発して」佐賀玉屋で「冬の北海道グルメフェア」年末に備え食材の準備進める人も【佐賀県】｜佐賀のニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83bUNrMTlpTGgyUkZkSmF4bHJGb01CMFNTQ1VidWkyeXdDcUxhSGp0SnFBVjVaeWktZUl6dFBIaGM2MXJIbktlYkJZSXAzeXFfa3RqdjBlRVdJTk1rdFlMYzVB?oc=5",
-      "source": "サガテレビ",
-      "published": "2026-12-23T18:58:53+09:00",
-      "summary": "「ちょっと奮発して」佐賀玉屋で「冬の北海道グルメフェア」年末に備え食材の準備進める人も【佐賀県】｜佐賀のニュース  サガテレビ",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 アウトドア イベント",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "3829a36cc4597ab25e7a3561dd9277a7",
-      "title": "上場インデックスファンド米国株式(S&P500)【1547】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HekxwX1ctNnY1Wi11ZzBnV3N6UWtGRm41OVkybzBMN3M2bDJhbEJmczFLYmdlVUdtZm4tRmN4Z0VWaEROTXVYWGc1a1JxS1dBdUE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-20T17:00:00+09:00",
-      "summary": "上場インデックスファンド米国株式(S&P500)【1547】：株価・株式情報（夜間PTS含む）  Yahoo!ファイナンス",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "インデックス投資 最新",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "9d2af569186a5e9856fd97a6bfe2a994",
-      "title": "日銀 政策金利を1.5％程度に引き上げ 物価上振れに対応か 今年3回目の利上げ",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10cnNqRkRLcUMyQ3hxUy1rcjJKLWM5WmRUcEhlWWhxeThNeEQ1S1pIQzZMUjJvd05WbmdHRGdsTEhZRm1mUVpCeWxOYV9PWE8xT2lCVTFDc1psbWRNWVl3c1BXdXhXcC1mNldVWUNuaWd3UQ?oc=5",
-      "source": "テレ朝NEWS",
-      "published": "2026-12-18T11:58:23+09:00",
-      "summary": "日銀 政策金利を1.5％程度に引き上げ 物価上振れに対応か 今年3回目の利上げ  テレ朝NEWS",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "金利 政策",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "134840d87a9291412083555eba55dc54",
-      "title": "iHeartは「保証された人間」を約束しました。スノはそれが何を意味するかをテストしようとしている",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUkgybXM4V056N1Bnd191LTA2V3JrZHIxdnoxYTB6bkJ6Rnh6dm44TlZmQmR3VDM5ODBhUnlkMnBDTlZYVGtmVTZINmhjZzdQVEg1UVZ6YVZUcHE2dW9EMGxXX3VVV2ROTWp3VW9XY19uTWxPN0xtSjdMaWs5bFRNOE5iWkUzWVZ0OS00WGdWVUVtNVhfaURaX085c2dkLXdtSXd0WVBmSi1WVVF4bjhVNWlpT1RQUXpRd1g1Q1l4Zm8tV3c4ekxQYlNyLUx1VVE?oc=5",
-      "source": "Radio World",
-      "published": "2026-12-20T07:02:58+09:00",
-      "summary": "iHeart Promised \"Guaranteed Human.\" Suno Is About to Test What That Means  Radio World",
-      "category": "music_ai",
-      "category_label": "🎵 音楽AI",
-      "keyword": "Suno AI music",
-      "first_seen": "2026-12-25T04:14:30.387179+09:00",
-      "lang": "en",
-      "title_en": "iHeart Promised \"Guaranteed Human.\" Suno Is About to Test What That Means"
     }
   ]
 }
