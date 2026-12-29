@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-29T12:23:17.880871+09:00",
-  "last_run_new_count": 31,
+  "last_updated": "2026-12-29T13:22:40.503160+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "345a7cee270e294b3373277b06b89a79",
+      "title": "🌾日本酒 新着❄ 佐賀県嬉野市 五町田酒造様より 「東一 山田錦 純米吟醸 生酒」 が入荷しました 次なる東一の生酒は純米吟醸。こちらも新酒です この黄色、稲穂を表現したハーベストイエローだそうな…",
+      "url": "https://x.com/sakenomarumi/status/2135963685206245426?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-24T14:00:01+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-29T13:22:22.512896+09:00",
+      "lang": "ja"
+    },
     {
       "id": "37d4a60ee6b216932da815dec6d42669",
       "title": "iOS 27ではAirPods Proに便利な新しい設定が追加されました。その使用方法は次のとおりです",
@@ -10771,19 +10784,6 @@
       "category": "camp",
       "category_label": "🏕️ キャンプ",
       "keyword": "北海道 キャンプ場 オープン",
-      "first_seen": "2026-12-24T16:13:32.742761+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "5af0872f53b177009aa4c7705604b0ad",
-      "title": "物価高だからこそ、あえて“満足度”にこだわり。 アピタ・ピアゴの2027年「恵方巻」12月25日（金）より予約開始",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JZzUyUENoVThkeHdYVDhUNHVWWTZ0T2VUV09oMFFVcl9aWlJXOHhFSkZLSTFSd3lqYTlaM3RuTjVhSTBSN1BYWHp5VFgySThSd2hiTDV0YldlQQ?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-12-24T15:00:00+09:00",
-      "summary": "物価高だからこそ、あえて“満足度”にこだわり。 アピタ・ピアゴの2027年「恵方巻」12月25日（金）より予約開始  北海道新聞デジタル",
-      "category": "camp",
-      "category_label": "🏕️ キャンプ",
-      "keyword": "北海道 キャンプ場 予約 開始",
       "first_seen": "2026-12-24T16:13:32.742761+09:00",
       "lang": "ja"
     }
