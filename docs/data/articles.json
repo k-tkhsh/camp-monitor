@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-31T10:26:34.738541+09:00",
-  "last_run_new_count": 27,
+  "last_updated": "2026-12-31T11:25:51.321911+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "6bbcb7519fb764758b15806579bddef2",
+      "title": "🌾日本酒 新着❄ 秋田県由利本荘市 齋彌酒造店様より 「雪の茅舎 秘伝山廃 純米吟醸 生酒」 が入荷しました 雪の茅舎の定番酒3種、純米吟醸と山廃純米と来て秘伝山廃純米吟醸の新酒生酒が入荷です…",
+      "url": "https://x.com/sakenomarumi/status/2136326067581591759?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-31T11:25:37.586915+09:00",
+      "lang": "ja"
+    },
     {
       "id": "cc6e9a9dae872a9343f982f740e4a9fe",
       "title": "2027年のAppleスマートグラス：次の主要ウェアラブル製品に期待されること",
@@ -10828,19 +10841,6 @@
       "source": "Yahoo!ニュース 経済",
       "published": "2026-12-26T11:30:37+09:00",
       "summary": "振り返れば、2026年相場は前半と後半でまったく景色が異なっていた。生成AIへの高い期待などを背景に大きく上昇した25年の流れを引き継ぎ、年前半は非常に強い相場が続いた。その動きをけん引したのがキオク",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-26T12:17:16.953043+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "13e675cb3f92a7dfcbf10b62cd5748ea",
-      "title": "100万円を1年間預けた手取りは「通常貯金・定期貯金・個人向け国債変動10年・個人向け国債固定5年」でいくらか「200万円・400万円・800万」も試算(LIMO)",
-      "url": "https://news.yahoo.co.jp/articles/90e8c9d60147948c52484efb1ae0bc6ca44139a9?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-26T11:19:00+09:00",
-      "summary": "利上げのニュースは見たものの、普通預金・定期預金・個人向け国債など、一体どれくらい差があるのかイメージがつきにくい方もいるでしょう。◆【グラフで比較】100万円を「通常貯金・定期貯金・個人向け国債変動",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
