@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-31T14:26:44.016386+09:00",
-  "last_run_new_count": 21,
+  "last_updated": "2026-12-31T15:26:06.518571+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "1335d64dc3db1cd6ea167da18e709ffc",
+      "title": "🌾日本酒 新着❄ 福島県二本松市 大七酒造様より 「大七 雪しぼり生原酒」 が入荷しました 生酛造りの本醸造酒、そしてしぼりたての生原酒。お米も超扁平精米 醸造アルコールはカッコ書きで米アルコールって…",
+      "url": "https://x.com/sakenomarumi/status/2136628067724636215?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-26T10:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2026-12-31T15:25:49.087490+09:00",
+      "lang": "ja"
+    },
     {
       "id": "a2f5e3e51139517051413b5144fa23f5",
       "title": "日銀、政策金利1.5％程度に物価高に対応変動金利で住宅購入者「想定外」",
@@ -10813,19 +10826,6 @@
       "source": "Yahoo!ニュース 経済",
       "published": "2026-12-26T13:15:00+09:00",
       "summary": "2024年の新NISAスタートに続き、2027年1月には0～17歳を対象とした「こどもNISA」も始まる。子供の将来に向けた資産形成にも非課税制度の対象が広がり、投資は一段と身近な存在になろうとしてい",
-      "category": "investment",
-      "category_label": "💹 投資",
-      "keyword": "Yahoo!ニュース 経済",
-      "first_seen": "2026-12-26T14:17:33.913481+09:00",
-      "lang": "ja"
-    },
-    {
-      "id": "3732a0e95eb793d485a3206eb0e9de51",
-      "title": "FRBの利上げ続いても、2027年米国経済の「景気後退確率は10％」以下とみる理由(Forbes JAPAN)",
-      "url": "https://news.yahoo.co.jp/articles/f08d8f85fa3b1d5ca6f1dac10e98e389fba94ea0?source=rss",
-      "source": "Yahoo!ニュース 経済",
-      "published": "2026-12-26T12:30:00+09:00",
-      "summary": "2027年と2028年の米国経済は、長期平均をやや下回る成長率で安定して推移すると予測されている。実質国内総生産（GDP）の成長率は過去の平均の3.1％に対して約2.5％となる見通しだ。日々の事業環境",
       "category": "investment",
       "category_label": "💹 投資",
       "keyword": "Yahoo!ニュース 経済",
