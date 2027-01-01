@@ -1,8 +1,21 @@
 {
-  "last_updated": "2027-01-01T14:28:24.357551+09:00",
-  "last_run_new_count": 24,
+  "last_updated": "2027-01-01T15:27:44.064588+09:00",
+  "last_run_new_count": 1,
   "total_articles": 800,
   "articles": [
+    {
+      "id": "7dff6fc923f0f6ec511dfe664a5f3203",
+      "title": "🌾日本酒 新着❄ 神奈川県足柄郡山北町 川西屋酒造店様より 「隆 純米吟醸 美山錦 生酒 槽しぼり」 が入荷しました 酒米ごとの個性を引き出す隆シリーズから、長野県産の\"美山錦\"使用の生酒 公式サイ…",
+      "url": "https://x.com/sakenomarumi/status/2136688463059857841?utm_source=yjrealtime&utm_medium=search",
+      "source": "酒のマルミ（X）",
+      "published": "2026-12-26T14:00:02+09:00",
+      "summary": "",
+      "category": "sake",
+      "category_label": "🍶 日本酒",
+      "keyword": "酒のマルミ",
+      "first_seen": "2027-01-01T15:27:24.349679+09:00",
+      "lang": "ja"
+    },
     {
       "id": "75d732428594bd5156434069a67197ce",
       "title": "H＆Mが遂に札幌グランドオープン！",
@@ -44,7 +57,7 @@
     },
     {
       "id": "6e6a82f94b70590aa36dc01a849cceb7",
-      "title": "Suno Launches Feature to Record AI Music Creation Process",
+      "title": "Suno、AI音楽作成プロセスを記録する機能を開始",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnh0a0FJUzV5NnRVZ2FGaS1zYzl1ZTFZQ21TRWFnby1VNmhyNG5ObUFjaGFQNHBJSHdaV2UyLVB4NjFIY3lERXpZaXNYZE1YelhhcmxBVFN5bFUyRERaNFREXzFzTmNjLW1MOGpsMFhLTlZ3VndnWFRDVW9JZ0RNbVRwQjdiNHBR?oc=5",
       "source": "조선일보",
       "published": "2027-01-01T13:49:45+09:00",
@@ -53,11 +66,12 @@
       "category_label": "🎵 音楽AI",
       "keyword": "Suno AI music",
       "first_seen": "2027-01-01T14:27:31.822980+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Suno Launches Feature to Record AI Music Creation Process"
     },
     {
       "id": "5007f2eeaaa8e195eab8c9f7a1254143",
-      "title": "Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users",
+      "title": "ソニー、ユーザーに通知する3か月前にPlayStationのAIデータポリシーを変更",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzhXT2ZPSDRRZmlCN25uNVZpbXM2MjBYM2NPRmlLR2xYNno3Sm9xQy16MzcxN29EdUZOY2N6MlhYdlZOa2ZKRkNLTG1ZVUV1OXByVkczSllRX2hjbVJpTDBHaTRoR2J3WE42RkEzS19LeURmaWdKdVlGWmlHSzNtSHdZbUVkZjBtNzQ2NlZuRE4?oc=5",
       "source": "Law Commentary",
       "published": "2026-12-30T14:36:00+09:00",
@@ -66,7 +80,8 @@
       "category_label": "🎵 音楽AI",
       "keyword": "AI music copyright",
       "first_seen": "2027-01-01T14:27:31.822980+09:00",
-      "lang": "en"
+      "lang": "en",
+      "title_en": "Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users"
     },
     {
       "id": "1a3a4697a5fa09f5e2be39e29e29c712",
@@ -10831,20 +10846,6 @@
       "keyword": "酒のマルミ",
       "first_seen": "2026-12-27T11:18:54.429275+09:00",
       "lang": "ja"
-    },
-    {
-      "id": "d255c95f4c264aed30a9daeec7e32edd",
-      "title": "Apple iPhone 18の発売日：新デザインレポートが2027年3月の発売に光を当てる",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVBRYmdhSi12NXRJdDZid3o1NWJTd0ozNW41dWw4UHlsdUVPYVZ6YnZwTTFrTDFzOUQwdzlrM20zOGhEcmQ1WEFQR0d2Sl85SEhBYlVPd2JGWU5uR09lR1gxVnhXRGphLUVKLW43WmJ5R2VoUEMxaEF5SGc4dUxibVg5Rm54S2VpSmQ5UmRDNFkxeEVQeGpsdmZNNFkzYjJkYmNLU0cyNG53NFJLRjlrV25Jc2tvT2dxa2J1LXlPcmFSLW5wMDY2NHNScC0?oc=5",
-      "source": "Forbes",
-      "published": "2026-12-27T05:00:22+09:00",
-      "summary": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch  Forbes",
-      "category": "apple",
-      "category_label": "🍎 Apple",
-      "keyword": "Apple iPhone",
-      "first_seen": "2026-12-27T10:18:57.442235+09:00",
-      "lang": "en",
-      "title_en": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch"
     }
   ]
 }
